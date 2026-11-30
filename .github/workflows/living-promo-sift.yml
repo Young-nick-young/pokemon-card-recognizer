@@ -1,0 +1,22 @@
+name: Living promo SIFT candidate
+on:
+  push:
+    branches: [feature/marketplace-evidence-v1]
+    paths:
+      - .github/workflows/living-promo-sift.yml
+      - tools/validate_living_promo_sift.py
+      - tools/living_promo_runtime.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install opencv-python-headless==4.8.1.78 numpy==1.26.4
+      - run: python tools/validate_living_promo_sift.py
