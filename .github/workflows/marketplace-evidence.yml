@@ -24,3 +24,4 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tools/test_living_promo_transactions.js
+      - run: node --test tools/test_living_promo_column_transactions.js
