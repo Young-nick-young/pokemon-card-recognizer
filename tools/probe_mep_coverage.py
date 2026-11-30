@@ -15,6 +15,10 @@ def main():
     tcg=read("https://api.tcgdex.net/v2/en/sets",5_000_000)
     matches=[s for s in tcg if "promo" in s["name"].casefold() and ("mega" in s["name"].casefold() or s["id"].casefold()=="mep")]
     print(json.dumps({"tcgdex_candidate_sets":matches},ensure_ascii=False),flush=True)
+    detail=read("https://api.tcgdex.net/v2/en/sets/mep",5_000_000)
+    numbered=[(int(x["localId"]),x["name"]) for x in detail["cards"] if re.fullmatch(r"[0-9]+",str(x["localId"]))]
+    counts=Counter(n for n,_ in numbered)
+    print(json.dumps({"tcgdex_total_records":len(detail["cards"]),"tcgdex_numbered":len(counts),"missing_from_001_117":sorted(set(range(1,118))-set(counts)),"outside_snapshot":[{"number":n,"name":name} for n,name in numbered if n>117],"nonnumeric_ids":[x["localId"] for x in detail["cards"] if not re.fullmatch(r"[0-9]+",str(x["localId"]))],"duplicate_numbers":[n for n,v in counts.items() if v>1]},ensure_ascii=False),flush=True)
     data=read("https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json")
     groups=defaultdict(list)
     for p in data["products"]:
