@@ -1,0 +1,15 @@
+name: MEP reference image availability
+on:
+  push:
+    branches: [feature/marketplace-evidence-v1]
+    paths: [.github/workflows/mep-reference-urls.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/check_mep_reference_urls.py
