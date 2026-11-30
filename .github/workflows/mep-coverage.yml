@@ -4,6 +4,7 @@ on:
     branches: [feature/marketplace-evidence-v1]
     paths:
       - .github/workflows/mep-coverage.yml
+      - tools/probe_mep_coverage.py
   workflow_dispatch:
 permissions:
   contents: read
