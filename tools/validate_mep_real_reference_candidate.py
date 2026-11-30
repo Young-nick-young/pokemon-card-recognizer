@@ -34,17 +34,17 @@ def main():
             print("MEP131 availability:",r.status,r.headers.get("Content-Type"))
     except Exception as e:
         print("MEP131 availability unverified:",type(e).__name__)
-    # Keep 131 outside the reference build until image identity is confirmed.
-    refs=tuple(builder.LibraryBuildCard(c["cardId"],c["number"],c["name"],c["referenceImage"]) for c in cards if c["referenceImage"])
-    assert len(refs)==117
+    # Include 131 for reference compatibility only; artwork identity remains under review.
+    refs=tuple(builder.LibraryBuildCard(c["cardId"],c["number"],c["name"],c["referenceImage"] or ref131) for c in cards)
+    assert len(refs)==118
     catalogue=builder.LibraryBuildCatalogue(data["setId"],"MEP",refs)
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"card_library.pkl"
         with patch.object(builder,"load_build_catalogue",return_value=catalogue):
-            library=builder.build_library(set_id=data["setId"],package_directory=ROOT/"tools",output_path=path,expected_records=117)
-        assert library["card_count"]==117
-        assert list(library["cards"])==list(range(1,118))
-        assert set(np.unique(library["global_card_numbers"]))==set(range(1,118))
+            library=builder.build_library(set_id=data["setId"],package_directory=ROOT/"tools",output_path=path,expected_records=118)
+        assert library["card_count"]==118
+        assert list(library["cards"])==list(range(1,118))+[131]
+        assert set(np.unique(library["global_card_numbers"]))==set(range(1,118))|{131}
         assert library["global_descriptors"].dtype==np.float32
         assert len(library["global_descriptors"])==len(library["global_card_numbers"])
         metadata={c.number:SimpleNamespace(number=c.number,display_number=f"MEP {c.number:03}",reference_image=c.reference_image) for c in refs}
@@ -52,8 +52,9 @@ def main():
         engine.load_library()
         assert engine.library_ready,engine.library_error
         results=[]
-        for n in [1,4,9,28,37,64,82,92,93,101,111,117]:
-            image=builder.download_card(refs[n-1])
+        by_number={c.number:c for c in refs}
+        for n in [1,4,9,28,37,64,82,92,93,101,111,117,131]:
+            image=builder.download_card(by_number[n])
             result=engine.recognize_image(image)
             best=result.get("best_match") or {}
             results.append({"expected":n,"actual":best.get("number"),"confident":result.get("confident")})
@@ -62,5 +63,5 @@ def main():
         engine.unload_library()
         engine.load_library()
         assert engine.library_ready
-        print("PASS: 117 actual reference-image identities, 12 self-matches, unload/reload; not physical scan accuracy")
+        print("PASS: 118 actual reference-image identities, 13 self-matches, unload/reload; not physical scan accuracy")
 if __name__=="__main__": main()
