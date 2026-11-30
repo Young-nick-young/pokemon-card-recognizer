@@ -1,0 +1,140 @@
+{
+  "status": "REVIEW_CANDIDATE",
+  "asOf": "2026-11-30",
+  "scope": "English standard-sized physical MEP printings; no production authorization",
+  "cases": [
+    {
+      "cardId": "mep-004",
+      "name": "Lunatone",
+      "finding": "Marketplace normal label conflicts with documented foil prerelease printing. Base candidate should map to prerelease-holo rather than generic holo/normal. Staff is a distinct stamped foil.",
+      "status": "CORRECTION_SUPPORTED",
+      "sources": [
+        "https://heycoolbinder.com/card/mep-4-lunatone",
+        "https://pennysleeve.app/sets/english/me-black-star-promos/004",
+        "https://bulbapedia.bulbagarden.net/wiki/MEP"
+      ]
+    },
+    {
+      "cardId": "mep-028",
+      "name": "Celebratory Fanfare",
+      "finding": "Asia Championship Series 2024-25 and Ace Trainer are distinct non-holo stamped English printings; missing marketplace finish has corroborating evidence.",
+      "status": "CORRECTION_SUPPORTED",
+      "sources": [
+        "https://heycoolbinder.com/card/mep-28-celebratory-fanfare",
+        "https://www.tcgberg.com/cards/celebratory-fanfare-28-mep-black-star-promos-asia-championship-series-2024-25-league-point-reward",
+        "https://pennysleeve.app/sets/english/me-black-star-promos/028"
+      ]
+    },
+    {
+      "cardId": "mep-092",
+      "name": "Paradise Resort",
+      "finding": "Eight documented versions including six placement stamps absent from the two saved marketplace listings.",
+      "additional": [
+        "Top Thirty-Two",
+        "Top Sixteen",
+        "Quarter-Finalist",
+        "Semi-Finalist",
+        "Finalist",
+        "Champion"
+      ],
+      "status": "ADDITIONAL_PRINTINGS_REVIEW",
+      "sources": [
+        "https://heycoolbinder.com/card/mep-92-paradise-resort",
+        "https://bulbapedia.bulbagarden.net/wiki/Paradise_Resort_(MEP_Promo_92)"
+      ]
+    },
+    {
+      "cardId": "mep-093",
+      "name": "Pikachu",
+      "finding": "Game On, Winner and World Championships stamp documented; generic marketplace base label requires exact stamp mapping.",
+      "status": "ADDITIONAL_PRINTINGS_REVIEW",
+      "sources": [
+        "https://pennysleeve.app/sets/english/me-black-star-promos/093",
+        "https://tcgpromos.com/cards/pokemon-mep-093-pokemon-game-on"
+      ]
+    },
+    {
+      "cardId": "mep-118",
+      "name": "Mega Rayquaza ex",
+      "releaseDate": "2027-02-12",
+      "status": "ANNOUNCED_NOT_ACTIVE",
+      "sources": [
+        "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/mega-rayquaza-ex-premium-tournament-collection",
+        "https://tcgpromos.com/new-promos"
+      ]
+    },
+    {
+      "cardId": "mep-120",
+      "name": "Celebratory Fanfare",
+      "listedDate": "2027-01-31",
+      "status": "ANNOUNCED_NOT_ACTIVE",
+      "sources": [
+        "https://tcgpromos.com/new-promos",
+        "https://play.pokemon.com/en-gb/rewards/ace-trainer/"
+      ]
+    }
+  ],
+  "groupReview": [
+    {
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16,
+        17,
+        64,
+        65,
+        66,
+        67,
+        74,
+        75,
+        76,
+        77,
+        82,
+        83,
+        84,
+        85,
+        111,
+        112,
+        113,
+        114
+      ],
+      "candidateMapping": "Review base as prerelease, not generic holo; confirm finish and staff per card separately.",
+      "sources": [
+        "https://tcgpromos.com/sets/mep",
+        "https://tcgpromos.com/"
+      ]
+    },
+    {
+      "numbers": [
+        5,
+        6,
+        7,
+        8,
+        18,
+        19,
+        20,
+        21,
+        68,
+        69,
+        78,
+        79,
+        86,
+        87
+      ],
+      "candidateMapping": "Review base as Cosmos Holo rather than generic holo.",
+      "sources": [
+        "https://tcgpromos.com/sets/mep"
+      ]
+    }
+  ],
+  "limits": [
+    "Not complete printing or release authority. No quantity enablement or live writes.",
+    "Current sheet uses column-based variants; earlier row-based frontend and transaction planner are not compatible as-is.",
+    "Missing marketplace listing does not prove a printing is unavailable.",
+    "Future release listings must not be added to active inventory until release verified."
+  ]
+}
