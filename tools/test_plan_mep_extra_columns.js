@@ -1,0 +1,5 @@
+const test=require("node:test"),assert=require("node:assert/strict");
+const {plan,base,extras}=require("./plan_mep_extra_columns");
+function fixture(){const h=Array(55).fill("");base.forEach((v,i)=>{h[5+i]=v;h[22+i]=v+" Price (BHD)";});h[21]="Total";h[38]="Collection Value (BHD)";h[40]="Card ID";h[53]="Printing ID";h[54]="Status";return [h,Array.from({length:117},(_,i)=>({row:i+13,cardId:"MEP-"+String(i+1).padStart(3,"0")}))];}
+test("append without shifting existing row or column identities",()=>{const r=plan(...fixture());assert.equal(r.newColumnCount,69);assert.equal(r.appendCard.row,130);assert.equal(r.appendCard.number,131);assert.equal(r.variantColumns.length,7);assert.equal(r.variantColumns[0].quantityColumn,56);assert.equal(r.variantColumns.at(-1).priceColumn,69);assert.equal(r.liveWrites,false);assert.match(r.totalFormulaTemplate,/BD/);assert.match(r.valueFormulaTemplate,/BK/);});
+test("reject wrong existing layout or moved card",()=>{let [h,c]=fixture();h[5]="Other";assert.throws(()=>plan(h,c));[h,c]=fixture();c[0].row=14;assert.throws(()=>plan(h,c));});
