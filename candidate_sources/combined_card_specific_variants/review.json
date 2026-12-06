@@ -2,7 +2,7 @@
   "status": "REVIEW_ONLY_NOT_RELEASE_READY",
   "date": "2026-12-06",
   "baseCommit": "03b70609f3035bd92597a66f015a9a8bef982882",
-  "scope": "Existing four categories; English standard size; no new cards; no live Sheet writes; proposed matrix of documented variants, not exhaustive special-printing coverage. All missing cells require explicit approval and re-read before enabling.",
+  "scope": "Existing four categories; English standard size; no new cards; no live Sheet writes; proposed matrix of documented variants, not exhaustive special-printing coverage. All missing cells require explicit approval and re-read before enabling. No claim of exhaustive Prize Pack coverage. 30th Celebration before count corrected to actual public projection.",
   "sets": [
     {
       "setId": "destined_rivals",
@@ -17416,7 +17416,7 @@
       "count": 161,
       "boosterChoices": 161,
       "proposedChoices": 170,
-      "previousChoices": 644,
+      "previousChoices": 161,
       "sources": [
         "https://www.pokevalues.com/set/30th-celebration",
         "https://www.tcgplayer.com/content/article/Collector-s-Guide-to-Pok%C3%A9mon-TCG-30th-Celebration/bac99231-4293-4373-af64-6f5ed0d5735d/",
@@ -17521,7 +17521,7 @@
           "catalogueNumber": "B/128"
         }
       ],
-      "limitations": "All 161 booster identities holo; seven separate deck reverse variants and two Other variants. R/G/B Mew printed collector IDs deliberately preserved.",
+      "limitations": "All 161 booster identities holo; seven separate deck reverse variants and two Other variants. R/G/B Mew printed collector IDs deliberately preserved. Production public package already uses explicit Holo-only metadata (161 choices), not generic cards.json; candidate adds 9 new options. Preserve existing number object and inventory metadata projection.",
       "cards": [
         {
           "cardId": "30c-001",
@@ -20609,7 +20609,8 @@
             "other": null
           }
         }
-      ]
+      ],
+      "previousGenericSchemaChoices": 644
     }
   ]
 }
