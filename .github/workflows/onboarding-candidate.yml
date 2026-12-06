@@ -1,36 +1,54 @@
 name: Onboarding Candidate Validation
-
 on:
+  push:
+    branches: ['candidate/onboarding-v2']
   pull_request:
     paths:
-      - "tools/onboard_set.py"
-      - "tools/NEW_SET_ONBOARDING.md"
-      - ".github/workflows/onboarding-candidate.yml"
+      - 'tools/onboard_set.py'
+      - 'tools/create_set.py'
+      - 'tools/variant_evidence.py'
+      - 'tools/validate_variant_requests.js'
+      - 'tools/validate_inventory_sheet_v2.py'
+      - 'tools/test_onboarding_v2.py'
+      - 'tools/set_templates/**'
+      - 'tools/NEW_SET_ONBOARDING.md'
+      - '.github/workflows/onboarding-candidate.yml'
   workflow_dispatch:
-
+permissions:
+  contents: read
 jobs:
-  perfect-order-regression:
+  onboarding-v2:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
-      - name: Check out candidate
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-
-      - name: Run onboarding regression
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check out accepted scanner source for real frontend tests
+        uses: actions/checkout@v4
+        with:
+          repository: Young-nick-young/pokemon-card-scanner
+          ref: b8c5bd8801737a8dfa747393d1666c20d2cfaebd
+          path: scanner-fixture
+          persist-credentials: false
+      - name: Run V2 synthetic scaffold, evidence, Sheet, and actual frontend tests
+        env:
+          ONBOARDING_FRONTEND_FIXTURE: ${{ github.workspace }}/scanner-fixture
+        run: python tools/test_onboarding_v2.py
+      - name: Existing production set regression (must not promote)
         shell: bash
         run: |
           set +e
           python tools/onboard_set.py --set perfect-order
           code=$?
           set -e
-
           if [ "$code" -ne 3 ]; then
             echo "Expected staging-pass/promotion-blocked exit code 3, got $code"
             exit 1
           fi
-
-          echo "Onboarding regression behaved as expected."
+      - name: Ensure production set catalogues and runtime were not modified
+        run: git diff --exit-code -- sets main.py schema_v1_builds.json
