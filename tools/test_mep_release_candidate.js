@@ -1,0 +1,15 @@
+const test=require("node:test"),assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
+const source=fs.readFileSync(path.join(__dirname,"MEPInventory_release_candidate.gs"),"utf8");
+const reviewed=JSON.parse(fs.readFileSync(path.join(__dirname,"mep_release_registry_candidate.json"),"utf8")).registry;
+function fixture(){
+ const props={MEP_RELEASE_ENABLED:"NO",MEP_DEVICE_KEY:"a".repeat(64)},calls=[];
+ const ctx=vm.createContext({PropertiesService:{getScriptProperties:()=>({getProperty:k=>props[k]||null})},Utilities:{Charset:{UTF_8:"utf8"},computeHmacSha256Signature:(msg,key)=>Array.from(crypto.createHmac("sha256",key).update(msg).digest(),n=>n>127?n-256:n)}});
+ vm.runInContext(source,ctx);
+ ctx.mepCommitTransaction_=r=>{calls.push(r);return {success:true};};
+ const req={api:"changeQuantity",setId:"mega-evolution-promos",callback:"sheetWrite_123_456",transactionId:"test_mep_12345678",cardId:"mep-009",variantId:"holo",quantityDelta:"2",undoOf:""};
+ const sign=p=>({...p,signature:crypto.createHmac("sha256",props.MEP_DEVICE_KEY).update(JSON.stringify(["mep-v1",p.transactionId,p.cardId,p.variantId,Number(p.quantityDelta),p.undoOf])).digest("hex")});
+ return{ctx,props,calls,req,sign};
+}
+test("consolidated registry exactly matches reviewed subset, excludes 14 held printings",()=>{const f=fixture(),reg=JSON.parse(vm.runInContext("JSON.stringify(MEP_RELEASE_REGISTRY)",f.ctx));assert.equal(reg.length,147);assert.equal(new Set(reg.map(p=>p.cardId)).size,114);assert.deepEqual(reg.map(p=>p.printingId),reviewed.map(p=>p.printingId));assert.equal(reg.find(p=>p.cardId==="mep-131").row,130);assert.ok(reg.every(p=>p.row>=13&&p.column>0));assert.equal(new Set(reg.map(p=>p.row+":"+p.column)).size,147);});
+test("disabled, malformed callback, wrong signature, tampered quantity and unreviewed printing fail before any write",()=>{const f=fixture(),send=p=>f.ctx.routeMEPInventoryRequest_(p.api,p);assert.throws(()=>send(f.sign(f.req)),/not enabled/);f.props.MEP_RELEASE_ENABLED="YES";assert.throws(()=>send({...f.sign(f.req),callback:"alert(1)"}),/callback/);assert.throws(()=>send({...f.sign(f.req),quantityDelta:"3"}),/authorization/);assert.throws(()=>send({...f.sign(f.req),signature:"0".repeat(64)}),/authorization/);assert.throws(()=>send(f.sign({...f.req,cardId:"mep-092",variantId:"worlds-champion"})),/Unverified/);assert.equal(f.calls.length,0);});
+test("signed add and undo forward exact target and original transaction ID",()=>{const f=fixture();f.props.MEP_RELEASE_ENABLED="YES";const send=p=>f.ctx.routeMEPInventoryRequest_(p.api,f.sign(p));assert.equal(send(f.req).success,true);assert.equal(f.calls[0].expectedRow,21);assert.equal(f.calls[0].expectedColumn,8);assert.equal(f.calls[0].quantity,2);const u={...f.req,transactionId:"test_mep_undo_0001",quantityDelta:"-2",undoOf:f.req.transactionId};assert.equal(send(u).success,true);assert.equal(f.calls[1].action,"undo");assert.equal(f.calls[1].undoOf,f.req.transactionId);assert.equal(f.calls[1].expectedUndoQuantity,2);});
