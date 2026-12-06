@@ -1,0 +1,43 @@
+name: Perfect Order variant candidate validation
+on:
+  push:
+    branches: ['candidate/por-card-specific-variants']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify unchanged identities and public package
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from collections import Counter
+          from pathlib import Path
+          from schema_v1_loader import load_schema_v1_package
+          from sets.perfect_order.public_package import build_public_package
+          p = "sets/perfect_order/cards.json"
+          old = json.loads(subprocess.check_output(["git", "show", "2911c2b3bc84609980b5647e53e483ba187431d1:" + p]))["cards"]
+          new = json.loads(Path(p).read_text())["cards"]
+          assert len(old) == len(new) == 124
+          for a, b in zip(old, new, strict=True):
+              assert {k:v for k,v in a.items() if k != "variants"} == {k:v for k,v in b.items() if k != "variants"}
+              assert b["variants"] and len(set(b["variants"])) == len(b["variants"])
+          assert Counter(v for c in new for v in c["variants"]) == {"normal":74,"reverse-holo":79,"holo":56,"other":20}
+          for number in (12,21,47,53,55,62):
+              assert new[number-1]["variants"] == ["holo","other"]
+          package = build_public_package()
+          assert len(package["cards"]) == 124
+          assert all(c["variants"] == n["variants"] for c,n in zip(package["cards"],new,strict=True))
+          for manifest in sorted(Path("sets").glob("*/manifest.json")):
+              loaded = load_schema_v1_package(manifest.parent)
+              print("PASS:", loaded.set_id, len(loaded.cards))
+          print("PASS: 124 unchanged identities and images; 229 card-specific choices; all public package and schema checks passed.")
+          PY
