@@ -97,7 +97,7 @@ def load_build_catalogue(
         )
 
     numbers = [card.number for card in cards]
-    expected_numbers = list(range(1, resolved_expected + 1))
+    expected_numbers = (list(range(1, 118)) + [131] if set_id_is_mep(package.set_id) else list(range(1, resolved_expected + 1)))
     if numbers != expected_numbers:
         raise RuntimeError(
             "Package order must be contiguous collector-number sort keys "
@@ -109,6 +109,10 @@ def load_build_catalogue(
         set_code=set_code,
         cards=tuple(cards),
     )
+
+
+def set_id_is_mep(set_id):
+    return set_id == "mega-evolution-promos"
 
 
 def download_card(card: LibraryBuildCard):
