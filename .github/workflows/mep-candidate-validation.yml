@@ -1,0 +1,88 @@
+name: MEP candidate recognition validation
+on:
+  push:
+    branches: ['candidate/mep-recognizer-v1']
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install production dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Validate package and existing set catalogues
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from schema_v1_library_builder import load_build_catalogue
+          from schema_v1_loader import load_schema_v1_package
+          from sets.mega_evolution_promos.public_package import build_public_package
+          from sets.mega_evolution_promos.runtime_metadata import load_runtime_metadata
+          import json
+          p = Path("sets/mega_evolution_promos")
+          expected = list(range(1, 118)) + [131]
+          snapshot = json.loads(Path("candidate_sources/mega_evolution_promos/approved_snapshot.json").read_text())
+          pkg = load_schema_v1_package(p)
+          assert len(pkg.cards) == 118
+          for a, b in zip(pkg.cards, snapshot["cards"], strict=True):
+              assert (a["cardId"], a["number"]["sortKey"], a["name"], a["referenceImage"], a["variants"]) == (b["cardId"], b["number"], b["name"], b["referenceImage"], b["approvedVariants"])
+          assert list(load_runtime_metadata().cards_by_number) == expected
+          pub = build_public_package()
+          assert len(pub["cards"]) == 118
+          assert sum(len(c["variants"]) for c in pub["cards"]) == 147
+          assert {c["cardId"] for c in pub["cards"] if not c["variants"]} == {"mep-092", "mep-093", "mep-115", "mep-116"}
+          assert [c.number for c in load_build_catalogue(p, "mega-evolution-promos", 118).cards] == expected
+          for manifest in sorted(Path("sets").glob("*/manifest.json")):
+              other = load_schema_v1_package(manifest.parent)
+              print("Schema validation PASS:", other.set_id, len(other.cards))
+          import main
+          assert "mega-evolution-promos" in main.RECOGNIZERS
+          assert main.mega_evolution_promos_public_package() == pub
+          print("MEP catalogue, approved printings and route PASS")
+          PY
+      - name: Build real SIFT library
+        run: python schema_v1_library_builder.py --set-id mega-evolution-promos --package sets/mega_evolution_promos --expected-records 118 --output sets/mega_evolution_promos/card_library.pkl
+      - name: Check library and recognition
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import pickle
+          import numpy as np
+          from schema_v1_library_builder import load_build_catalogue, download_card
+          from sets.mega_evolution_promos import recognizer
+          p = Path("sets/mega_evolution_promos")
+          cat = load_build_catalogue(p, "mega-evolution-promos", 118)
+          expected = list(range(1, 118)) + [131]
+          with (p / "card_library.pkl").open("rb") as f:
+              data = pickle.load(f)
+          assert data["card_count"] == 118 and list(data["cards"]) == expected
+          d = data["global_descriptors"]
+          n = data["global_card_numbers"]
+          assert d.dtype == np.float32 and n.dtype == np.uint16
+          assert d.ndim == 2 and d.shape[1] == 128 and len(d) == len(n)
+          assert set(n.tolist()) == set(expected)
+          end = 0
+          for number, entry in data["cards"].items():
+              a, b = entry["descriptor_start"], entry["descriptor_end"]
+              assert a == end and b > a and np.all(n[a:b] == number)
+              assert len(entry["keypoints"]) == b - a
+              end = b
+          assert end == len(d)
+          recognizer.load_library()
+          assert recognizer.library_ready, recognizer.library_error
+          for card in (c for c in cat.cards if c.number in {1, 9, 28, 64, 92, 93, 115, 116, 131}):
+              result = recognizer.recognize_image(download_card(card))
+              assert result.get("best_match", {}).get("number") == card.number, (card.card_id, result)
+              print("Reference recognition PASS:", card.card_id)
+          recognizer.unload_library()
+          assert not recognizer.library_ready
+          recognizer.load_library()
+          assert recognizer.library_ready
+          print("PASS: 118/118 references built; zero failed downloads;", len(d), "descriptors; 9/9 reference recognition; unload/reload PASS")
+          PY
