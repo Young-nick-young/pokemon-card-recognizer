@@ -23,7 +23,7 @@ jobs:
           from schema_v1_loader import load_schema_v1_package
           base = "03b70609f3035bd92597a66f015a9a8bef982882"
           review = json.loads(Path("candidate_sources/combined_card_specific_variants/review.json").read_text())
-          counts = {"destined_rivals":(244,440),"chaos_rising":(122,211),"pitch_black":(120,204),"mega_evolution":(188,346),"phantasmal_flames":(130,244),"set_30th_celebration":(161,170)}
+          counts = {"destined_rivals":(244,454),"chaos_rising":(122,212),"pitch_black":(120,205),"mega_evolution":(188,357),"phantasmal_flames":(130,244),"set_30th_celebration":(161,170)}
           checked = 0
           choices = 0
           for entry in review["sets"]:
@@ -47,8 +47,8 @@ jobs:
               checked += n
               choices += v
               print("PASS:", key, n, v)
-          assert checked == 965 and choices == 1615
-          assert sum(len(s["sheetReconciliation"]) for s in review["sets"]) == 87
+          assert checked == 965 and choices == 1642
+          assert sum(len(s["sheetReconciliation"]) for s in review["sets"]) == 109
           for p in sorted(Path("sets").glob("*/manifest.json")):
               loaded = load_schema_v1_package(p.parent)
               print("Schema PASS:", loaded.set_id, len(loaded.cards))
