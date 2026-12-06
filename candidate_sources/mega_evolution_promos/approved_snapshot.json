@@ -1,0 +1,1309 @@
+{
+  "setId": "mega-evolution-promos",
+  "snapshotDate": "2026-12-06",
+  "status": "candidate-only",
+  "source": "Existing approved MEP inventory sheet image formulas and printing-cell notes; image downloads not yet verified",
+  "cardCount": 118,
+  "approvedPrintingCount": 147,
+  "variants": [
+    {
+      "variantId": "normal",
+      "label": "Normal"
+    },
+    {
+      "variantId": "reverse-holo",
+      "label": "Reverse Holo"
+    },
+    {
+      "variantId": "holo",
+      "label": "Holo"
+    },
+    {
+      "variantId": "cosmos-holo",
+      "label": "Cosmos Holo"
+    },
+    {
+      "variantId": "prerelease-holo",
+      "label": "Prerelease Holo"
+    },
+    {
+      "variantId": "staff-holo",
+      "label": "Staff Holo"
+    },
+    {
+      "variantId": "pokemon-center-holo",
+      "label": "Pokémon Center Holo"
+    },
+    {
+      "variantId": "pitch-black-stamp",
+      "label": "Pitch Black Stamp"
+    },
+    {
+      "variantId": "30th-celebration-holo",
+      "label": "30th Celebration Holo"
+    },
+    {
+      "variantId": "30th-celebration-cosmos",
+      "label": "30th Celebration Cosmos"
+    },
+    {
+      "variantId": "30th-celebration-pokemon-center",
+      "label": "30th Celebration Pokémon Center"
+    },
+    {
+      "variantId": "world-championships-normal",
+      "label": "World Championships Normal"
+    },
+    {
+      "variantId": "world-championships-staff",
+      "label": "World Championships Staff"
+    },
+    {
+      "variantId": "winner-normal",
+      "label": "Winner Normal"
+    },
+    {
+      "variantId": "ace-trainer-normal",
+      "label": "Ace Trainer Normal"
+    },
+    {
+      "variantId": "asia-championship",
+      "label": "Asia Championship (Review)"
+    },
+    {
+      "variantId": "worlds-top-32",
+      "label": "Worlds Top 32"
+    },
+    {
+      "variantId": "worlds-top-16",
+      "label": "Worlds Top 16"
+    },
+    {
+      "variantId": "worlds-quarter-finalist",
+      "label": "Worlds Quarter-Finalist"
+    },
+    {
+      "variantId": "worlds-semi-finalist",
+      "label": "Worlds Semi-Finalist"
+    },
+    {
+      "variantId": "worlds-finalist",
+      "label": "Worlds Finalist"
+    },
+    {
+      "variantId": "worlds-champion",
+      "label": "Worlds Champion"
+    },
+    {
+      "variantId": "game-on",
+      "label": "Game On"
+    }
+  ],
+  "cards": [
+    {
+      "cardId": "mep-001",
+      "number": 1,
+      "displayNumber": "001",
+      "name": "Meganium",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-1/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-002",
+      "number": 2,
+      "displayNumber": "002",
+      "name": "Inteleon",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-2/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-003",
+      "number": 3,
+      "displayNumber": "003",
+      "name": "Alakazam",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-3/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-004",
+      "number": 4,
+      "displayNumber": "004",
+      "name": "Lunatone",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-4/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-005",
+      "number": 5,
+      "displayNumber": "005",
+      "name": "Drifloon",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-5/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-006",
+      "number": 6,
+      "displayNumber": "006",
+      "name": "Drifblim",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-6/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-007",
+      "number": 7,
+      "displayNumber": "007",
+      "name": "Psyduck",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-7/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-008",
+      "number": 8,
+      "displayNumber": "008",
+      "name": "Golduck",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-8/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-009",
+      "number": 9,
+      "displayNumber": "009",
+      "name": "Alakazam",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-9/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-010",
+      "number": 10,
+      "displayNumber": "010",
+      "name": "Riolu",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-10/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-011",
+      "number": 11,
+      "displayNumber": "011",
+      "name": "Mega Latias ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-11/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-012",
+      "number": 12,
+      "displayNumber": "012",
+      "name": "Mega Lucario ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-12/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-013",
+      "number": 13,
+      "displayNumber": "013",
+      "name": "Mega Venusaur ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-13/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-014",
+      "number": 14,
+      "displayNumber": "014",
+      "name": "Ceruledge",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-14/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-015",
+      "number": 15,
+      "displayNumber": "015",
+      "name": "Zacian",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-15/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-016",
+      "number": 16,
+      "displayNumber": "016",
+      "name": "Flygon",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-16/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-017",
+      "number": 17,
+      "displayNumber": "017",
+      "name": "Toxtricity",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-17/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-018",
+      "number": 18,
+      "displayNumber": "018",
+      "name": "Cottonee",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-18/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-019",
+      "number": 19,
+      "displayNumber": "019",
+      "name": "Whimsicott",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-19/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-020",
+      "number": 20,
+      "displayNumber": "020",
+      "name": "Sneasel",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-20/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-021",
+      "number": 21,
+      "displayNumber": "021",
+      "name": "Weavile",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-21/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-022",
+      "number": 22,
+      "displayNumber": "022",
+      "name": "Charcadet",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-22/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-023",
+      "number": 23,
+      "displayNumber": "023",
+      "name": "Mega Charizard X ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-23/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-024",
+      "number": 24,
+      "displayNumber": "024",
+      "name": "Oricorio ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-24/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-025",
+      "number": 25,
+      "displayNumber": "025",
+      "name": "Mega Kangaskhan ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-25/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-026",
+      "number": 26,
+      "displayNumber": "026",
+      "name": "Meloetta",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-26/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-027",
+      "number": 27,
+      "displayNumber": "027",
+      "name": "Haunter",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-27/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-028",
+      "number": 28,
+      "displayNumber": "028",
+      "name": "Celebratory Fanfare",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-28/large",
+      "approvedVariants": [
+        "ace-trainer-normal"
+      ]
+    },
+    {
+      "cardId": "mep-029",
+      "number": 29,
+      "displayNumber": "029",
+      "name": "Mega Charizard X ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-29/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-030",
+      "number": 30,
+      "displayNumber": "030",
+      "name": "Mega Charizard Y ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-30/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-031",
+      "number": 31,
+      "displayNumber": "031",
+      "name": "N's Zekrom",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-31/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-032",
+      "number": 32,
+      "displayNumber": "032",
+      "name": "Mega Gardevoir ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-32/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-033",
+      "number": 33,
+      "displayNumber": "033",
+      "name": "Mega Lucario ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-33/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-034",
+      "number": 34,
+      "displayNumber": "034",
+      "name": "Mega Meganium ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-34/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-035",
+      "number": 35,
+      "displayNumber": "035",
+      "name": "Mega Emboar ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-35/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-036",
+      "number": 36,
+      "displayNumber": "036",
+      "name": "Mega Feraligatr ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-36/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-037",
+      "number": 37,
+      "displayNumber": "037",
+      "name": "Bulbasaur",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-37/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-038",
+      "number": 38,
+      "displayNumber": "038",
+      "name": "Charmander",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-38/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-039",
+      "number": 39,
+      "displayNumber": "039",
+      "name": "Squirtle",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-39/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-040",
+      "number": 40,
+      "displayNumber": "040",
+      "name": "Turtwig",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-40/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-041",
+      "number": 41,
+      "displayNumber": "041",
+      "name": "Chimchar",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-41/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-042",
+      "number": 42,
+      "displayNumber": "042",
+      "name": "Piplup",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-42/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-043",
+      "number": 43,
+      "displayNumber": "043",
+      "name": "Rowlet",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-43/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-044",
+      "number": 44,
+      "displayNumber": "044",
+      "name": "Litten",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-44/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-045",
+      "number": 45,
+      "displayNumber": "045",
+      "name": "Popplio",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-45/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-046",
+      "number": 46,
+      "displayNumber": "046",
+      "name": "Chikorita",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-46/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-047",
+      "number": 47,
+      "displayNumber": "047",
+      "name": "Cyndaquil",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-47/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-048",
+      "number": 48,
+      "displayNumber": "048",
+      "name": "Totodile",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-48/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-049",
+      "number": 49,
+      "displayNumber": "049",
+      "name": "Snivy",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-49/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-050",
+      "number": 50,
+      "displayNumber": "050",
+      "name": "Tepig",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-50/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-051",
+      "number": 51,
+      "displayNumber": "051",
+      "name": "Oshawott",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-51/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-052",
+      "number": 52,
+      "displayNumber": "052",
+      "name": "Grookey",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-52/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-053",
+      "number": 53,
+      "displayNumber": "053",
+      "name": "Scorbunny",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-53/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-054",
+      "number": 54,
+      "displayNumber": "054",
+      "name": "Sobble",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-54/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-055",
+      "number": 55,
+      "displayNumber": "055",
+      "name": "Treecko",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-55/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-056",
+      "number": 56,
+      "displayNumber": "056",
+      "name": "Torchic",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-56/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-057",
+      "number": 57,
+      "displayNumber": "057",
+      "name": "Mudkip",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-57/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-058",
+      "number": 58,
+      "displayNumber": "058",
+      "name": "Chespin",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-58/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-059",
+      "number": 59,
+      "displayNumber": "059",
+      "name": "Fennekin",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-59/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-060",
+      "number": 60,
+      "displayNumber": "060",
+      "name": "Froakie",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-60/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-061",
+      "number": 61,
+      "displayNumber": "061",
+      "name": "Sprigatito",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-61/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-062",
+      "number": 62,
+      "displayNumber": "062",
+      "name": "Fuecoco",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-62/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-063",
+      "number": 63,
+      "displayNumber": "063",
+      "name": "Quaxly",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-63/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-064",
+      "number": 64,
+      "displayNumber": "064",
+      "name": "Serperior",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-64/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-065",
+      "number": 65,
+      "displayNumber": "065",
+      "name": "Barbaracle",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-65/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-066",
+      "number": 66,
+      "displayNumber": "066",
+      "name": "Tyrantrum",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-66/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-067",
+      "number": 67,
+      "displayNumber": "067",
+      "name": "Doublade",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-67/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-068",
+      "number": 68,
+      "displayNumber": "068",
+      "name": "Makuhita",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-68/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-069",
+      "number": 69,
+      "displayNumber": "069",
+      "name": "Chikorita",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-69/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-070",
+      "number": 70,
+      "displayNumber": "070",
+      "name": "Tyrunt",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-70/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-071",
+      "number": 71,
+      "displayNumber": "071",
+      "name": "Mega Zygarde ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-71/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-072",
+      "number": 72,
+      "displayNumber": "072",
+      "name": "Mega Clefable ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-72/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-073",
+      "number": 73,
+      "displayNumber": "073",
+      "name": "Mega Gengar ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-73/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-074",
+      "number": 74,
+      "displayNumber": "074",
+      "name": "Delphox",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-74/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-075",
+      "number": 75,
+      "displayNumber": "075",
+      "name": "Ampharos",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-75/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-076",
+      "number": 76,
+      "displayNumber": "076",
+      "name": "Crobat",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-76/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-077",
+      "number": 77,
+      "displayNumber": "077",
+      "name": "Goodra",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-77/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-078",
+      "number": 78,
+      "displayNumber": "078",
+      "name": "Toxel",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-78/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-079",
+      "number": 79,
+      "displayNumber": "079",
+      "name": "Charmeleon",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-79/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-080",
+      "number": 80,
+      "displayNumber": "080",
+      "name": "Fennekin",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-80/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-081",
+      "number": 81,
+      "displayNumber": "081",
+      "name": "Mega Greninja ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-81/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-082",
+      "number": 82,
+      "displayNumber": "082",
+      "name": "Miraidon",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-82/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-083",
+      "number": 83,
+      "displayNumber": "083",
+      "name": "Slowbro",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-83/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-084",
+      "number": 84,
+      "displayNumber": "084",
+      "name": "Dhelmise",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-84/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-085",
+      "number": 85,
+      "displayNumber": "085",
+      "name": "Bastiodon",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-85/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-086",
+      "number": 86,
+      "displayNumber": "086",
+      "name": "Slowpoke",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-86/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-087",
+      "number": 87,
+      "displayNumber": "087",
+      "name": "Binacle",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-87/large",
+      "approvedVariants": [
+        "cosmos-holo"
+      ]
+    },
+    {
+      "cardId": "mep-088",
+      "number": 88,
+      "displayNumber": "088",
+      "name": "Zarude",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-88/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-089",
+      "number": 89,
+      "displayNumber": "089",
+      "name": "Mega Zeraora ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-89/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-090",
+      "number": 90,
+      "displayNumber": "090",
+      "name": "Mega Darkrai ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-90/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-091",
+      "number": 91,
+      "displayNumber": "091",
+      "name": "Mega Dragonite ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-91/large",
+      "approvedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "mep-092",
+      "number": 92,
+      "displayNumber": "092",
+      "name": "Paradise Resort",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-92/large",
+      "approvedVariants": []
+    },
+    {
+      "cardId": "mep-093",
+      "number": 93,
+      "displayNumber": "093",
+      "name": "Pikachu",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-93/large",
+      "approvedVariants": []
+    },
+    {
+      "cardId": "mep-094",
+      "number": 94,
+      "displayNumber": "094",
+      "name": "Alolan Exeggutor",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-94/large",
+      "approvedVariants": [
+        "30th-celebration-cosmos"
+      ]
+    },
+    {
+      "cardId": "mep-095",
+      "number": 95,
+      "displayNumber": "095",
+      "name": "Lucario",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-95/large",
+      "approvedVariants": [
+        "30th-celebration-cosmos"
+      ]
+    },
+    {
+      "cardId": "mep-096",
+      "number": 96,
+      "displayNumber": "096",
+      "name": "Moltres",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-96/large",
+      "approvedVariants": [
+        "30th-celebration-cosmos"
+      ]
+    },
+    {
+      "cardId": "mep-097",
+      "number": 97,
+      "displayNumber": "097",
+      "name": "Articuno",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-97/large",
+      "approvedVariants": [
+        "30th-celebration-cosmos"
+      ]
+    },
+    {
+      "cardId": "mep-098",
+      "number": 98,
+      "displayNumber": "098",
+      "name": "Zapdos",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-98/large",
+      "approvedVariants": [
+        "30th-celebration-cosmos"
+      ]
+    },
+    {
+      "cardId": "mep-099",
+      "number": 99,
+      "displayNumber": "099",
+      "name": "Greninja ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-99/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-100",
+      "number": 100,
+      "displayNumber": "100",
+      "name": "Sylveon ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-100/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-101",
+      "number": 101,
+      "displayNumber": "101",
+      "name": "Nidorina",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-101/large",
+      "approvedVariants": [
+        "30th-celebration-holo",
+        "30th-celebration-pokemon-center"
+      ]
+    },
+    {
+      "cardId": "mep-102",
+      "number": 102,
+      "displayNumber": "102",
+      "name": "Victini",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-102/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-103",
+      "number": 103,
+      "displayNumber": "103",
+      "name": "Zeraora",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-103/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-104",
+      "number": 104,
+      "displayNumber": "104",
+      "name": "Mewtwo",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-104/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-105",
+      "number": 105,
+      "displayNumber": "105",
+      "name": "Mew",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-105/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-106",
+      "number": 106,
+      "displayNumber": "106",
+      "name": "Ditto",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-106/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-107",
+      "number": 107,
+      "displayNumber": "107",
+      "name": "Pikachu ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-107/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-108",
+      "number": 108,
+      "displayNumber": "108",
+      "name": "Espeon ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-108/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-109",
+      "number": 109,
+      "displayNumber": "109",
+      "name": "Pikachu ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-109/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-110",
+      "number": 110,
+      "displayNumber": "110",
+      "name": "Umbreon ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-110/large",
+      "approvedVariants": [
+        "30th-celebration-holo"
+      ]
+    },
+    {
+      "cardId": "mep-111",
+      "number": 111,
+      "displayNumber": "111",
+      "name": "Masquerain",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-111/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-112",
+      "number": 112,
+      "displayNumber": "112",
+      "name": "Magmortar",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-112/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-113",
+      "number": 113,
+      "displayNumber": "113",
+      "name": "Enamorus",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-113/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-114",
+      "number": 114,
+      "displayNumber": "114",
+      "name": "Kommo-o",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-114/large",
+      "approvedVariants": [
+        "prerelease-holo",
+        "staff-holo"
+      ]
+    },
+    {
+      "cardId": "mep-115",
+      "number": 115,
+      "displayNumber": "115",
+      "name": "Spritzee",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-115/large",
+      "approvedVariants": []
+    },
+    {
+      "cardId": "mep-116",
+      "number": 116,
+      "displayNumber": "116",
+      "name": "Seel",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-116/large",
+      "approvedVariants": []
+    },
+    {
+      "cardId": "mep-117",
+      "number": 117,
+      "displayNumber": "117",
+      "name": "Kyogre",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-117/large",
+      "approvedVariants": [
+        "holo",
+        "pokemon-center-holo"
+      ]
+    },
+    {
+      "cardId": "mep-131",
+      "number": 131,
+      "displayNumber": "131",
+      "name": "Pokémon RUN Pikachu",
+      "referenceImage": "https://images.scrydex.com/pokemon/mep-131/large",
+      "approvedVariants": [
+        "normal"
+      ]
+    }
+  ]
+}
