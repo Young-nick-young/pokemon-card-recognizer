@@ -224,7 +224,8 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me4-12/large",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-12",
@@ -549,8 +550,7 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-29",
@@ -569,7 +569,8 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me4-30/large",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-30",
@@ -927,7 +928,8 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me4-49/large",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-49",
@@ -946,7 +948,8 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me4-50/large",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-50",
@@ -1288,8 +1291,7 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-68",
@@ -1612,8 +1614,7 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me4-85",
