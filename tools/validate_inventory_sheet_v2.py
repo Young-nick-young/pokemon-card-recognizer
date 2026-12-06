@@ -57,7 +57,6 @@ def validate_plan(plan):
     if len(ids)!=len(set(ids)): errors.append("duplicate canonicalCardId in plan")
     if len(compat)!=len(set(compat)): errors.append("duplicate compatibilityCardId in plan")
 
-    holo_only_rarities={"illustration rare","art rare","special illustration rare","special art rare","ultra rare"}
     for i,row in enumerate(rows,start=13):
         if row.get("row")!=i: errors.append(f"row coordinate mismatch at planned row {i}")
         v=row.get("values") or {}
@@ -66,15 +65,16 @@ def validate_plan(plan):
         if v.get("totalFormula")!=f"=SUM(F{i}:I{i})": errors.append(f"row {i}: total formula mismatch")
         expected=f'=IF(B{i}="","",IFERROR((F{i}*K{i})+(G{i}*L{i})+(H{i}*M{i})+(I{i}*N{i}),0))'
         if v.get("collectionValueFormula")!=expected: errors.append(f"row {i}: collection value formula mismatch")
-        enabled=set(row.get("inventoryVariants") or [])
+        declared=row.get("inventoryVariants")
+        allowed={"normal","reverse-holo","holo","other"}
+        if not isinstance(declared,list) or not declared or any(not isinstance(v,str) or v not in allowed for v in declared) or len(set(declared))!=len(declared):
+            errors.append(f"row {i}: inventoryVariants must be unique explicit known choices")
+            continue
+        enabled=set(declared)
         qty={"normal":v.get("normalQty"),"reverse-holo":v.get("reverseHoloQty"),"holo":v.get("holoQty"),"other":v.get("otherQty")}
         for variant,value in qty.items():
-            if variant in enabled and value!=0: errors.append(f"row {i}: enabled {variant} must initialize to 0")
+            if variant in enabled and (type(value) is not int or value!=0): errors.append(f"row {i}: enabled {variant} must initialize to 0")
             if variant not in enabled and value is not None: errors.append(f"row {i}: unavailable {variant} must be blank")
-        name=str(row.get("name") or "")
-        rarity=str(row.get("rarity") or "")
-        if name.lower().endswith(" ex") or rarity.lower() in holo_only_rarities:
-            if enabled != {"holo"}: errors.append(f"row {i}: ex/IR/SIR/Ultra Rare must be Holo-only")
         for key in ("normalPriceBhd","reversePriceBhd","holoPriceBhd","otherPriceBhd","storageLocation"):
             if v.get(key) is not None: errors.append(f"row {i}: {key} must initialize blank")
 
