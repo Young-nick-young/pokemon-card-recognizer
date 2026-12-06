@@ -1,8 +1,8 @@
 {
   "setId": "perfect-order",
-  "status": "REVIEW_ONLY_PENDING_SHEET_AND_SCOPE_APPROVAL",
+  "status": "SHEET_RECONCILED_PENDING_CI_AND_PRODUCTION",
   "asOf": "2026-12-06",
-  "scope": "English standard-size cards. Proposed existing inventory categories, not an exhaustive grandmaster printing list. Other is a catch-all. Do not deploy until special printing evidence and blocked inventory cells are reconciled.",
+  "scope": "English standard-size cards; proposed existing inventory categories, not an exhaustive grandmaster printing list. Other is a catch-all. Six approved inventory cells reconciled; production promotion still pending.",
   "sources": [
     {
       "url": "https://thelabtcg.com/card-list/perfect-order",
@@ -2343,5 +2343,34 @@
     "Secondary catalogue listing is not proof of every release date; unknown or future variants not guaranteed exhaustive.",
     "Six currently blank Other cells must be reviewed and enabled before offering those choices.",
     "No live inventory edits or deployment authorized in this step."
-  ]
+  ],
+  "validation": {
+    "date": "2026-12-06",
+    "sheet": {
+      "name": "Perfect Order",
+      "enabledCells": [
+        "I24",
+        "I33",
+        "I59",
+        "I65",
+        "I67",
+        "I74"
+      ],
+      "initialQuantity": 0,
+      "verifiedOnlySixUserEnteredValuesChanged": true,
+      "formattingPreserved": true
+    },
+    "frontend": {
+      "cardIdentities": 124,
+      "approvedAddUndoRequestPairs": 229,
+      "rejectedNonMatrixTargets": 267,
+      "legacyNumericCellsNotOfferedByCandidate": 138,
+      "recognitionMetadataUnchanged": true
+    },
+    "limits": [
+      "No live Add/Undo requests sent.",
+      "Existing legacy writable cells remain unchanged; frontend filtering is not backend enforcement.",
+      "Full official Prize Pack checklist not independently retrieved; special-printing coverage is not exhaustive."
+    ]
+  }
 }
