@@ -12,6 +12,12 @@ import re
 VARIANTS = ("normal", "reverse-holo", "holo", "other")
 QTY = dict(zip(VARIANTS, ("normalQty", "reverseHoloQty", "holoQty", "otherQty")))
 COLUMNS = {"normal": 6, "reverse": 7, "holo": 8, "other": 9}
+DEFINITIONS = [
+    ("normal", "Normal", "normal"),
+    ("reverse-holo", "Reverse Holo", "reverse"),
+    ("holo", "Holo", "holo"),
+    ("other", "Other", "other"),
+]
 
 
 class EvidenceError(ValueError):
@@ -62,7 +68,7 @@ def validate_evidence(manifest, catalogue, metadata, evidence):
     require(reviewed <= date.today(), "Evidence review date is in the future")
     require(evidence.get("scope") == "english-standard-size", "English standard-size review required; custom sets need a separate design")
     require(len(source_hosts(evidence.get("catalogueSources"), "Catalogue", 2)) >= 2, "Catalogue must be cross-checked against two source hosts")
-    require([v["variantId"] for v in manifest["variants"]] == list(VARIANTS), "Standard four-category onboarding only")
+    require([(v.get("variantId"),v.get("label"),v.get("inventoryKey")) for v in manifest["variants"]] == DEFINITIONS, "Standard four-category ID/label/inventory key mapping required")
     require(manifest["inventory"]["quantityColumns"] == COLUMNS, "Standard F:I inventory mapping required")
     require(manifest["inventory"]["startRow"] == 13 and manifest["inventory"]["cardIdColumn"] == 17, "Standard row 13 / Card ID Q layout required")
     require(catalogue.get("setId") == metadata.get("setId") == set_id, "Catalogue/inventory set mismatch")
@@ -96,6 +102,7 @@ def validate_evidence(manifest, catalogue, metadata, evidence):
                 deferred += 1
         require(bool(approved), card_id + ": no confirmed inventory choice")
         require(inventory[card_id].get("inventoryVariants") == approved, card_id + ": inventory differs from reviewed confirmed variants or order")
+        require(card.get("variants") == approved, card_id + ": recognition variant mirror differs from reviewed inventory")
         enabled += len(approved)
     return {"cards": len(cards), "choices": enabled, "deferred": deferred}
 
@@ -106,8 +113,7 @@ def validate_projection(manifest, catalogue, metadata, package, plan):
     require(package.get("setId") == plan.get("setId") == set_id, "Public package/plan set mismatch")
     require(plan.get("sheetName") == manifest["inventory"]["sheetName"], "Sheet plan destination mismatch")
     require(plan.get("startRow") == 13, "Sheet plan start row mismatch")
-    require([(v.get("variantId"), v.get("label")) for v in package["variants"]] ==
-            [(v["variantId"], v["label"]) for v in manifest["variants"]], "Public variant definitions mismatch")
+    require([(v.get("variantId"), v.get("label"), v.get("inventoryKey")) for v in package["variants"]] == DEFINITIONS, "Public variant definitions/column keys mismatch")
     cards = sorted(catalogue["cards"], key=lambda c: c["number"]["sortKey"])
     inventory = index(metadata["cards"], "Inventory")
     public = index(package["cards"], "Public package")
@@ -118,7 +124,7 @@ def validate_projection(manifest, catalogue, metadata, package, plan):
         cid = card["cardId"]
         expected = inventory[cid]["inventoryVariants"]
         shown, row = public[cid], rows[cid]
-        require(shown.get("variants") == row.get("inventoryVariants") == expected, cid + ": displayed variants or sheet availability drift")
+        require(card.get("variants") == shown.get("variants") == row.get("inventoryVariants") == expected, cid + ": recognition mirror, displayed variants or sheet availability drift")
         number = shown.get("number")
         display = number.get("display") if isinstance(number, dict) else number
         require(display == card["number"]["display"], cid + ": public collector number mismatch")
