@@ -889,7 +889,8 @@ def _validate_catalogue(
 
         else:
 
-            if not variants:
+            # MEP retains review-only identities without any approved inventory printing.
+            if not variants and catalogue.get("setId") != "mega-evolution-promos":
 
                 issues.append(
                     path + ".variants: expected at least one item"
