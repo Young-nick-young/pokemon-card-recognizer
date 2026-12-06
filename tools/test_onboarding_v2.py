@@ -32,7 +32,7 @@ def fixtures():
         "denominator":3,"spreadsheet_id":"synthetic-spreadsheet-id","script_url":"https://example.org/script",
         "cards":[{"number":i,"name":name,"rarity":rarity,"card_type":"Pokémon",
             "reference_image":f"https://example.org/images/{i}.png","inventory_variants":variants,
-            "variants":list(VARIANTS)} for i,(name,rarity,variants) in enumerate(zip(names,rarities,choices),1)]}
+            "variants":variants} for i,(name,rarity,variants) in enumerate(zip(names,rarities,choices),1)]}
     evidence={"evidenceVersion":1,"setId":SET_ID,"reviewedOn":date.today().isoformat(),
         "reviewer":"synthetic unit test only","scope":"english-standard-size","catalogueSources":[SOURCE_A,SOURCE_B],
         "cards":[{"cardId":f"zzt-{i:03d}","number":f"{i:03d}/003","name":name,
@@ -107,11 +107,28 @@ class OnboardingV2(unittest.TestCase):
             generate(self.definition_path,self.root,variant_evidence_path=self.evidence_path)
         self.assertFalse(self.package.exists())
 
+    def test_mirror_and_mapping_drift_block_before_writes(self):
+        original=copy.deepcopy(self.definition)
+        self.definition["cards"][1]["variants"]=list(VARIANTS)
+        save(self.definition_path,self.definition)
+        with self.assertRaises(ScaffoldError):
+            generate(self.definition_path,self.root,variant_evidence_path=self.evidence_path)
+        self.assertFalse(self.package.exists())
+        self.definition=original
+        self.definition["variants"]=[
+            {"variantId":v,"label":label,"inventoryKey":key}
+            for v,label,key in (("normal","Normal","normal"),("reverse-holo","Reverse Holo","reverse"),("holo","Holo","other"),("other","Other","holo"))
+        ]
+        save(self.definition_path,self.definition)
+        with self.assertRaises(EvidenceError):
+            generate(self.definition_path,self.root,variant_evidence_path=self.evidence_path)
+        self.assertFalse(self.package.exists())
+
     def test_real_scaffold_sheet_and_public_projection(self):
         manifest,cat,meta,plan=self.scaffold()
         self.assertEqual(meta["cards"][1]["inventoryVariants"],["holo","other"])
         self.assertEqual(meta["cards"][3]["inventoryVariants"],["holo","other"])
-        self.assertEqual(cat["cards"][1]["variants"],list(VARIANTS))
+        self.assertEqual(cat["cards"][1]["variants"],["holo","other"])
         self.assertEqual(plan["rows"][1]["values"]["otherQty"],0)
         self.assertIsNone(plan["rows"][1]["values"]["normalQty"])
         self.assertEqual(validate_plan(plan),[])
@@ -123,6 +140,9 @@ class OnboardingV2(unittest.TestCase):
         spec.loader.exec_module(mod)
         package=mod.build_public_package(self.package)
         self.assertEqual(package["cards"][1]["variants"],["holo","other"])
+        bad=copy.deepcopy(package)
+        bad["variants"][2]["inventoryKey"]="other"
+        with self.assertRaises(EvidenceError): validate_projection(manifest,cat,meta,bad,plan)
         bad=copy.deepcopy(package)
         bad["cards"][1]["variants"]=list(VARIANTS)
         with self.assertRaises(EvidenceError): validate_projection(manifest,cat,meta,bad,plan)
