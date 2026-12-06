@@ -1,6 +1,6 @@
 {
   "setId": "perfect-order",
-  "status": "REVIEW_ONLY",
+  "status": "REVIEW_ONLY_PENDING_SHEET_AND_SCOPE_APPROVAL",
   "asOf": "2026-12-06",
   "scope": "English standard-size cards. Proposed existing inventory categories, not an exhaustive grandmaster printing list. Other is a catch-all. Do not deploy until special printing evidence and blocked inventory cells are reconciled.",
   "sources": [
@@ -15,6 +15,18 @@
     {
       "url": "https://www.pokevalues.com/set/perfect-order",
       "supports": "Additional nonholo 088 and documented stamped/Cosmos/prize pack editions; not exhaustive"
+    },
+    {
+      "url": "https://play.pokemon.com/en-us/rewards/gallery/",
+      "supports": "Official Series 9 spotlight confirms Mega Starmie ex, Mega Zygarde ex, Mega Skarmory ex, Poké Pad and Meowth ex; full checklist PDF inaccessible in current session"
+    },
+    {
+      "url": "https://hobbycardindex.com/sets/perfect-order",
+      "supports": "Cross-check for six ex Prize Pack identities and selected stamped editions"
+    },
+    {
+      "url": "https://mastersetlists.com/perfect-order-master-set/",
+      "supports": "203 standard booster printings; excludes non-booster variants"
     }
   ],
   "cardCount": 124,
@@ -36,7 +48,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-002",
@@ -53,7 +67,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-003",
@@ -70,7 +86,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-004",
@@ -87,7 +105,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-005",
@@ -104,7 +124,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-006",
@@ -122,7 +144,9 @@
         "reverse-holo",
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": "Build & Battle non-holo",
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-007",
@@ -139,7 +163,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-008",
@@ -156,7 +182,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-009",
@@ -173,7 +201,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-010",
@@ -190,7 +220,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-011",
@@ -207,7 +239,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-012",
@@ -225,7 +259,9 @@
       ],
       "requiresInventoryCellReview": [
         "other"
-      ]
+      ],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-013",
@@ -242,7 +278,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-014",
@@ -259,7 +297,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-015",
@@ -276,7 +316,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-016",
@@ -291,7 +333,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-017",
@@ -308,7 +352,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-018",
@@ -325,7 +371,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-019",
@@ -343,7 +391,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-020",
@@ -360,7 +410,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-021",
@@ -378,7 +430,9 @@
       ],
       "requiresInventoryCellReview": [
         "other"
-      ]
+      ],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-022",
@@ -393,7 +447,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-023",
@@ -410,7 +466,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-024",
@@ -428,7 +486,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Retail stamped / blister holo"
     },
     {
       "cardId": "por-025",
@@ -445,7 +505,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-026",
@@ -462,7 +524,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-027",
@@ -479,7 +543,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-028",
@@ -497,7 +563,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Retail stamped / blister holo"
     },
     {
       "cardId": "por-029",
@@ -514,7 +582,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-030",
@@ -531,7 +601,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-031",
@@ -546,7 +618,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-032",
@@ -563,7 +637,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-033",
@@ -580,7 +656,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-034",
@@ -597,7 +675,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-035",
@@ -614,7 +694,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-036",
@@ -631,7 +713,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-037",
@@ -648,7 +732,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-038",
@@ -665,7 +751,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-039",
@@ -682,7 +770,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-040",
@@ -699,7 +789,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-041",
@@ -717,7 +809,9 @@
         "reverse-holo",
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": "Build & Battle non-holo",
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-042",
@@ -734,7 +828,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-043",
@@ -751,7 +847,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-044",
@@ -768,7 +866,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-045",
@@ -787,7 +887,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": "Build & Battle non-holo",
+      "specialPrintingEvidence": "Blister holo"
     },
     {
       "cardId": "por-046",
@@ -804,7 +906,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-047",
@@ -822,7 +926,9 @@
       ],
       "requiresInventoryCellReview": [
         "other"
-      ]
+      ],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-048",
@@ -840,7 +946,9 @@
         "reverse-holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-049",
@@ -858,7 +966,9 @@
         "reverse-holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-050",
@@ -876,7 +986,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Retail stamped / blister holo / Prize Pack"
     },
     {
       "cardId": "por-051",
@@ -893,7 +1005,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-052",
@@ -910,7 +1024,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-053",
@@ -928,7 +1044,9 @@
       ],
       "requiresInventoryCellReview": [
         "other"
-      ]
+      ],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-054",
@@ -945,7 +1063,9 @@
         "reverse-holo",
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-055",
@@ -963,7 +1083,9 @@
       ],
       "requiresInventoryCellReview": [
         "other"
-      ]
+      ],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-056",
@@ -980,7 +1102,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-057",
@@ -997,7 +1121,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-058",
@@ -1014,7 +1140,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-059",
@@ -1031,7 +1159,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-060",
@@ -1048,7 +1178,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-061",
@@ -1065,7 +1197,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-062",
@@ -1083,7 +1217,9 @@
       ],
       "requiresInventoryCellReview": [
         "other"
-      ]
+      ],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack"
     },
     {
       "cardId": "por-063",
@@ -1100,7 +1236,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-064",
@@ -1117,7 +1255,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-065",
@@ -1134,7 +1274,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-066",
@@ -1151,7 +1293,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-067",
@@ -1168,7 +1312,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-068",
@@ -1185,7 +1331,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-069",
@@ -1202,7 +1350,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-070",
@@ -1220,7 +1370,9 @@
         "reverse-holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack Cosmos Holo"
     },
     {
       "cardId": "por-071",
@@ -1237,7 +1389,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-072",
@@ -1254,7 +1408,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-073",
@@ -1271,7 +1427,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-074",
@@ -1288,7 +1446,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-075",
@@ -1305,7 +1465,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-076",
@@ -1323,7 +1485,9 @@
         "reverse-holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Regional Championships / Staff"
     },
     {
       "cardId": "por-077",
@@ -1340,7 +1504,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-078",
@@ -1357,7 +1523,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-079",
@@ -1374,7 +1542,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-080",
@@ -1391,7 +1561,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-081",
@@ -1409,7 +1581,9 @@
         "reverse-holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack Cosmos Holo / Master Ball League"
     },
     {
       "cardId": "por-082",
@@ -1426,7 +1600,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-083",
@@ -1443,7 +1619,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-084",
@@ -1461,7 +1639,9 @@
         "reverse-holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": "Prize Pack Cosmos Holo / 30th Celebration reverse / Professor Program listings"
     },
     {
       "cardId": "por-085",
@@ -1478,7 +1658,9 @@
         "normal",
         "reverse-holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-086",
@@ -1497,7 +1679,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": "Build & Battle non-holo",
+      "specialPrintingEvidence": "Prize Pack non-holo / Cosmos Holo"
     },
     {
       "cardId": "por-087",
@@ -1516,7 +1700,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": "Build & Battle non-holo",
+      "specialPrintingEvidence": "Prize Pack non-holo / Cosmos Holo"
     },
     {
       "cardId": "por-088",
@@ -1535,7 +1721,9 @@
         "holo",
         "other"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": "Deck non-holo (secondary catalogue)",
+      "specialPrintingEvidence": "Prize Pack non-holo / Cosmos Holo"
     },
     {
       "cardId": "por-089",
@@ -1550,7 +1738,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-090",
@@ -1565,7 +1755,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-091",
@@ -1580,7 +1772,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-092",
@@ -1595,7 +1789,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-093",
@@ -1610,7 +1806,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-094",
@@ -1625,7 +1823,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-095",
@@ -1640,7 +1840,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-096",
@@ -1655,7 +1857,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-097",
@@ -1670,7 +1874,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-098",
@@ -1685,7 +1891,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-099",
@@ -1700,7 +1908,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-100",
@@ -1715,7 +1925,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-101",
@@ -1730,7 +1942,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-102",
@@ -1745,7 +1959,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-103",
@@ -1760,7 +1976,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-104",
@@ -1775,7 +1993,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-105",
@@ -1790,7 +2010,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-106",
@@ -1805,7 +2027,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-107",
@@ -1820,7 +2044,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-108",
@@ -1835,7 +2061,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-109",
@@ -1850,7 +2078,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-110",
@@ -1865,7 +2095,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-111",
@@ -1880,7 +2112,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-112",
@@ -1895,7 +2129,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-113",
@@ -1910,7 +2146,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-114",
@@ -1925,7 +2163,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-115",
@@ -1940,7 +2180,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-116",
@@ -1955,7 +2197,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-117",
@@ -1970,7 +2214,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-118",
@@ -1985,7 +2231,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-119",
@@ -2000,7 +2248,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-120",
@@ -2015,7 +2265,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-121",
@@ -2030,7 +2282,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-122",
@@ -2045,7 +2299,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-123",
@@ -2060,7 +2316,9 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     },
     {
       "cardId": "por-124",
@@ -2075,7 +2333,15 @@
       "proposedVariants": [
         "holo"
       ],
-      "requiresInventoryCellReview": []
+      "requiresInventoryCellReview": [],
+      "additionalNormalEvidence": null,
+      "specialPrintingEvidence": null
     }
+  ],
+  "limitations": [
+    "Other is an aggregated inventory category, not a distinct printing.",
+    "Secondary catalogue listing is not proof of every release date; unknown or future variants not guaranteed exhaustive.",
+    "Six currently blank Other cells must be reviewed and enabled before offering those choices.",
+    "No live inventory edits or deployment authorized in this step."
   ]
 }
