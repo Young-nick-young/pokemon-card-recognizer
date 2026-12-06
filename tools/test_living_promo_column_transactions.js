@@ -14,3 +14,5 @@ test("review, size and release gates",()=>{for(const change of [{reviewed:false}
 test("duplicate payload changes rejected",()=>{const a=planTransaction(registry,[],add,snapshot());assert.throws(()=>planTransaction(registry,[a.append],{...add,quantity:3},snapshot()));});
 
 test("append-only extended column uses stable cell and rejects missing header",()=>{const x=p("worlds-champion",61,104,"mep-092"),s=snapshot();s.cardIds[104]="MEP-092";s.cardNumbers[104]="092";s.approvedCells["104:61"]=x.printingId;const req={...add,cardId:x.cardId,printingId:x.printingId,variantId:x.variantId,expectedRow:104,expectedColumn:61};assert.equal(planTransaction([...registry,x],[],req,s).event.column,61);s.headers=s.headers.slice(0,55);assert.throws(()=>planTransaction([...registry,x],[],req,s));});
+
+test("actual hidden evidence header does not mask inventory identity",()=>{const s=snapshot();s.headers[52]="Card ID";s.headers[53]="Printing ID";s.headers[54]="Status";assert.equal(planTransaction(registry,[],add,s).quantity,2);s.headers[43]="Card ID";assert.throws(()=>planTransaction(registry,[],add,s));});
