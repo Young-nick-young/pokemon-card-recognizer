@@ -172,10 +172,12 @@ def validate_sheet_snapshot(recognizer_root: Path, set_id: str, snapshot: Path, 
         actual = read_json(snapshot)
         from variant_evidence import validate_snapshot_destination
         config = (apps_script_root / (python_name(set_id) + "_config.gs")).read_text(encoding="utf-8")
-        match = re.search(r'\\bspreadsheetId\\s*:\\s*"([^"]+)"', config)
+        match = re.search(r'spreadsheetId[ \t]*:[ \t]*"([^"]+)"', config)
         validate_snapshot_destination(actual, plan, match.group(1) if match else None)
         errors = validate_plan(plan)
         errors.extend(validate_snapshot(plan, actual))
+        from variant_evidence import validate_snapshot_cells
+        validate_snapshot_cells(actual, plan)
     finally:
         if sys.path and sys.path[0] == str(TOOLS):
             sys.path.pop(0)
@@ -299,7 +301,7 @@ def main(argv=None):
             scaffold(definition, recognizer_root, frontend_root, apps_script_root, candidate_output_root, args.variant_evidence.resolve())
         else:
             set_id = str(args.set_id).strip().lower()
-            print("Stage 1/4 — Existing set regression mode (no scaffold changes)")
+            print("Stage 1/5 — Existing set regression mode (no scaffold changes)")
 
         manifest = load_manifest(recognizer_root, set_id)
 
@@ -307,7 +309,7 @@ def main(argv=None):
             print("Stage 2/5 — Build recognition library for", set_id)
             build_one_library(recognizer_root, set_id)
         else:
-            print("Stage 2/4 — Recognition-library build skipped")
+            print("Stage 2/5 — Recognition-library build skipped")
 
         print("Stage 3/5 — Schema / inventory / integration validation")
         if not validate_set(
