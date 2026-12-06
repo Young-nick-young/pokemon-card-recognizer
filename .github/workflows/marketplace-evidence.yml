@@ -27,3 +27,4 @@ jobs:
       - run: node --test tools/test_living_promo_column_transactions.js
       - run: node --test tools/test_plan_mep_extra_columns.js
       - run: node --test tools/test_mep_apps_script_staging.js
+      - run: node --test tools/test_mep_preview_bridge.js
