@@ -43,7 +43,8 @@ def main():
         from sets.mega_evolution_promos.public_package import build_public_package
         public=build_public_package()
         assert len(public["cards"])==118 and public["cards"][-1]["number"]=="131"
-        assert public["inventoryWritesEnabled"] is False and all(not c["variants"] for c in public["cards"])
+        assert public["inventoryWritesEnabled"] is False and sum(len(c["variants"]) for c in public["cards"]) == 147
+        assert sum(bool(c["variants"]) for c in public["cards"]) == 114
         assert library["card_count"]==118
         assert list(library["cards"])==list(range(1,118))+[131]
         assert set(np.unique(library["global_card_numbers"]))==set(range(1,118))|{131}
