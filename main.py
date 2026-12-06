@@ -43,6 +43,9 @@ from sets.phantasmal_flames.public_package import (
     build_public_package as build_phantasmal_flames_public_package
 )
 
+from sets.mega_evolution_promos import recognizer as mega_evolution_promos
+from sets.mega_evolution_promos.public_package import build_public_package as build_mep_public_package
+
 from sets.set_30th_c import recognizer as set_30th_c
 from sets.set_30th_c.public_package import (
     build_public_package as build_set_30th_c_public_package
@@ -112,7 +115,8 @@ RECOGNIZERS = {
     "30th-celebration": set_30th_celebration,
     "mega-evolution": mega_evolution,
     "phantasmal-flames": phantasmal_flames,
-    "30th-c": set_30th_c
+    "30th-c": set_30th_c,
+    "mega-evolution-promos": mega_evolution_promos
 }
 
 
@@ -160,7 +164,10 @@ SET_ALIASES = {
     "30th_c": "30th-c",
     "30cc": "30th-c",
     "me55c": "30th-c",
-    "30th-classic-collection": "30th-c"
+    "30th-classic-collection": "30th-c",
+    "mega-evolution-promos": "mega-evolution-promos",
+    "mega_evolution_promos": "mega-evolution-promos",
+    "mep": "mega-evolution-promos"
 }
 
 
@@ -403,7 +410,8 @@ def root():
                 phantasmal_flames.get_status(),
 
             "30th-c":
-                set_30th_c.get_status()
+                set_30th_c.get_status(),
+            "mega-evolution-promos": mega_evolution_promos.get_status()
         }
     }
 
@@ -523,6 +531,14 @@ def set_30th_c_public_package():
 # =========================================================
 # SET STATUS
 # =========================================================
+
+@app.get("/api/v1/sets/mega-evolution-promos/package")
+def mep_public_package():
+    try:
+        return build_mep_public_package()
+    except Exception as error:
+        raise HTTPException(status_code=503, detail={"error": "MEP package unavailable"}) from error
+
 
 @app.get("/status/{set_id}")
 def set_status(set_id: str):
