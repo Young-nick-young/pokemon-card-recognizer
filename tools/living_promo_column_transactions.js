@@ -14,8 +14,9 @@
     if(!snapshot||snapshot.workbookId!==BOOK||snapshot.sheetId!==TAB||snapshot.headerRow!==12||!Array.isArray(snapshot.headers)||!snapshot.cardIds||!snapshot.cardNumbers)fail("Wrong workbook or sheet snapshot");
     const h=snapshot.headers, label=VARIANTS[target.variantId];
     if(!label||h[0]!=="Image"||h[1]!=="Card #"||h[2]!=="Card Name")fail("Wrong sheet schema");
-    const idIndex=h.indexOf("Card ID"), total=h.indexOf("Total");
-    if(idIndex!==40||h.lastIndexOf("Card ID")!==idIndex||total!==21||h.lastIndexOf("Total")!==total||target.column!==COLUMNS[target.variantId]||h[target.column-1]!==label||h.indexOf(label)!==h.lastIndexOf(label))fail("Variant column mismatch");
+    const total=h.indexOf("Total");
+    // The hidden review evidence deliberately has its own Card ID header at column 53.
+    if(h[40]!=="Card ID"||h.some((v,i)=>v==="Card ID"&&i!==40&&i!==52)||(h[52]==="Card ID"&&(h[53]!=="Printing ID"||h[54]!=="Status"))||total!==21||h.lastIndexOf("Total")!==total||target.column!==COLUMNS[target.variantId]||h[target.column-1]!==label||h.indexOf(label)!==h.lastIndexOf(label))fail("Variant column mismatch");
     if(snapshot.cardIds[target.row]!==target.cardId.toUpperCase()||String(snapshot.cardNumbers[target.row]).padStart(3,"0")!==target.cardId.slice(-3))fail("Wrong observed card identity");
     if(!snapshot.approvedCells||snapshot.approvedCells[target.row+":"+target.column]!==target.printingId)fail("Observed cell is not approved for this printing");
   }
