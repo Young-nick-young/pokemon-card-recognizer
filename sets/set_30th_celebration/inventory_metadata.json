@@ -459,6 +459,7 @@
       "rarity": "Common",
       "cardType": "Pokémon",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
@@ -507,7 +508,8 @@
       "rarity": "Rare",
       "cardType": "Pokémon",
       "inventoryVariants": [
-        "holo"
+        "holo",
+        "other"
       ]
     },
     {
@@ -915,6 +917,7 @@
       "rarity": "Common",
       "cardType": "Pokémon",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
@@ -931,7 +934,8 @@
       "rarity": "Common",
       "cardType": "Pokémon",
       "inventoryVariants": [
-        "holo"
+        "holo",
+        "other"
       ]
     },
     {
@@ -939,6 +943,7 @@
       "rarity": "Common",
       "cardType": "Pokémon",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
@@ -947,6 +952,7 @@
       "rarity": "Common",
       "cardType": "Pokémon",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
@@ -1011,6 +1017,7 @@
       "rarity": "Common",
       "cardType": "Trainer",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
@@ -1019,6 +1026,7 @@
       "rarity": "Common",
       "cardType": "Trainer",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
@@ -1027,6 +1035,7 @@
       "rarity": "Common",
       "cardType": "Trainer",
       "inventoryVariants": [
+        "reverse-holo",
         "holo"
       ]
     },
