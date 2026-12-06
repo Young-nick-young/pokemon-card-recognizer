@@ -98,7 +98,10 @@ def load_build_catalogue(
 
     numbers = [card.number for card in cards]
     expected_numbers = list(range(1, resolved_expected + 1))
-    if numbers != expected_numbers:
+    if package.set_id == "mega-evolution-promos":
+        if numbers != sorted(set(numbers)) or any(n > 65535 for n in numbers):
+            raise RuntimeError("MEP collector numbers must be unique, ordered and uint16-compatible.")
+    elif numbers != expected_numbers:
         raise RuntimeError(
             "Package order must be contiguous collector-number sort keys "
             f"1 through {resolved_expected}."
