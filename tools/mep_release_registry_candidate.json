@@ -1,0 +1,1107 @@
+{
+  "status": "REVIEWED_RELEASE_CANDIDATE",
+  "setId": "mega-evolution-promos",
+  "asOf": "2026-12-06",
+  "sources": [
+    "https://tcgpromos.com/sets/mep",
+    "https://bulbapedia.bulbagarden.net/wiki/MEP",
+    "https://tcgpromos.com/sealed-sets/mep",
+    "https://tcgpromos.com/pokemon-prerelease-promo-cards",
+    "https://tcgpromos.com/cards/pokemon-mep-101-pokemon-center"
+  ],
+  "scope": "Standard size only, listed finish and distinct stamp as corroborated by candidate marketplace records and specialist release catalogue; not exhaustive or official printing authority.",
+  "registry": [
+    {
+      "cardId": "mep-001",
+      "number": 1,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-001:prerelease-holo",
+      "row": 13
+    },
+    {
+      "cardId": "mep-001",
+      "number": 1,
+      "variantId": "staff-holo",
+      "printingId": "mep-001:staff-holo",
+      "row": 13
+    },
+    {
+      "cardId": "mep-002",
+      "number": 2,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-002:prerelease-holo",
+      "row": 14
+    },
+    {
+      "cardId": "mep-002",
+      "number": 2,
+      "variantId": "staff-holo",
+      "printingId": "mep-002:staff-holo",
+      "row": 14
+    },
+    {
+      "cardId": "mep-003",
+      "number": 3,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-003:prerelease-holo",
+      "row": 15
+    },
+    {
+      "cardId": "mep-003",
+      "number": 3,
+      "variantId": "staff-holo",
+      "printingId": "mep-003:staff-holo",
+      "row": 15
+    },
+    {
+      "cardId": "mep-004",
+      "number": 4,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-004:prerelease-holo",
+      "row": 16
+    },
+    {
+      "cardId": "mep-004",
+      "number": 4,
+      "variantId": "staff-holo",
+      "printingId": "mep-004:staff-holo",
+      "row": 16
+    },
+    {
+      "cardId": "mep-005",
+      "number": 5,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-005:cosmos-holo",
+      "row": 17
+    },
+    {
+      "cardId": "mep-006",
+      "number": 6,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-006:cosmos-holo",
+      "row": 18
+    },
+    {
+      "cardId": "mep-007",
+      "number": 7,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-007:cosmos-holo",
+      "row": 19
+    },
+    {
+      "cardId": "mep-008",
+      "number": 8,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-008:cosmos-holo",
+      "row": 20
+    },
+    {
+      "cardId": "mep-009",
+      "number": 9,
+      "variantId": "holo",
+      "printingId": "mep-009:holo",
+      "row": 21
+    },
+    {
+      "cardId": "mep-009",
+      "number": 9,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-009:pokemon-center-holo",
+      "row": 21
+    },
+    {
+      "cardId": "mep-010",
+      "number": 10,
+      "variantId": "holo",
+      "printingId": "mep-010:holo",
+      "row": 22
+    },
+    {
+      "cardId": "mep-010",
+      "number": 10,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-010:pokemon-center-holo",
+      "row": 22
+    },
+    {
+      "cardId": "mep-011",
+      "number": 11,
+      "variantId": "holo",
+      "printingId": "mep-011:holo",
+      "row": 23
+    },
+    {
+      "cardId": "mep-012",
+      "number": 12,
+      "variantId": "holo",
+      "printingId": "mep-012:holo",
+      "row": 24
+    },
+    {
+      "cardId": "mep-013",
+      "number": 13,
+      "variantId": "holo",
+      "printingId": "mep-013:holo",
+      "row": 25
+    },
+    {
+      "cardId": "mep-014",
+      "number": 14,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-014:prerelease-holo",
+      "row": 26
+    },
+    {
+      "cardId": "mep-014",
+      "number": 14,
+      "variantId": "staff-holo",
+      "printingId": "mep-014:staff-holo",
+      "row": 26
+    },
+    {
+      "cardId": "mep-015",
+      "number": 15,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-015:prerelease-holo",
+      "row": 27
+    },
+    {
+      "cardId": "mep-015",
+      "number": 15,
+      "variantId": "staff-holo",
+      "printingId": "mep-015:staff-holo",
+      "row": 27
+    },
+    {
+      "cardId": "mep-016",
+      "number": 16,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-016:prerelease-holo",
+      "row": 28
+    },
+    {
+      "cardId": "mep-016",
+      "number": 16,
+      "variantId": "staff-holo",
+      "printingId": "mep-016:staff-holo",
+      "row": 28
+    },
+    {
+      "cardId": "mep-017",
+      "number": 17,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-017:prerelease-holo",
+      "row": 29
+    },
+    {
+      "cardId": "mep-017",
+      "number": 17,
+      "variantId": "staff-holo",
+      "printingId": "mep-017:staff-holo",
+      "row": 29
+    },
+    {
+      "cardId": "mep-018",
+      "number": 18,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-018:cosmos-holo",
+      "row": 30
+    },
+    {
+      "cardId": "mep-019",
+      "number": 19,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-019:cosmos-holo",
+      "row": 31
+    },
+    {
+      "cardId": "mep-020",
+      "number": 20,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-020:cosmos-holo",
+      "row": 32
+    },
+    {
+      "cardId": "mep-021",
+      "number": 21,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-021:cosmos-holo",
+      "row": 33
+    },
+    {
+      "cardId": "mep-022",
+      "number": 22,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-022:pokemon-center-holo",
+      "row": 34
+    },
+    {
+      "cardId": "mep-022",
+      "number": 22,
+      "variantId": "holo",
+      "printingId": "mep-022:holo",
+      "row": 34
+    },
+    {
+      "cardId": "mep-023",
+      "number": 23,
+      "variantId": "holo",
+      "printingId": "mep-023:holo",
+      "row": 35
+    },
+    {
+      "cardId": "mep-024",
+      "number": 24,
+      "variantId": "holo",
+      "printingId": "mep-024:holo",
+      "row": 36
+    },
+    {
+      "cardId": "mep-025",
+      "number": 25,
+      "variantId": "holo",
+      "printingId": "mep-025:holo",
+      "row": 37
+    },
+    {
+      "cardId": "mep-026",
+      "number": 26,
+      "variantId": "holo",
+      "printingId": "mep-026:holo",
+      "row": 38
+    },
+    {
+      "cardId": "mep-027",
+      "number": 27,
+      "variantId": "holo",
+      "printingId": "mep-027:holo",
+      "row": 39
+    },
+    {
+      "cardId": "mep-028",
+      "number": 28,
+      "variantId": "ace-trainer-normal",
+      "printingId": "mep-028:ace-trainer-normal",
+      "row": 40
+    },
+    {
+      "cardId": "mep-029",
+      "number": 29,
+      "variantId": "holo",
+      "printingId": "mep-029:holo",
+      "row": 41
+    },
+    {
+      "cardId": "mep-030",
+      "number": 30,
+      "variantId": "holo",
+      "printingId": "mep-030:holo",
+      "row": 42
+    },
+    {
+      "cardId": "mep-031",
+      "number": 31,
+      "variantId": "holo",
+      "printingId": "mep-031:holo",
+      "row": 43
+    },
+    {
+      "cardId": "mep-031",
+      "number": 31,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-031:pokemon-center-holo",
+      "row": 43
+    },
+    {
+      "cardId": "mep-032",
+      "number": 32,
+      "variantId": "holo",
+      "printingId": "mep-032:holo",
+      "row": 44
+    },
+    {
+      "cardId": "mep-033",
+      "number": 33,
+      "variantId": "holo",
+      "printingId": "mep-033:holo",
+      "row": 45
+    },
+    {
+      "cardId": "mep-034",
+      "number": 34,
+      "variantId": "holo",
+      "printingId": "mep-034:holo",
+      "row": 46
+    },
+    {
+      "cardId": "mep-035",
+      "number": 35,
+      "variantId": "holo",
+      "printingId": "mep-035:holo",
+      "row": 47
+    },
+    {
+      "cardId": "mep-036",
+      "number": 36,
+      "variantId": "holo",
+      "printingId": "mep-036:holo",
+      "row": 48
+    },
+    {
+      "cardId": "mep-037",
+      "number": 37,
+      "variantId": "holo",
+      "printingId": "mep-037:holo",
+      "row": 49
+    },
+    {
+      "cardId": "mep-038",
+      "number": 38,
+      "variantId": "holo",
+      "printingId": "mep-038:holo",
+      "row": 50
+    },
+    {
+      "cardId": "mep-039",
+      "number": 39,
+      "variantId": "holo",
+      "printingId": "mep-039:holo",
+      "row": 51
+    },
+    {
+      "cardId": "mep-040",
+      "number": 40,
+      "variantId": "holo",
+      "printingId": "mep-040:holo",
+      "row": 52
+    },
+    {
+      "cardId": "mep-041",
+      "number": 41,
+      "variantId": "holo",
+      "printingId": "mep-041:holo",
+      "row": 53
+    },
+    {
+      "cardId": "mep-042",
+      "number": 42,
+      "variantId": "holo",
+      "printingId": "mep-042:holo",
+      "row": 54
+    },
+    {
+      "cardId": "mep-043",
+      "number": 43,
+      "variantId": "holo",
+      "printingId": "mep-043:holo",
+      "row": 55
+    },
+    {
+      "cardId": "mep-044",
+      "number": 44,
+      "variantId": "holo",
+      "printingId": "mep-044:holo",
+      "row": 56
+    },
+    {
+      "cardId": "mep-045",
+      "number": 45,
+      "variantId": "holo",
+      "printingId": "mep-045:holo",
+      "row": 57
+    },
+    {
+      "cardId": "mep-046",
+      "number": 46,
+      "variantId": "holo",
+      "printingId": "mep-046:holo",
+      "row": 58
+    },
+    {
+      "cardId": "mep-047",
+      "number": 47,
+      "variantId": "holo",
+      "printingId": "mep-047:holo",
+      "row": 59
+    },
+    {
+      "cardId": "mep-048",
+      "number": 48,
+      "variantId": "holo",
+      "printingId": "mep-048:holo",
+      "row": 60
+    },
+    {
+      "cardId": "mep-049",
+      "number": 49,
+      "variantId": "holo",
+      "printingId": "mep-049:holo",
+      "row": 61
+    },
+    {
+      "cardId": "mep-050",
+      "number": 50,
+      "variantId": "holo",
+      "printingId": "mep-050:holo",
+      "row": 62
+    },
+    {
+      "cardId": "mep-051",
+      "number": 51,
+      "variantId": "holo",
+      "printingId": "mep-051:holo",
+      "row": 63
+    },
+    {
+      "cardId": "mep-052",
+      "number": 52,
+      "variantId": "holo",
+      "printingId": "mep-052:holo",
+      "row": 64
+    },
+    {
+      "cardId": "mep-053",
+      "number": 53,
+      "variantId": "holo",
+      "printingId": "mep-053:holo",
+      "row": 65
+    },
+    {
+      "cardId": "mep-054",
+      "number": 54,
+      "variantId": "holo",
+      "printingId": "mep-054:holo",
+      "row": 66
+    },
+    {
+      "cardId": "mep-055",
+      "number": 55,
+      "variantId": "holo",
+      "printingId": "mep-055:holo",
+      "row": 67
+    },
+    {
+      "cardId": "mep-056",
+      "number": 56,
+      "variantId": "holo",
+      "printingId": "mep-056:holo",
+      "row": 68
+    },
+    {
+      "cardId": "mep-057",
+      "number": 57,
+      "variantId": "holo",
+      "printingId": "mep-057:holo",
+      "row": 69
+    },
+    {
+      "cardId": "mep-058",
+      "number": 58,
+      "variantId": "holo",
+      "printingId": "mep-058:holo",
+      "row": 70
+    },
+    {
+      "cardId": "mep-059",
+      "number": 59,
+      "variantId": "holo",
+      "printingId": "mep-059:holo",
+      "row": 71
+    },
+    {
+      "cardId": "mep-060",
+      "number": 60,
+      "variantId": "holo",
+      "printingId": "mep-060:holo",
+      "row": 72
+    },
+    {
+      "cardId": "mep-061",
+      "number": 61,
+      "variantId": "holo",
+      "printingId": "mep-061:holo",
+      "row": 73
+    },
+    {
+      "cardId": "mep-062",
+      "number": 62,
+      "variantId": "holo",
+      "printingId": "mep-062:holo",
+      "row": 74
+    },
+    {
+      "cardId": "mep-063",
+      "number": 63,
+      "variantId": "holo",
+      "printingId": "mep-063:holo",
+      "row": 75
+    },
+    {
+      "cardId": "mep-064",
+      "number": 64,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-064:prerelease-holo",
+      "row": 76
+    },
+    {
+      "cardId": "mep-064",
+      "number": 64,
+      "variantId": "staff-holo",
+      "printingId": "mep-064:staff-holo",
+      "row": 76
+    },
+    {
+      "cardId": "mep-065",
+      "number": 65,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-065:prerelease-holo",
+      "row": 77
+    },
+    {
+      "cardId": "mep-065",
+      "number": 65,
+      "variantId": "staff-holo",
+      "printingId": "mep-065:staff-holo",
+      "row": 77
+    },
+    {
+      "cardId": "mep-066",
+      "number": 66,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-066:prerelease-holo",
+      "row": 78
+    },
+    {
+      "cardId": "mep-066",
+      "number": 66,
+      "variantId": "staff-holo",
+      "printingId": "mep-066:staff-holo",
+      "row": 78
+    },
+    {
+      "cardId": "mep-067",
+      "number": 67,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-067:prerelease-holo",
+      "row": 79
+    },
+    {
+      "cardId": "mep-067",
+      "number": 67,
+      "variantId": "staff-holo",
+      "printingId": "mep-067:staff-holo",
+      "row": 79
+    },
+    {
+      "cardId": "mep-068",
+      "number": 68,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-068:cosmos-holo",
+      "row": 80
+    },
+    {
+      "cardId": "mep-069",
+      "number": 69,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-069:cosmos-holo",
+      "row": 81
+    },
+    {
+      "cardId": "mep-070",
+      "number": 70,
+      "variantId": "holo",
+      "printingId": "mep-070:holo",
+      "row": 82
+    },
+    {
+      "cardId": "mep-070",
+      "number": 70,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-070:pokemon-center-holo",
+      "row": 82
+    },
+    {
+      "cardId": "mep-071",
+      "number": 71,
+      "variantId": "holo",
+      "printingId": "mep-071:holo",
+      "row": 83
+    },
+    {
+      "cardId": "mep-072",
+      "number": 72,
+      "variantId": "holo",
+      "printingId": "mep-072:holo",
+      "row": 84
+    },
+    {
+      "cardId": "mep-073",
+      "number": 73,
+      "variantId": "holo",
+      "printingId": "mep-073:holo",
+      "row": 85
+    },
+    {
+      "cardId": "mep-074",
+      "number": 74,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-074:prerelease-holo",
+      "row": 86
+    },
+    {
+      "cardId": "mep-074",
+      "number": 74,
+      "variantId": "staff-holo",
+      "printingId": "mep-074:staff-holo",
+      "row": 86
+    },
+    {
+      "cardId": "mep-075",
+      "number": 75,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-075:prerelease-holo",
+      "row": 87
+    },
+    {
+      "cardId": "mep-075",
+      "number": 75,
+      "variantId": "staff-holo",
+      "printingId": "mep-075:staff-holo",
+      "row": 87
+    },
+    {
+      "cardId": "mep-076",
+      "number": 76,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-076:prerelease-holo",
+      "row": 88
+    },
+    {
+      "cardId": "mep-076",
+      "number": 76,
+      "variantId": "staff-holo",
+      "printingId": "mep-076:staff-holo",
+      "row": 88
+    },
+    {
+      "cardId": "mep-077",
+      "number": 77,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-077:prerelease-holo",
+      "row": 89
+    },
+    {
+      "cardId": "mep-077",
+      "number": 77,
+      "variantId": "staff-holo",
+      "printingId": "mep-077:staff-holo",
+      "row": 89
+    },
+    {
+      "cardId": "mep-078",
+      "number": 78,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-078:cosmos-holo",
+      "row": 90
+    },
+    {
+      "cardId": "mep-079",
+      "number": 79,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-079:cosmos-holo",
+      "row": 91
+    },
+    {
+      "cardId": "mep-080",
+      "number": 80,
+      "variantId": "holo",
+      "printingId": "mep-080:holo",
+      "row": 92
+    },
+    {
+      "cardId": "mep-080",
+      "number": 80,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-080:pokemon-center-holo",
+      "row": 92
+    },
+    {
+      "cardId": "mep-081",
+      "number": 81,
+      "variantId": "holo",
+      "printingId": "mep-081:holo",
+      "row": 93
+    },
+    {
+      "cardId": "mep-082",
+      "number": 82,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-082:prerelease-holo",
+      "row": 94
+    },
+    {
+      "cardId": "mep-082",
+      "number": 82,
+      "variantId": "staff-holo",
+      "printingId": "mep-082:staff-holo",
+      "row": 94
+    },
+    {
+      "cardId": "mep-083",
+      "number": 83,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-083:prerelease-holo",
+      "row": 95
+    },
+    {
+      "cardId": "mep-083",
+      "number": 83,
+      "variantId": "staff-holo",
+      "printingId": "mep-083:staff-holo",
+      "row": 95
+    },
+    {
+      "cardId": "mep-084",
+      "number": 84,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-084:prerelease-holo",
+      "row": 96
+    },
+    {
+      "cardId": "mep-084",
+      "number": 84,
+      "variantId": "staff-holo",
+      "printingId": "mep-084:staff-holo",
+      "row": 96
+    },
+    {
+      "cardId": "mep-085",
+      "number": 85,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-085:prerelease-holo",
+      "row": 97
+    },
+    {
+      "cardId": "mep-085",
+      "number": 85,
+      "variantId": "staff-holo",
+      "printingId": "mep-085:staff-holo",
+      "row": 97
+    },
+    {
+      "cardId": "mep-086",
+      "number": 86,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-086:cosmos-holo",
+      "row": 98
+    },
+    {
+      "cardId": "mep-087",
+      "number": 87,
+      "variantId": "cosmos-holo",
+      "printingId": "mep-087:cosmos-holo",
+      "row": 99
+    },
+    {
+      "cardId": "mep-088",
+      "number": 88,
+      "variantId": "holo",
+      "printingId": "mep-088:holo",
+      "row": 100
+    },
+    {
+      "cardId": "mep-088",
+      "number": 88,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-088:pokemon-center-holo",
+      "row": 100
+    },
+    {
+      "cardId": "mep-089",
+      "number": 89,
+      "variantId": "holo",
+      "printingId": "mep-089:holo",
+      "row": 101
+    },
+    {
+      "cardId": "mep-090",
+      "number": 90,
+      "variantId": "holo",
+      "printingId": "mep-090:holo",
+      "row": 102
+    },
+    {
+      "cardId": "mep-091",
+      "number": 91,
+      "variantId": "holo",
+      "printingId": "mep-091:holo",
+      "row": 103
+    },
+    {
+      "cardId": "mep-094",
+      "number": 94,
+      "variantId": "30th-celebration-cosmos",
+      "printingId": "mep-094:30th-celebration-cosmos",
+      "row": 106
+    },
+    {
+      "cardId": "mep-095",
+      "number": 95,
+      "variantId": "30th-celebration-cosmos",
+      "printingId": "mep-095:30th-celebration-cosmos",
+      "row": 107
+    },
+    {
+      "cardId": "mep-096",
+      "number": 96,
+      "variantId": "30th-celebration-cosmos",
+      "printingId": "mep-096:30th-celebration-cosmos",
+      "row": 108
+    },
+    {
+      "cardId": "mep-097",
+      "number": 97,
+      "variantId": "30th-celebration-cosmos",
+      "printingId": "mep-097:30th-celebration-cosmos",
+      "row": 109
+    },
+    {
+      "cardId": "mep-098",
+      "number": 98,
+      "variantId": "30th-celebration-cosmos",
+      "printingId": "mep-098:30th-celebration-cosmos",
+      "row": 110
+    },
+    {
+      "cardId": "mep-099",
+      "number": 99,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-099:30th-celebration-holo",
+      "row": 111
+    },
+    {
+      "cardId": "mep-100",
+      "number": 100,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-100:30th-celebration-holo",
+      "row": 112
+    },
+    {
+      "cardId": "mep-101",
+      "number": 101,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-101:30th-celebration-holo",
+      "row": 113
+    },
+    {
+      "cardId": "mep-101",
+      "number": 101,
+      "variantId": "30th-celebration-pokemon-center",
+      "printingId": "mep-101:30th-celebration-pokemon-center",
+      "row": 113
+    },
+    {
+      "cardId": "mep-102",
+      "number": 102,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-102:30th-celebration-holo",
+      "row": 114
+    },
+    {
+      "cardId": "mep-103",
+      "number": 103,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-103:30th-celebration-holo",
+      "row": 115
+    },
+    {
+      "cardId": "mep-104",
+      "number": 104,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-104:30th-celebration-holo",
+      "row": 116
+    },
+    {
+      "cardId": "mep-105",
+      "number": 105,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-105:30th-celebration-holo",
+      "row": 117
+    },
+    {
+      "cardId": "mep-106",
+      "number": 106,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-106:30th-celebration-holo",
+      "row": 118
+    },
+    {
+      "cardId": "mep-107",
+      "number": 107,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-107:30th-celebration-holo",
+      "row": 119
+    },
+    {
+      "cardId": "mep-108",
+      "number": 108,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-108:30th-celebration-holo",
+      "row": 120
+    },
+    {
+      "cardId": "mep-109",
+      "number": 109,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-109:30th-celebration-holo",
+      "row": 121
+    },
+    {
+      "cardId": "mep-110",
+      "number": 110,
+      "variantId": "30th-celebration-holo",
+      "printingId": "mep-110:30th-celebration-holo",
+      "row": 122
+    },
+    {
+      "cardId": "mep-111",
+      "number": 111,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-111:prerelease-holo",
+      "row": 123
+    },
+    {
+      "cardId": "mep-111",
+      "number": 111,
+      "variantId": "staff-holo",
+      "printingId": "mep-111:staff-holo",
+      "row": 123
+    },
+    {
+      "cardId": "mep-112",
+      "number": 112,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-112:prerelease-holo",
+      "row": 124
+    },
+    {
+      "cardId": "mep-112",
+      "number": 112,
+      "variantId": "staff-holo",
+      "printingId": "mep-112:staff-holo",
+      "row": 124
+    },
+    {
+      "cardId": "mep-113",
+      "number": 113,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-113:prerelease-holo",
+      "row": 125
+    },
+    {
+      "cardId": "mep-113",
+      "number": 113,
+      "variantId": "staff-holo",
+      "printingId": "mep-113:staff-holo",
+      "row": 125
+    },
+    {
+      "cardId": "mep-114",
+      "number": 114,
+      "variantId": "prerelease-holo",
+      "printingId": "mep-114:prerelease-holo",
+      "row": 126
+    },
+    {
+      "cardId": "mep-114",
+      "number": 114,
+      "variantId": "staff-holo",
+      "printingId": "mep-114:staff-holo",
+      "row": 126
+    },
+    {
+      "cardId": "mep-117",
+      "number": 117,
+      "variantId": "holo",
+      "printingId": "mep-117:holo",
+      "row": 129
+    },
+    {
+      "cardId": "mep-117",
+      "number": 117,
+      "variantId": "pokemon-center-holo",
+      "printingId": "mep-117:pokemon-center-holo",
+      "row": 129
+    },
+    {
+      "cardId": "mep-131",
+      "number": 131,
+      "variantId": "normal",
+      "printingId": "mep-131:normal",
+      "row": 130
+    }
+  ],
+  "held": [
+    {
+      "printingId": "mep-028:asia-championship",
+      "reason": "Asia finish/region review"
+    },
+    {
+      "printingId": "mep-092:world-championships-normal",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:world-championships-staff",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:worlds-top-32",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:worlds-top-16",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:worlds-quarter-finalist",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:worlds-semi-finalist",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:worlds-finalist",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-092:worlds-champion",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-093:world-championships-normal",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-093:winner-normal",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-093:game-on",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-115:cosmos-holo",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    },
+    {
+      "printingId": "mep-116:cosmos-holo",
+      "reason": "Exact tournament printing or foil-pattern reconciliation pending"
+    }
+  ],
+  "limitations": [
+    "Pitch Black prerelease third print reported separately; not inferred available.",
+    "Explicit owner acceptance and physical identification required.",
+    "Not active in production."
+  ]
+}
