@@ -1,0 +1,21 @@
+const test=require("node:test"),assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+const src=p=>fs.readFileSync(path.join(__dirname,p),"utf8");
+function fixture(){
+ const properties={MEP_OWNER_PILOT_ENABLED:"YES",MEP_OWNER_EMAIL:"owner@example.invalid",MEP_LEDGER_SHEET_ID:"99"};
+ let email="owner@example.invalid",locked=false,opens=0;const entries=[],cells=new Map();
+ const ctx=vm.createContext({console:{log(){}},PropertiesService:{getScriptProperties:()=>({getProperty:k=>properties[k]??null})},Session:{getActiveUser:()=>({getEmail:()=>email})},LockService:{getScriptLock:()=>({waitLock(){assert.equal(locked,false);locked=true;},releaseLock(){assert.equal(locked,true);locked=false;}})},SpreadsheetApp:{openById(id){assert.equal(locked,true);opens++;return book;},flush(){assert.equal(locked,true);}}});
+ vm.runInContext(src("MEPInventory.gs"),ctx);vm.runInContext(src("MEPTransactions_candidate.gs"),ctx);
+ const cols=vm.runInContext("MEP_COLUMNS",ctx),variants=vm.runInContext("MEP_VARIANTS",ctx),registry=vm.runInContext("MEP_PILOT_REGISTRY",ctx),keys=vm.runInContext("MEP_WRITE_KEYS",ctx);
+ const headers=Array(69).fill("");Object.assign(headers,{0:"Image",1:"Card #",2:"Card Name",21:"Total",38:"Collection Value (BHD)",40:"Card ID",52:"Card ID",53:"Printing ID",54:"Status"});for(const [k,c] of Object.entries(cols)){headers[c-1]=variants[k];headers[c-1+(c<=21?17:7)]=variants[k]+" Price (BHD)";}
+ for(const p of registry)cells.set(p.row+":"+p.column,{formula:ctx.mepLedgerFormula_(p.printingId),note:"APPROVED:"+p.printingId,id:p.printingId});
+ const balance=id=>entries.filter(r=>r[4]===id).reduce((sum,r)=>sum+r[8],0);
+ const grid=()=>[headers,...Array.from({length:118},(_,i)=>{const n=i<117?i+1:131,r=Array(69).fill("");r[1]=String(n).padStart(3,"0");r[2]="Test "+n;r[40]="MEP-"+r[1];for(const c of Object.values(cols)){const cell=cells.get((i+13)+":"+c);if(cell)r[c-1]=String(balance(cell.id));}return r;})];
+ const sheet={getSheetId:()=>2129390169,getMaxColumns:()=>69,getFrozenRows:()=>12,getRange(r,c){if(r===12&&c===1)return{getDisplayValues:grid};const x=cells.get(r+":"+c);return{getFormula:()=>x?.formula||"",getNote:()=>x?.note||"",getValue:()=>x?balance(x.id):""};}};
+ const ledger={getSheetId:()=>99,getLastRow:()=>entries.length+1,getRange(r){return{getValues:()=>r===1?[keys]:entries};},appendRow(row){assert.equal(locked,true);entries.push(row);}};
+ const book={getId:()=>vm.runInContext("MEP_BOOK_ID",ctx),getSheetByName:n=>n==="Mega Evolution Promo Cards"?sheet:n==="MEP Transaction Ledger"?ledger:null};
+ const p=registry[0],a={setId:"mega-evolution-promos",action:"add",transactionId:"owner_test_add_001",cardId:p.cardId,printingId:p.printingId,variantId:p.variantId,expectedRow:p.row,expectedColumn:p.column,quantity:2};
+ return{ctx,properties,entries,cells,headers,a,registry,setEmail:v=>email=v,opens:()=>opens,locked:()=>locked};
+}
+test("owner pilot commits exactly one log event, retry and undo",()=>{const f=fixture(),run=q=>f.ctx.mepOwnerTransaction_(q);assert.equal(run(f.a).quantity,2);assert.equal(run(f.a).status,"DUPLICATE");assert.equal(f.entries.length,1);const u={...f.a,action:"undo",transactionId:"owner_test_undo_01",quantity:undefined,undoOf:f.a.transactionId};assert.equal(run(u).quantity,0);assert.equal(run(u).status,"DUPLICATE");assert.equal(f.entries.length,2);assert.equal(f.locked(),false);});
+test("disabled or wrong user cannot even open inventory",()=>{const f=fixture();f.properties.MEP_OWNER_PILOT_ENABLED="NO";assert.throws(()=>f.ctx.mepOwnerTransaction_(f.a),/disabled/);f.properties.MEP_OWNER_PILOT_ENABLED="YES";f.setEmail("");assert.throws(()=>f.ctx.mepOwnerTransaction_(f.a),/authorization/);assert.equal(f.opens(),0);assert.equal(f.entries.length,0);});
+test("changed formula, header or target fails without log write",()=>{let f=fixture();f.cells.get("21:8").formula="=0";assert.throws(()=>f.ctx.mepOwnerTransaction_(f.a),/provisioned/);assert.equal(f.entries.length,0);assert.equal(f.locked(),false);f=fixture();f.headers[7]="Other";assert.throws(()=>f.ctx.mepOwnerTransaction_(f.a));assert.equal(f.entries.length,0);f=fixture();assert.throws(()=>f.ctx.mepOwnerTransaction_({...f.a,expectedColumn:12}));assert.equal(f.entries.length,0);});
