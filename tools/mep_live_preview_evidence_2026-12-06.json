@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "status": "PASS_USER_OBSERVED",
+  "evidence": "User supplied Apps Script execution screenshots at 10:13 and 10:18 Bahrain time",
+  "readOnlyModuleCommit": "2b8046a5fca15ec06c9f83f09eba0da41a0c9424",
+  "routerCommit": "c53d74b39598ff2cf036e55a4d1bd819a4f00d30",
+  "results": {
+    "cards": 118,
+    "variantCategories": 23,
+    "first": "mep-001",
+    "last": "mep-131",
+    "lastRow": 130,
+    "nonblankQuantityCells": 0,
+    "productionWrites": 0,
+    "existingCatalogueRoutesPassed": 8,
+    "mepPreviewPassed": true,
+    "mepWriteProtectionPassed": true
+  },
+  "limits": [
+    "Editor execution only; deployment and external endpoint not verified",
+    "Existing quantity write paths not exercised in live editor",
+    "Destined Rivals outside this project's test scope",
+    "MEP printing authority and live writes still pending"
+  ]
+}
