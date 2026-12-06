@@ -203,11 +203,16 @@ function mepCommitTransaction_(request) {
     }
     const entries=mepReadLedger_(ledger),balances=new Map();
     for(const e of entries) balances.set(e.printingId,(balances.get(e.printingId)||0)+e.delta);
+    const body=sheet.getRange(13,1,118,69), formulas=body.getFormulas(), notes=body.getNotes(), actual=body.getValues();
     for(const p of registry) {
-      const cell=sheet.getRange(p.row,p.column);
-      if(cell.getFormula()!==mepLedgerFormula_(p.printingId)||cell.getNote()!=="APPROVED:"+p.printingId) throw Error("MEP printing cell not provisioned");
-      if(cell.getValue()!==(balances.get(p.printingId)||0)) throw Error("MEP ledger projection mismatch");
+      const i=p.row-13,j=p.column-1;
+      if(formulas[i][j]!==mepLedgerFormula_(p.printingId)||notes[i][j]!=="APPROVED:"+p.printingId) throw Error("MEP printing cell not provisioned");
+      if(actual[i][j]!==(balances.get(p.printingId)||0)) throw Error("MEP ledger projection mismatch");
       approvedCells[p.row+":"+p.column]=p.printingId;
+    }
+    if(request.action==="undo") {
+      const original=entries.find(e=>e.transactionId===request.undoOf);
+      if(!original||original.delta!==request.expectedUndoQuantity) throw Error("Undo amount mismatch");
     }
     const snapshot={workbookId:book.getId(),sheetId:sheet.getSheetId(),headerRow:12,headers:grid[0],cardIds,cardNumbers,approvedCells};
     const plan=globalThis.LivingPromoColumnTransactions.planTransaction(registry,entries,request,snapshot);
@@ -238,6 +243,8 @@ function initializeMEPRelease() {
     const preview=getMEPInventoryPreview_();
     if(preview.nonblankQuantityCells!==0) throw Error("Existing quantities: stop without modifying inventory");
     const sheet=book.getSheetByName(MEP_SHEET_NAME);
+    const formulas=sheet.getRange(13,1,118,69).getFormulas();
+    for(const p of MEP_RELEASE_REGISTRY) if(formulas[p.row-13][p.column-1]!==""||sheet.getRange(p.row,p.column).getValue()!=="") throw Error("MEP quantity cell occupied; stop before provisioning");
     const ledger=book.insertSheet("MEP Transaction Ledger");
     ledger.getRange(1,1,1,MEP_WRITE_KEYS.length).setValues([MEP_WRITE_KEYS]);
     ledger.hideSheet();
@@ -280,5 +287,19 @@ function mepSignedChange_(params){
   if(diff!==0) throw Error("MEP authorization failed");
   const p=MEP_RELEASE_REGISTRY.find(p=>p.cardId===cardId&&p.variantId===variantId);
   if(!p) throw Error("Unverified MEP printing");
-  return mepCommitTransaction_({setId:"mega-evolution-promos",action:delta>0?"add":"undo",transactionId:tx,cardId,printingId:p.printingId,variantId,expectedRow:p.row,expectedColumn:p.column,...(delta>0?{quantity:delta}:{undoOf})});
+  return mepCommitTransaction_({setId:"mega-evolution-promos",action:delta>0?"add":"undo",transactionId:tx,cardId,printingId:p.printingId,variantId,expectedRow:p.row,expectedColumn:p.column,...(delta>0?{quantity:delta}:{undoOf,expectedUndoQuantity:-delta})});
+}
+
+function testMEPReleaseReadiness() {
+  const props=PropertiesService.getScriptProperties();
+  const preview=getMEPInventoryPreview_();
+  const book=SpreadsheetApp.openById(MEP_BOOK_ID), sheet=book.getSheetByName(MEP_SHEET_NAME), ledger=book.getSheetByName("MEP Transaction Ledger");
+  if(!ledger||String(ledger.getSheetId())!==props.getProperty("MEP_LEDGER_SHEET_ID")||!props.getProperty("MEP_DEVICE_KEY")) throw Error("MEP initialization missing");
+  if(preview.nonblankQuantityCells!==MEP_RELEASE_REGISTRY.length) throw Error("MEP enabled cell count changed");
+  const range=sheet.getRange(13,1,118,69), formulas=range.getFormulas(),notes=range.getNotes(),values=range.getValues();
+  const entries=mepReadLedger_(ledger);
+  if(entries.length!==0) throw Error("Expected empty ledger before activation");
+  for(const p of MEP_RELEASE_REGISTRY){const i=p.row-13,j=p.column-1;if(formulas[i][j]!==mepLedgerFormula_(p.printingId)||notes[i][j]!=="APPROVED:"+p.printingId||values[i][j]!==0)throw Error("MEP cell verification failed: "+p.printingId);}
+  const result={status:"PASS",cards:preview.cardCount,enabledPrintings:MEP_RELEASE_REGISTRY.length,ledgerEvents:0,writesEnabled:props.getProperty("MEP_RELEASE_ENABLED")==="YES"};
+  console.log(JSON.stringify(result));return result;
 }
