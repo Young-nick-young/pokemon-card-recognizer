@@ -1,21 +1,21 @@
 {
-  "status": "REVIEW_ONLY_NOT_RELEASE_READY",
+  "status": "EVIDENCE_RECONCILED_PENDING_LIVE_SHEET_VERIFICATION",
   "date": "2026-12-06",
   "baseCommit": "03b70609f3035bd92597a66f015a9a8bef982882",
-  "scope": "Existing four categories; English standard size; no new cards; no live Sheet writes; proposed matrix of documented variants, not exhaustive special-printing coverage. All missing cells require explicit approval and re-read before enabling. No claim of exhaustive Prize Pack coverage. 30th Celebration before count corrected to actual public projection.",
+  "scope": "English standard-size cards in existing four inventory categories. Only source-supported standard and special editions included; not exhaustive, future or unconfirmed printings deferred. Other aggregates distinct stamped and specialty versions. Plain non-holo deck prints use Normal. 30th Celebration battle-deck reverse uses Reverse Holo. Never clear existing inventory cells.",
   "sets": [
     {
       "setId": "destined_rivals",
       "displayName": "Destined Rivals",
       "count": 244,
       "boosterChoices": 409,
-      "proposedChoices": 440,
+      "proposedChoices": 454,
       "previousChoices": 976,
       "sources": [
-        "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals_(TCG)",
-        "https://tcgterminal.io/set/prize-pack-series-cards",
-        "https://poke6s.com/placeholders/download/dri-checklist#page=4",
-        "https://mastersetlists.com/destined-rivals-master-set/"
+        "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+        "https://pennysleeve.app/distributions/destined-rivals-prerelease",
+        "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+        "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
       ],
       "sheetId": 0,
       "sheetReconciliation": [
@@ -25,7 +25,13 @@
           "variant": "other",
           "cell": "I15",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "dri-031",
@@ -33,7 +39,27 @@
           "variant": "other",
           "cell": "I43",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+            ]
+          }
+        },
+        {
+          "cardId": "dri-039",
+          "name": "Ethan's Ho-Oh ex",
+          "variant": "other",
+          "cell": "I51",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "dri-081",
@@ -41,7 +67,84 @@
           "variant": "other",
           "cell": "I93",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "dri-104",
+          "name": "Cynthia's Garchomp ex",
+          "variant": "other",
+          "cell": "I116",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "dri-119",
+          "name": "Team Rocket's Nidoking ex",
+          "variant": "other",
+          "cell": "I131",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "dri-122",
+          "name": "Team Rocket's Crobat ex",
+          "variant": "other",
+          "cell": "I134",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "dri-136",
+          "name": "Marnie's Grimmsnarl ex",
+          "variant": "other",
+          "cell": "I148",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "dri-139",
+          "name": "Arven's Mabosstiff ex",
+          "variant": "other",
+          "cell": "I151",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "dri-208",
@@ -49,7 +152,13 @@
           "variant": "other",
           "cell": "I220",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+            ]
+          }
         },
         {
           "cardId": "dri-229",
@@ -57,10 +166,16 @@
           "variant": "other",
           "cell": "I241",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+            ]
+          }
         }
       ],
-      "existingNumericCellsHidden": 308,
+      "existingNumericCellsHidden": 300,
       "identityAliases": [
         {
           "id": "dri-114",
@@ -77,7 +192,7 @@
           "catalogueNumber": "117/182"
         }
       ],
-      "limitations": "Legacy generic four-category rows are not authoritative. Two secret rare rows 243/244 have unexpected Normal and Other cells; left intact in Sheets, excluded in provisional candidate pending evidence. Prize Pack coverage is partial.",
+      "limitations": "Documented editions only; source coverage is not exhaustive. All existing numeric quantities and columns retained. ",
       "cards": [
         {
           "cardId": "dri-001",
@@ -134,7 +249,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -242,7 +362,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -287,7 +412,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -332,7 +462,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -461,7 +596,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -507,8 +647,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -736,7 +886,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -781,7 +936,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -806,8 +967,20 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -852,7 +1025,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -912,9 +1091,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -979,7 +1166,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -1130,8 +1322,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -1177,8 +1379,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -1574,7 +1786,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -1745,7 +1962,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -1809,7 +2031,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -1938,7 +2166,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -2131,8 +2364,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -2259,7 +2502,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -2283,7 +2531,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -2301,9 +2555,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -2614,9 +2876,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -2675,9 +2945,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -2967,9 +3245,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -3028,9 +3314,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -3240,7 +3534,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -3451,7 +3750,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -3513,9 +3817,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3580,7 +3892,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -3684,9 +4002,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3705,9 +4031,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3747,9 +4081,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3772,7 +4114,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -3813,9 +4161,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3834,9 +4190,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3855,9 +4219,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -3939,9 +4311,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -4437,7 +4817,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -4839,7 +5224,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Destined_Rivals"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -5133,19 +5523,36 @@
             "other": 0
           }
         }
-      ]
+      ],
+      "evidenceDelta": {
+        "added": [
+          "dri-039:other",
+          "dri-104:other",
+          "dri-119:other",
+          "dri-122:other",
+          "dri-136:other",
+          "dri-139:other",
+          "dri-162:other",
+          "dri-170:other",
+          "dri-171:other",
+          "dri-173:other",
+          "dri-176:other",
+          "dri-177:other",
+          "dri-178:other",
+          "dri-182:other"
+        ],
+        "removed": []
+      }
     },
     {
       "setId": "chaos_rising",
       "displayName": "Chaos Rising",
       "count": 122,
       "boosterChoices": 198,
-      "proposedChoices": 211,
+      "proposedChoices": 212,
       "previousChoices": 488,
       "sources": [
-        "https://bulbapedia.bulbagarden.net/wiki/Chaos_Rising_(TCG)",
-        "https://bulbapedia.bulbagarden.net/wiki/CRI",
-        "https://grisdex.com/en/set-tracker/me04"
+        "https://bulbapedia.bulbagarden.net/wiki/CRI"
       ],
       "sheetId": 2090388439,
       "sheetReconciliation": [
@@ -5155,7 +5562,27 @@
           "variant": "other",
           "cell": "I23",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
+        },
+        {
+          "cardId": "cri-012",
+          "name": "Braixen",
+          "variant": "other",
+          "cell": "I24",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
         },
         {
           "cardId": "cri-013",
@@ -5163,7 +5590,13 @@
           "variant": "normal",
           "cell": "F25",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
         },
         {
           "cardId": "cri-029",
@@ -5171,7 +5604,55 @@
           "variant": "normal",
           "cell": "F41",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
+        },
+        {
+          "cardId": "cri-030",
+          "name": "Emolga",
+          "variant": "other",
+          "cell": "I42",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
+        },
+        {
+          "cardId": "cri-049",
+          "name": "Zubat",
+          "variant": "other",
+          "cell": "I61",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
+        },
+        {
+          "cardId": "cri-050",
+          "name": "Golbat",
+          "variant": "other",
+          "cell": "I62",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
         },
         {
           "cardId": "cri-051",
@@ -5179,7 +5660,13 @@
           "variant": "normal",
           "cell": "F63",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
         },
         {
           "cardId": "cri-068",
@@ -5187,7 +5674,13 @@
           "variant": "normal",
           "cell": "F80",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
         },
         {
           "cardId": "cri-085",
@@ -5195,12 +5688,18 @@
           "variant": "normal",
           "cell": "F97",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/CRI"
+            ]
+          }
         }
       ],
-      "existingNumericCellsHidden": 0,
+      "existingNumericCellsHidden": 3,
       "identityAliases": [],
-      "limitations": "Prior accepted Other availability preserved including non-holo deck exclusives previously grouped there; new plain non-holo candidates are mapped to Normal. Verify whether overlapping Other categories should remain.",
+      "limitations": "Documented editions only; source coverage is not exhaustive. All existing numeric quantities and columns retained. Regional Staff and participant editions deferred pending actual distribution evidence. Prior Other choices for 029, 068 and 085 represented plain non-holo deck editions; mapped to Normal and existing Other cells left unchanged.",
       "cards": [
         {
           "cardId": "cri-001",
@@ -5404,7 +5903,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -5428,7 +5932,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -5448,9 +5957,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -5474,8 +5991,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -5602,7 +6129,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -5810,12 +6342,15 @@
           "proposedVariants": [
             "normal",
             "reverse-holo",
-            "holo",
-            "other"
+            "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Previously accepted inventory Other cell"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -5835,9 +6370,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -6228,9 +6771,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -6249,9 +6800,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -6275,8 +6834,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Previously accepted inventory Other cell"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -6627,12 +7196,15 @@
           "proposedVariants": [
             "normal",
             "reverse-holo",
-            "holo",
-            "other"
+            "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Previously accepted inventory Other cell"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -6987,12 +7559,15 @@
           "proposedVariants": [
             "normal",
             "reverse-holo",
-            "holo",
-            "other"
+            "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Previously accepted inventory Other cell"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/CRI"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -7706,19 +8281,30 @@
             "other": null
           }
         }
-      ]
+      ],
+      "evidenceDelta": {
+        "added": [
+          "cri-012:other",
+          "cri-030:other",
+          "cri-049:other",
+          "cri-050:other"
+        ],
+        "removed": [
+          "cri-029:other",
+          "cri-068:other",
+          "cri-085:other"
+        ]
+      }
     },
     {
       "setId": "pitch_black",
       "displayName": "Pitch Black",
       "count": 120,
       "boosterChoices": 194,
-      "proposedChoices": 204,
+      "proposedChoices": 205,
       "previousChoices": 480,
       "sources": [
-        "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black",
-        "https://www.collectionplnr.com/trading-cards/pokemon/set/me5/checklist",
-        "https://mastersetlists.com/pitch-black-master-set/"
+        "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
       ],
       "sheetId": 2025224166,
       "sheetReconciliation": [
@@ -7728,12 +8314,32 @@
           "variant": "other",
           "cell": "I71",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+            ]
+          }
+        },
+        {
+          "cardId": "pbl-084",
+          "name": "Voltaic Lightning Energy",
+          "variant": "other",
+          "cell": "I96",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+            ]
+          }
         }
       ],
       "existingNumericCellsHidden": 0,
       "identityAliases": [],
-      "limitations": "Existing five non-holo and four Other approvals preserved; additional stamped reverse Chi-Yu listed.",
+      "limitations": "Documented editions only; source coverage is not exhaustive. All existing numeric quantities and columns retained. Regional Staff and participant editions deferred pending actual distribution evidence. ",
       "cards": [
         {
           "cardId": "pbl-001",
@@ -7977,7 +8583,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -8146,7 +8757,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -8315,7 +8931,12 @@
             "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -8463,7 +9084,12 @@
             "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -8569,7 +9195,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -8902,7 +9533,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source; Previously accepted inventory Other cell"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -8968,7 +9604,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -9034,7 +9675,12 @@
             "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -9203,7 +9849,12 @@
             "holo"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -9497,10 +10148,22 @@
           "proposedVariants": [
             "normal",
             "reverse-holo",
-            "holo"
+            "holo",
+            "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Pitch_Black"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -10193,20 +10856,25 @@
             "other": null
           }
         }
-      ]
+      ],
+      "evidenceDelta": {
+        "added": [
+          "pbl-084:other"
+        ],
+        "removed": []
+      }
     },
     {
       "setId": "mega_evolution",
       "displayName": "Mega Evolution",
       "count": 188,
       "boosterChoices": 310,
-      "proposedChoices": 346,
+      "proposedChoices": 357,
       "previousChoices": 752,
       "sources": [
-        "https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution_(TCG)",
-        "https://tcgterminal.io/set/prize-pack-series-cards",
-        "https://www.collectionplnr.com/trading-cards/pokemon/set/me1/checklist",
-        "https://tcgwatchtower.com/pokemon/sets/mega-evolution/base-set/master-set"
+        "https://bulbapedia.bulbagarden.net/wiki/MEG",
+        "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+        "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
       ],
       "sheetId": 790865927,
       "sheetReconciliation": [
@@ -10216,7 +10884,13 @@
           "variant": "other",
           "cell": "I13",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-003",
@@ -10224,7 +10898,13 @@
           "variant": "other",
           "cell": "I15",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-010",
@@ -10232,7 +10912,13 @@
           "variant": "normal",
           "cell": "F22",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-010",
@@ -10240,7 +10926,13 @@
           "variant": "other",
           "cell": "I22",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-022",
@@ -10248,7 +10940,13 @@
           "variant": "other",
           "cell": "I34",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-028",
@@ -10256,7 +10954,14 @@
           "variant": "other",
           "cell": "I40",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-034",
@@ -10264,7 +10969,13 @@
           "variant": "other",
           "cell": "I46",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-036",
@@ -10272,7 +10983,13 @@
           "variant": "other",
           "cell": "I48",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-038",
@@ -10280,7 +10997,13 @@
           "variant": "other",
           "cell": "I50",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-048",
@@ -10288,7 +11011,27 @@
           "variant": "other",
           "cell": "I60",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-050",
+          "name": "Mega Manectric ex",
+          "variant": "other",
+          "cell": "I62",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-058",
@@ -10296,7 +11039,14 @@
           "variant": "other",
           "cell": "I70",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-059",
@@ -10304,7 +11054,28 @@
           "variant": "other",
           "cell": "I71",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-060",
+          "name": "Mega Gardevoir ex",
+          "variant": "other",
+          "cell": "I72",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-064",
@@ -10312,7 +11083,13 @@
           "variant": "normal",
           "cell": "F76",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-064",
@@ -10320,7 +11097,13 @@
           "variant": "other",
           "cell": "I76",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-073",
@@ -10328,7 +11111,13 @@
           "variant": "normal",
           "cell": "F85",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-073",
@@ -10336,7 +11125,14 @@
           "variant": "other",
           "cell": "I85",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-074",
@@ -10344,7 +11140,13 @@
           "variant": "normal",
           "cell": "F86",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-074",
@@ -10352,7 +11154,14 @@
           "variant": "other",
           "cell": "I86",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-075",
@@ -10360,7 +11169,14 @@
           "variant": "other",
           "cell": "I87",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-076",
@@ -10368,7 +11184,43 @@
           "variant": "other",
           "cell": "I88",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-077",
+          "name": "Mega Lucario ex",
+          "variant": "other",
+          "cell": "I89",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-086",
+          "name": "Mega Absol ex",
+          "variant": "other",
+          "cell": "I98",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-087",
@@ -10376,7 +11228,13 @@
           "variant": "other",
           "cell": "I99",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-088",
@@ -10384,7 +11242,13 @@
           "variant": "other",
           "cell": "I100",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         },
         {
           "cardId": "meg-093",
@@ -10392,7 +11256,83 @@
           "variant": "other",
           "cell": "I105",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-094",
+          "name": "Mega Mawile ex",
+          "variant": "other",
+          "cell": "I106",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-100",
+          "name": "Mega Latias ex",
+          "variant": "other",
+          "cell": "I112",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-101",
+          "name": "Latios",
+          "variant": "other",
+          "cell": "I113",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-104",
+          "name": "Mega Kangaskhan ex",
+          "variant": "other",
+          "cell": "I116",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-113",
+          "name": "Acerola's Mischief",
+          "variant": "other",
+          "cell": "I125",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-114",
@@ -10400,7 +11340,14 @@
           "variant": "other",
           "cell": "I126",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-116",
@@ -10408,7 +11355,14 @@
           "variant": "other",
           "cell": "I128",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-117",
@@ -10416,7 +11370,14 @@
           "variant": "other",
           "cell": "I129",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-118",
@@ -10424,7 +11385,14 @@
           "variant": "other",
           "cell": "I130",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-119",
@@ -10432,7 +11400,15 @@
           "variant": "other",
           "cell": "I131",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-121",
@@ -10440,7 +11416,14 @@
           "variant": "other",
           "cell": "I133",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-122",
@@ -10448,7 +11431,15 @@
           "variant": "other",
           "cell": "I134",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-124",
@@ -10456,7 +11447,43 @@
           "variant": "other",
           "cell": "I136",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-125",
+          "name": "Rare Candy",
+          "variant": "other",
+          "cell": "I137",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
+        },
+        {
+          "cardId": "meg-127",
+          "name": "Risky Ruins",
+          "variant": "other",
+          "cell": "I139",
+          "previous": null,
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-128",
@@ -10464,7 +11491,14 @@
           "variant": "other",
           "cell": "I140",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-129",
@@ -10472,7 +11506,14 @@
           "variant": "other",
           "cell": "I141",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-131",
@@ -10480,7 +11521,14 @@
           "variant": "other",
           "cell": "I143",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-132",
@@ -10488,7 +11536,14 @@
           "variant": "other",
           "cell": "I144",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "meg-133",
@@ -10496,12 +11551,18 @@
           "variant": "other",
           "cell": "I145",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/MEG"
+            ]
+          }
         }
       ],
       "existingNumericCellsHidden": 0,
       "identityAliases": [],
-      "limitations": "Some regional stamps need English-language confirmation; Prize Pack coverage partial. Do not deploy without review.",
+      "limitations": "Documented editions only; source coverage is not exhaustive. All existing numeric quantities and columns retained. ",
       "cards": [
         {
           "cardId": "meg-001",
@@ -10518,7 +11579,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -10561,7 +11627,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -10712,8 +11783,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -10966,7 +12047,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -11095,7 +12181,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -11224,7 +12316,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -11267,7 +12364,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -11312,7 +12414,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -11525,7 +12632,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -11564,9 +12676,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -11736,7 +12856,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -11760,7 +12886,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -11778,9 +12910,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -11867,8 +13007,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -12061,8 +13211,19 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -12087,8 +13248,19 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -12112,7 +13284,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -12136,7 +13314,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -12154,9 +13338,18 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -12341,9 +13534,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -12366,7 +13567,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -12390,7 +13596,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -12498,7 +13709,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -12516,9 +13732,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -12640,9 +13864,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -12661,9 +13893,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -12722,9 +13962,17 @@
             "holo"
           ],
           "proposedVariants": [
-            "holo"
+            "holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": null,
             "reverse-holo": null,
@@ -12911,9 +14159,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -12936,7 +14192,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -12981,7 +14243,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13005,7 +14273,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13029,7 +14303,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13053,7 +14333,14 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13098,7 +14385,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13122,7 +14415,14 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13167,7 +14467,14 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13187,9 +14494,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -13229,9 +14544,17 @@
           ],
           "proposedVariants": [
             "normal",
-            "reverse-holo"
+            "reverse-holo",
+            "other"
           ],
-          "evidence": {},
+          "evidence": {
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
+          },
           "existingQuantities": {
             "normal": 0,
             "reverse-holo": 0,
@@ -13254,7 +14577,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13278,7 +14607,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13323,7 +14658,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13347,7 +14688,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Eight_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -13369,7 +14716,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/MEG"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -14423,7 +15775,23 @@
             "other": null
           }
         }
-      ]
+      ],
+      "evidenceDelta": {
+        "added": [
+          "meg-050:other",
+          "meg-060:other",
+          "meg-077:other",
+          "meg-086:other",
+          "meg-094:other",
+          "meg-100:other",
+          "meg-101:other",
+          "meg-104:other",
+          "meg-113:other",
+          "meg-125:other",
+          "meg-127:other"
+        ],
+        "removed": []
+      }
     },
     {
       "setId": "phantasmal_flames",
@@ -14433,9 +15801,9 @@
       "proposedChoices": 244,
       "previousChoices": 520,
       "sources": [
-        "https://bulbapedia.bulbagarden.net/wiki/Phantasmal_Flames",
-        "https://www.pokevalues.com/set/phantasmal-flames",
-        "https://mastersetlists.com/phantasmal-flames-master-set/"
+        "https://bulbapedia.bulbagarden.net/wiki/PFL",
+        "https://dexli.st/cards/en/me2-45",
+        "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
       ],
       "sheetId": 283373234,
       "sheetReconciliation": [
@@ -14445,7 +15813,13 @@
           "variant": "other",
           "cell": "I13",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-002",
@@ -14453,7 +15827,13 @@
           "variant": "other",
           "cell": "I14",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-003",
@@ -14461,7 +15841,13 @@
           "variant": "other",
           "cell": "I15",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-008",
@@ -14469,7 +15855,13 @@
           "variant": "other",
           "cell": "I20",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-011",
@@ -14477,7 +15869,13 @@
           "variant": "other",
           "cell": "I23",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-012",
@@ -14485,7 +15883,13 @@
           "variant": "other",
           "cell": "I24",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-013",
@@ -14493,7 +15897,13 @@
           "variant": "other",
           "cell": "I25",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-014",
@@ -14501,7 +15911,13 @@
           "variant": "normal",
           "cell": "F26",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-014",
@@ -14509,7 +15925,14 @@
           "variant": "other",
           "cell": "I26",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-017",
@@ -14517,7 +15940,14 @@
           "variant": "other",
           "cell": "I29",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-018",
@@ -14525,7 +15955,13 @@
           "variant": "other",
           "cell": "I30",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-026",
@@ -14533,7 +15969,13 @@
           "variant": "other",
           "cell": "I38",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-034",
@@ -14541,7 +15983,13 @@
           "variant": "other",
           "cell": "I46",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-036",
@@ -14549,7 +15997,13 @@
           "variant": "other",
           "cell": "I48",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-045",
@@ -14557,7 +16011,13 @@
           "variant": "normal",
           "cell": "F57",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-045",
@@ -14565,7 +16025,14 @@
           "variant": "other",
           "cell": "I57",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL",
+              "https://dexli.st/cards/en/me2-45"
+            ]
+          }
         },
         {
           "cardId": "pfl-053",
@@ -14573,7 +16040,13 @@
           "variant": "normal",
           "cell": "F65",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-053",
@@ -14581,7 +16054,13 @@
           "variant": "other",
           "cell": "I65",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-056",
@@ -14589,7 +16068,13 @@
           "variant": "other",
           "cell": "I68",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-061",
@@ -14597,7 +16082,13 @@
           "variant": "other",
           "cell": "I73",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-067",
@@ -14605,7 +16096,13 @@
           "variant": "other",
           "cell": "I79",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-068",
@@ -14613,7 +16110,13 @@
           "variant": "normal",
           "cell": "F80",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "plain non-holo deck edition",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL"
+            ]
+          }
         },
         {
           "cardId": "pfl-068",
@@ -14621,7 +16124,14 @@
           "variant": "other",
           "cell": "I80",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-085",
@@ -14629,7 +16139,13 @@
           "variant": "other",
           "cell": "I97",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-086",
@@ -14637,7 +16153,13 @@
           "variant": "other",
           "cell": "I98",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-087",
@@ -14645,7 +16167,14 @@
           "variant": "other",
           "cell": "I99",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/PFL",
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-089",
@@ -14653,7 +16182,13 @@
           "variant": "other",
           "cell": "I101",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-090",
@@ -14661,7 +16196,13 @@
           "variant": "other",
           "cell": "I102",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-092",
@@ -14669,7 +16210,13 @@
           "variant": "other",
           "cell": "I104",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         },
         {
           "cardId": "pfl-094",
@@ -14677,12 +16224,18 @@
           "variant": "other",
           "cell": "I106",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+            ]
+          }
         }
       ],
       "existingNumericCellsHidden": 0,
       "identityAliases": [],
-      "limitations": "Bulbapedia Cosmos Zacian row says 044 but card identity 045 confirmed by live catalogue and PokeValues. Used 045 only. Prize Pack coverage partial.",
+      "limitations": "Documented editions only; source coverage is not exhaustive. All existing numeric quantities and columns retained. ",
       "cards": [
         {
           "cardId": "pfl-001",
@@ -14699,7 +16252,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -14723,7 +16281,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -14747,7 +16310,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -14853,7 +16421,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -14919,7 +16492,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -14943,7 +16521,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -14965,7 +16548,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -14990,8 +16578,19 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15057,7 +16656,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15079,7 +16684,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15250,7 +16860,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15419,7 +17034,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15462,7 +17082,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15653,8 +17278,19 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL",
+                "https://dexli.st/cards/en/me2-45"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15826,8 +17462,18 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Documented special edition in expansion source"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15891,7 +17537,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -15997,7 +17648,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -16126,7 +17782,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16151,8 +17812,19 @@
             "other"
           ],
           "evidence": {
-            "normal": "Documented plain non-holo deck printing (expansion additional-cards source)",
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "normal": {
+              "kind": "plain non-holo deck edition",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL"
+              ]
+            },
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -16508,7 +18180,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16532,7 +18209,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16556,7 +18238,13 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/PFL",
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16601,7 +18289,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16625,7 +18318,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16670,7 +18368,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -16715,7 +18418,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Additional collector/Prize Pack listing; review source coverage"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Play!_Pok%C3%A9mon_Prize_Pack_Series_Nine_(TCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": 0,
@@ -17408,7 +19116,11 @@
             "other": null
           }
         }
-      ]
+      ],
+      "evidenceDelta": {
+        "added": [],
+        "removed": []
+      }
     },
     {
       "setId": "set_30th_celebration",
@@ -17418,9 +19130,8 @@
       "proposedChoices": 170,
       "previousChoices": 161,
       "sources": [
-        "https://www.pokevalues.com/set/30th-celebration",
-        "https://www.tcgplayer.com/content/article/Collector-s-Guide-to-Pok%C3%A9mon-TCG-30th-Celebration/bac99231-4293-4373-af64-6f5ed0d5735d/",
-        "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)"
+        "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+        "https://www.pokevalues.com/set/30th-celebration"
       ],
       "sheetId": 1786505309,
       "sheetReconciliation": [
@@ -17430,7 +19141,14 @@
           "variant": "reverse-holo",
           "cell": "G69",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         },
         {
           "cardId": "30c-063",
@@ -17438,7 +19156,13 @@
           "variant": "other",
           "cell": "I75",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)"
+            ]
+          }
         },
         {
           "cardId": "30c-114",
@@ -17446,7 +19170,14 @@
           "variant": "reverse-holo",
           "cell": "G126",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         },
         {
           "cardId": "30c-116",
@@ -17454,7 +19185,13 @@
           "variant": "other",
           "cell": "I128",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "distinct stamped or special finish, including Play! Prize Pack",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)"
+            ]
+          }
         },
         {
           "cardId": "30c-117",
@@ -17462,7 +19199,14 @@
           "variant": "reverse-holo",
           "cell": "G129",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         },
         {
           "cardId": "30c-118",
@@ -17470,7 +19214,14 @@
           "variant": "reverse-holo",
           "cell": "G130",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         },
         {
           "cardId": "30c-126",
@@ -17478,7 +19229,14 @@
           "variant": "reverse-holo",
           "cell": "G138",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         },
         {
           "cardId": "30c-127",
@@ -17486,7 +19244,14 @@
           "variant": "reverse-holo",
           "cell": "G139",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         },
         {
           "cardId": "30c-128",
@@ -17494,7 +19259,14 @@
           "variant": "reverse-holo",
           "cell": "G140",
           "previous": null,
-          "proposed": 0
+          "proposed": 0,
+          "evidence": {
+            "kind": "battle deck reverse holo",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+              "https://www.pokevalues.com/set/30th-celebration"
+            ]
+          }
         }
       ],
       "existingNumericCellsHidden": 0,
@@ -17521,7 +19293,7 @@
           "catalogueNumber": "B/128"
         }
       ],
-      "limitations": "All 161 booster identities holo; seven separate deck reverse variants and two Other variants. R/G/B Mew printed collector IDs deliberately preserved. Production public package already uses explicit Holo-only metadata (161 choices), not generic cards.json; candidate adds 9 new options. Preserve existing number object and inventory metadata projection.",
+      "limitations": "Documented editions only; source coverage is not exhaustive. All existing numeric quantities and columns retained. ",
       "cards": [
         {
           "cardId": "30c-001",
@@ -18600,7 +20372,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -18717,7 +20495,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19689,7 +21472,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19730,7 +21519,12 @@
             "other"
           ],
           "evidence": {
-            "other": "Documented special edition in expansion source"
+            "other": {
+              "kind": "distinct stamped or special finish, including Play! Prize Pack",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19752,7 +21546,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19774,7 +21574,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19929,7 +21735,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19951,7 +21763,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -19973,7 +21791,13 @@
             "holo"
           ],
           "evidence": {
-            "reverse-holo": "Documented battle-deck reverse holo, not a booster variant"
+            "reverse-holo": {
+              "kind": "battle deck reverse holo",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/30th_Celebration_(ATCG)",
+                "https://www.pokevalues.com/set/30th-celebration"
+              ]
+            }
           },
           "existingQuantities": {
             "normal": null,
@@ -20610,7 +22434,23 @@
           }
         }
       ],
-      "previousGenericSchemaChoices": 644
+      "previousGenericSchemaChoices": 644,
+      "evidenceDelta": {
+        "added": [],
+        "removed": []
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "set": "chaos-rising",
+      "cardId": "cri-076",
+      "reason": "2027 Regional and Staff listings found but actual distribution not independently verified"
+    },
+    {
+      "set": "pitch-black",
+      "cardId": "pbl-080",
+      "reason": "2027 Regional and Staff listings found but actual distribution not independently verified"
     }
   ]
 }
