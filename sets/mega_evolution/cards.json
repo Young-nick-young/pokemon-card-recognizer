@@ -15,7 +15,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -35,9 +34,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-2/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-2",
@@ -55,8 +52,6 @@
       "name": "Mega Venusaur ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-3/large",
       "variants": [
-        "normal",
-        "reverse-holo",
         "holo",
         "other"
       ],
@@ -77,9 +72,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-4/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-4",
@@ -98,9 +91,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-5/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-5",
@@ -119,9 +110,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-6/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-6",
@@ -140,9 +129,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-7/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-7",
@@ -161,9 +148,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-8/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-8",
@@ -182,9 +167,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-9/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-9",
@@ -224,9 +207,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-11/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-11",
@@ -245,9 +226,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-12/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-12",
@@ -266,9 +245,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-13/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-13",
@@ -287,9 +264,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-14/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-14",
@@ -308,9 +283,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-15/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-15",
@@ -329,9 +302,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-16/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-16",
@@ -350,9 +321,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-17/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-17",
@@ -371,9 +340,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-18/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-18",
@@ -392,9 +359,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-19/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-19",
@@ -413,9 +378,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-20/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-20",
@@ -434,9 +397,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-21/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-21",
@@ -454,8 +415,6 @@
       "name": "Mega Camerupt ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-22/large",
       "variants": [
-        "normal",
-        "reverse-holo",
         "holo",
         "other"
       ],
@@ -476,9 +435,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-23/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-23",
@@ -497,9 +454,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-24/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-24",
@@ -518,9 +473,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-25/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-25",
@@ -539,9 +492,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-26/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-26",
@@ -560,9 +511,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-27/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-27",
@@ -580,7 +529,6 @@
       "name": "Cinderace",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-28/large",
       "variants": [
-        "normal",
         "reverse-holo",
         "holo",
         "other"
@@ -602,9 +550,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-29/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-29",
@@ -623,9 +569,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-30/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-30",
@@ -644,9 +588,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-31/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-31",
@@ -665,9 +607,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-32/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-32",
@@ -686,9 +626,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-33/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-33",
@@ -706,7 +644,6 @@
       "name": "Kyogre",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-34/large",
       "variants": [
-        "normal",
         "reverse-holo",
         "holo",
         "other"
@@ -728,9 +665,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-35/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-35",
@@ -748,8 +683,6 @@
       "name": "Mega Abomasnow ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-36/large",
       "variants": [
-        "normal",
-        "reverse-holo",
         "holo",
         "other"
       ],
@@ -770,9 +703,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-37/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-37",
@@ -790,7 +721,6 @@
       "name": "Clawitzer",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-38/large",
       "variants": [
-        "normal",
         "reverse-holo",
         "holo",
         "other"
@@ -812,9 +742,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-39/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-39",
@@ -833,9 +761,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-40/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-40",
@@ -854,9 +780,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-41/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-41",
@@ -875,9 +799,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-42/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-42",
@@ -896,9 +818,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-43/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-43",
@@ -917,9 +837,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-44/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-44",
@@ -938,9 +856,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-45/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-45",
@@ -959,9 +875,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-46/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-46",
@@ -980,9 +894,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-47/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-47",
@@ -1000,7 +912,6 @@
       "name": "Raikou",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-48/large",
       "variants": [
-        "normal",
         "reverse-holo",
         "holo",
         "other"
@@ -1022,9 +933,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-49/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-49",
@@ -1042,10 +951,7 @@
       "name": "Mega Manectric ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-50/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-50",
@@ -1064,9 +970,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-51/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-51",
@@ -1085,9 +989,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-52/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-52",
@@ -1106,9 +1008,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-53/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-53",
@@ -1127,9 +1027,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-54/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-54",
@@ -1148,9 +1046,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-55/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-55",
@@ -1168,10 +1064,8 @@
       "name": "Alakazam",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-56/large",
       "variants": [
-        "normal",
         "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-56",
@@ -1190,9 +1084,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-57/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-57",
@@ -1212,7 +1104,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -1233,7 +1124,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -1252,10 +1142,7 @@
       "name": "Mega Gardevoir ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-60/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-60",
@@ -1274,9 +1161,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-61/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-61",
@@ -1295,9 +1180,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-62/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-62",
@@ -1316,9 +1199,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-63/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-63",
@@ -1358,9 +1239,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-65/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-65",
@@ -1379,9 +1258,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-66/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-66",
@@ -1400,9 +1277,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-67/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-67",
@@ -1421,9 +1296,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-68/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-68",
@@ -1442,9 +1315,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-69/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-69",
@@ -1463,9 +1334,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-70/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-70",
@@ -1484,9 +1353,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-71/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-71",
@@ -1505,9 +1372,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-72/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-72",
@@ -1569,7 +1434,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -1590,7 +1454,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -1609,10 +1472,7 @@
       "name": "Mega Lucario ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-77/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-77",
@@ -1631,9 +1491,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-78/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-78",
@@ -1652,9 +1510,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-79/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-79",
@@ -1673,9 +1529,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-80/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-80",
@@ -1694,9 +1548,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-81/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-81",
@@ -1715,9 +1567,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-82/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-82",
@@ -1736,9 +1586,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-83/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-83",
@@ -1757,9 +1605,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-84/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-84",
@@ -1778,9 +1624,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-85/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-85",
@@ -1798,10 +1642,7 @@
       "name": "Mega Absol ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-86/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-86",
@@ -1821,7 +1662,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -1840,7 +1680,6 @@
       "name": "Yveltal",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-88/large",
       "variants": [
-        "normal",
         "reverse-holo",
         "holo",
         "other"
@@ -1862,9 +1701,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-89/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-89",
@@ -1883,9 +1720,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-90/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-90",
@@ -1904,9 +1739,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-91/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-91",
@@ -1925,9 +1758,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-92/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-92",
@@ -1945,7 +1776,6 @@
       "name": "Steelix",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-93/large",
       "variants": [
-        "normal",
         "reverse-holo",
         "holo",
         "other"
@@ -1966,10 +1796,7 @@
       "name": "Mega Mawile ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-94/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-94",
@@ -1987,10 +1814,8 @@
       "name": "Dialga",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-95/large",
       "variants": [
-        "normal",
         "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-95",
@@ -2009,9 +1834,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-96/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-96",
@@ -2030,9 +1853,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-97/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-97",
@@ -2051,9 +1872,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-98/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-98",
@@ -2072,9 +1891,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-99/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-99",
@@ -2092,10 +1909,7 @@
       "name": "Mega Latias ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-100/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-100",
@@ -2114,9 +1928,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-101/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-101",
@@ -2135,9 +1947,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-102/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-102",
@@ -2156,9 +1966,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-103/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-103",
@@ -2176,10 +1984,7 @@
       "name": "Mega Kangaskhan ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-104/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-104",
@@ -2198,9 +2003,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-105/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-105",
@@ -2219,9 +2022,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-106/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-106",
@@ -2240,9 +2041,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-107/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-107",
@@ -2261,9 +2060,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-108/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-108",
@@ -2282,9 +2079,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-109/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-109",
@@ -2303,9 +2098,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-110/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-110",
@@ -2324,9 +2117,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-111/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-111",
@@ -2345,9 +2136,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-112/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-112",
@@ -2366,9 +2155,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-113/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-113",
@@ -2388,7 +2175,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2408,9 +2194,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-115/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-115",
@@ -2430,7 +2214,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2451,7 +2234,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2472,7 +2254,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2493,7 +2274,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2513,9 +2293,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-120/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-120",
@@ -2535,7 +2313,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2556,7 +2333,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2576,9 +2352,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-123/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-123",
@@ -2598,7 +2372,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2618,9 +2391,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-125/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-125",
@@ -2639,9 +2410,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-126/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-126",
@@ -2660,9 +2429,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-127/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-127",
@@ -2682,7 +2449,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2703,7 +2469,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2723,9 +2488,7 @@
       "referenceImage": "https://images.scrydex.com/pokemon/me1-130/large",
       "variants": [
         "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "reverse-holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-130",
@@ -2745,7 +2508,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2766,7 +2528,6 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo",
         "other"
       ],
       "externalIds": {
@@ -2785,8 +2546,6 @@
       "name": "Bulbasaur",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-133/large",
       "variants": [
-        "normal",
-        "reverse-holo",
         "holo",
         "other"
       ],
@@ -2806,10 +2565,7 @@
       "name": "Ivysaur",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-134/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-134",
@@ -2827,10 +2583,7 @@
       "name": "Exeggutor",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-135/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-135",
@@ -2848,10 +2601,7 @@
       "name": "Shuckle",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-136/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-136",
@@ -2869,10 +2619,7 @@
       "name": "Ninjask",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-137/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-137",
@@ -2890,10 +2637,7 @@
       "name": "Vulpix",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-138/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-138",
@@ -2911,10 +2655,7 @@
       "name": "Litleo",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-139/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-139",
@@ -2932,10 +2673,7 @@
       "name": "Snover",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-140/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-140",
@@ -2953,10 +2691,7 @@
       "name": "Clawitzer",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-141/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-141",
@@ -2974,10 +2709,7 @@
       "name": "Inteleon",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-142/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-142",
@@ -2995,10 +2727,7 @@
       "name": "Helioptile",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-143/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-143",
@@ -3016,10 +2745,7 @@
       "name": "Shedinja",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-144/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-144",
@@ -3037,10 +2763,7 @@
       "name": "Houndstone",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-145/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-145",
@@ -3058,10 +2781,7 @@
       "name": "Marshadow",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-146/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-146",
@@ -3079,10 +2799,7 @@
       "name": "Garganacl",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-147/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-147",
@@ -3100,10 +2817,7 @@
       "name": "Spiritomb",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-148/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-148",
@@ -3121,10 +2835,7 @@
       "name": "Shroodle",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-149/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-149",
@@ -3142,10 +2853,7 @@
       "name": "Steelix",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-150/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-150",
@@ -3163,10 +2871,7 @@
       "name": "Spearow",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-151/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-151",
@@ -3184,10 +2889,7 @@
       "name": "Delibird",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-152/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-152",
@@ -3205,10 +2907,7 @@
       "name": "Gumshoos",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-153/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-153",
@@ -3226,10 +2925,7 @@
       "name": "Stufful",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-154/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-154",
@@ -3247,10 +2943,7 @@
       "name": "Mega Venusaur ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-155/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-155",
@@ -3268,10 +2961,7 @@
       "name": "Mega Camerupt ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-156/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-156",
@@ -3289,10 +2979,7 @@
       "name": "Mega Abomasnow ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-157/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-157",
@@ -3310,10 +2997,7 @@
       "name": "Mega Manectric ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-158/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-158",
@@ -3331,10 +3015,7 @@
       "name": "Mega Gardevoir ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-159/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-159",
@@ -3352,10 +3033,7 @@
       "name": "Mega Lucario ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-160/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-160",
@@ -3373,10 +3051,7 @@
       "name": "Mega Absol ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-161/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-161",
@@ -3394,10 +3069,7 @@
       "name": "Mega Mawile ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-162/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-162",
@@ -3415,10 +3087,7 @@
       "name": "Mega Latias ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-163/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-163",
@@ -3436,10 +3105,7 @@
       "name": "Mega Kangaskhan ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-164/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-164",
@@ -3457,10 +3123,7 @@
       "name": "Acerola's Mischief",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-165/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-165",
@@ -3478,10 +3141,7 @@
       "name": "Air Balloon",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-166/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-166",
@@ -3499,10 +3159,7 @@
       "name": "Buddy-Buddy Poffin",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-167/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-167",
@@ -3520,10 +3177,7 @@
       "name": "Fighting Gong",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-168/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-168",
@@ -3541,10 +3195,7 @@
       "name": "Lillie's Determination",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-169/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-169",
@@ -3562,10 +3213,7 @@
       "name": "Lt. Surge's Bargain",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-170/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-170",
@@ -3583,10 +3231,7 @@
       "name": "Mega Signal",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-171/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-171",
@@ -3604,10 +3249,7 @@
       "name": "Mystery Garden",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-172/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-172",
@@ -3625,10 +3267,7 @@
       "name": "Night Stretcher",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-173/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-173",
@@ -3646,10 +3285,7 @@
       "name": "Premium Power Pro",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-174/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-174",
@@ -3667,10 +3303,7 @@
       "name": "Rare Candy",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-175/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-175",
@@ -3688,10 +3321,7 @@
       "name": "Wally's Compassion",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-176/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-176",
@@ -3709,10 +3339,7 @@
       "name": "Mega Venusaur ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-177/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-177",
@@ -3730,10 +3357,7 @@
       "name": "Mega Gardevoir ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-178/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-178",
@@ -3751,10 +3375,7 @@
       "name": "Mega Lucario ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-179/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-179",
@@ -3772,10 +3393,7 @@
       "name": "Mega Absol ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-180/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-180",
@@ -3793,10 +3411,7 @@
       "name": "Mega Latias ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-181/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-181",
@@ -3814,10 +3429,7 @@
       "name": "Mega Kangaskhan ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-182/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-182",
@@ -3835,10 +3447,7 @@
       "name": "Acerola's Mischief",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-183/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-183",
@@ -3856,10 +3465,7 @@
       "name": "Lillie's Determination",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-184/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-184",
@@ -3877,10 +3483,7 @@
       "name": "Lt. Surge's Bargain",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-185/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-185",
@@ -3898,10 +3501,7 @@
       "name": "Wally's Compassion",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-186/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-186",
@@ -3919,10 +3519,7 @@
       "name": "Mega Gardevoir ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-187/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-187",
@@ -3940,10 +3537,7 @@
       "name": "Mega Lucario ex",
       "referenceImage": "https://images.scrydex.com/pokemon/me1-188/large",
       "variants": [
-        "normal",
-        "reverse-holo",
-        "holo",
-        "other"
+        "holo"
       ],
       "externalIds": {
         "pokemonTcgData": "me1-188",
