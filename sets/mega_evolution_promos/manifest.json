@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.0",
+  "manifestVersion": 1,
+  "setId": "mega-evolution-promos",
+  "displayName": "Mega Evolution Promo Cards",
+  "language": "en",
+  "market": "international",
+  "aliases": [
+    "mega_evolution_promos",
+    "mep"
+  ],
+  "externalIds": {
+    "displayCode": "MEP",
+    "officialCode": "MEP",
+    "pokemonTcgData": "mep"
+  },
+  "collections": [
+    {
+      "collectionId": "main",
+      "label": "Black Star Promos"
+    }
+  ],
+  "numberingNamespaces": [
+    {
+      "namespaceId": "main",
+      "label": "Promo collector numbers"
+    }
+  ],
+  "variants": [
+    {
+      "variantId": "normal",
+      "label": "Normal",
+      "inventoryKey": "normal"
+    },
+    {
+      "variantId": "reverse-holo",
+      "label": "Reverse Holo",
+      "inventoryKey": "reverse-holo"
+    },
+    {
+      "variantId": "holo",
+      "label": "Holo",
+      "inventoryKey": "holo"
+    },
+    {
+      "variantId": "cosmos-holo",
+      "label": "Cosmos Holo",
+      "inventoryKey": "cosmos-holo"
+    },
+    {
+      "variantId": "prerelease-holo",
+      "label": "Prerelease Holo",
+      "inventoryKey": "prerelease-holo"
+    },
+    {
+      "variantId": "staff-holo",
+      "label": "Staff Holo",
+      "inventoryKey": "staff-holo"
+    },
+    {
+      "variantId": "pokemon-center-holo",
+      "label": "Pokémon Center Holo",
+      "inventoryKey": "pokemon-center-holo"
+    },
+    {
+      "variantId": "pitch-black-stamp",
+      "label": "Pitch Black Stamp",
+      "inventoryKey": "pitch-black-stamp"
+    },
+    {
+      "variantId": "30th-celebration-holo",
+      "label": "30th Celebration Holo",
+      "inventoryKey": "30th-celebration-holo"
+    },
+    {
+      "variantId": "30th-celebration-cosmos",
+      "label": "30th Celebration Cosmos",
+      "inventoryKey": "30th-celebration-cosmos"
+    },
+    {
+      "variantId": "30th-celebration-pokemon-center",
+      "label": "30th Celebration Pokémon Center",
+      "inventoryKey": "30th-celebration-pokemon-center"
+    },
+    {
+      "variantId": "world-championships-normal",
+      "label": "World Championships Normal",
+      "inventoryKey": "world-championships-normal"
+    },
+    {
+      "variantId": "world-championships-staff",
+      "label": "World Championships Staff",
+      "inventoryKey": "world-championships-staff"
+    },
+    {
+      "variantId": "winner-normal",
+      "label": "Winner Normal",
+      "inventoryKey": "winner-normal"
+    },
+    {
+      "variantId": "ace-trainer-normal",
+      "label": "Ace Trainer Normal",
+      "inventoryKey": "ace-trainer-normal"
+    },
+    {
+      "variantId": "asia-championship",
+      "label": "Asia Championship (Review)",
+      "inventoryKey": "asia-championship"
+    },
+    {
+      "variantId": "worlds-top-32",
+      "label": "Worlds Top 32",
+      "inventoryKey": "worlds-top-32"
+    },
+    {
+      "variantId": "worlds-top-16",
+      "label": "Worlds Top 16",
+      "inventoryKey": "worlds-top-16"
+    },
+    {
+      "variantId": "worlds-quarter-finalist",
+      "label": "Worlds Quarter-Finalist",
+      "inventoryKey": "worlds-quarter-finalist"
+    },
+    {
+      "variantId": "worlds-semi-finalist",
+      "label": "Worlds Semi-Finalist",
+      "inventoryKey": "worlds-semi-finalist"
+    },
+    {
+      "variantId": "worlds-finalist",
+      "label": "Worlds Finalist",
+      "inventoryKey": "worlds-finalist"
+    },
+    {
+      "variantId": "worlds-champion",
+      "label": "Worlds Champion",
+      "inventoryKey": "worlds-champion"
+    },
+    {
+      "variantId": "game-on",
+      "label": "Game On",
+      "inventoryKey": "game-on"
+    }
+  ],
+  "catalogue": {
+    "path": "cards.json",
+    "expectedRecords": 118
+  },
+  "inventory": {
+    "destinationKey": "mega-evolution-promos-inventory",
+    "sheetName": "Mega Evolution Promo Cards",
+    "startRow": 13,
+    "cardIdColumn": 41,
+    "quantityColumns": {
+      "normal": 6,
+      "reverse-holo": 7,
+      "holo": 8,
+      "cosmos-holo": 9,
+      "prerelease-holo": 10,
+      "staff-holo": 11,
+      "pokemon-center-holo": 12,
+      "pitch-black-stamp": 13,
+      "30th-celebration-holo": 14,
+      "30th-celebration-cosmos": 15,
+      "30th-celebration-pokemon-center": 16,
+      "world-championships-normal": 17,
+      "world-championships-staff": 18,
+      "winner-normal": 19,
+      "ace-trainer-normal": 20,
+      "asia-championship": 21,
+      "worlds-top-32": 56,
+      "worlds-top-16": 57,
+      "worlds-quarter-finalist": 58,
+      "worlds-semi-finalist": 59,
+      "worlds-finalist": 60,
+      "worlds-champion": 61,
+      "game-on": 62
+    }
+  }
+}
