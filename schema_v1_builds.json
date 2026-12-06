@@ -53,6 +53,12 @@
       "package": "sets/set_30th_c",
       "expectedRecords": 30,
       "output": "sets/set_30th_c/card_library.pkl"
+    },
+    {
+      "setId": "mega-evolution-promos",
+      "package": "sets/mega_evolution_promos",
+      "expectedRecords": 118,
+      "output": "sets/mega_evolution_promos/card_library.pkl"
     }
   ]
 }
