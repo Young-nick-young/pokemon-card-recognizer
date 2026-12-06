@@ -5,7 +5,7 @@ internal consistency, not the truth or accessibility of external web pages.
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timezone
 from urllib.parse import urlsplit
 import re
 
@@ -143,4 +143,24 @@ def validate_snapshot_destination(snapshot, plan, spreadsheet_id):
     require(nonempty(spreadsheet_id) and snapshot.get("spreadsheetId") == spreadsheet_id, "Snapshot workbook ID mismatch")
     require(snapshot.get("sheetName") == plan.get("sheetName"), "Snapshot tab name mismatch")
     require(type(snapshot.get("sheetId")) is int and snapshot["sheetId"] >= 0, "Snapshot numeric tab ID required")
-    require(nonempty(snapshot.get("capturedAt")), "Snapshot capture timestamp required")
+    try:
+        captured = datetime.fromisoformat(snapshot["capturedAt"].replace("Z","+00:00"))
+    except (ValueError, KeyError, TypeError, AttributeError) as error:
+        raise EvidenceError("Snapshot capture timestamp must be ISO datetime with timezone") from error
+    require(captured.tzinfo is not None and captured <= datetime.now(timezone.utc), "Snapshot timestamp invalid or in future")
+
+
+def validate_snapshot_cells(snapshot, plan):
+    """Read-back must contain literal quantities and actual formulas, not only labels."""
+    actual = snapshot.get("rows")
+    require(isinstance(actual,list) and len(actual)==len(plan["rows"]), "Snapshot row count mismatch")
+    for got,want in zip(actual,plan["rows"],strict=True):
+        require(got.get("row")==want["row"], "Snapshot row coordinate mismatch")
+        values = got.get("values") or {}
+        for key in ("imageFormula","totalFormula","collectionValueFormula"):
+            require(values.get(key)==want["values"][key], "Snapshot row "+str(want["row"])+": "+key+" mismatch")
+        for variant,key in QTY.items():
+            value = values.get(key)
+            require((type(value) is int and value==0) if variant in want["inventoryVariants"] else value is None,
+                    "Snapshot row "+str(want["row"])+"/"+variant+": literal quantity mismatch")
+
