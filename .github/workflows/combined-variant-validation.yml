@@ -1,0 +1,56 @@
+name: Combined card-specific variant candidate validation
+on:
+  push:
+    branches: ['candidate/combined-card-specific-variants']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify all six public projections and unchanged identities
+        run: |
+          python - <<'PY'
+          import json, subprocess, importlib
+          from pathlib import Path
+          from schema_v1_loader import load_schema_v1_package
+          base = "03b70609f3035bd92597a66f015a9a8bef982882"
+          review = json.loads(Path("candidate_sources/combined_card_specific_variants/review.json").read_text())
+          counts = {"destined_rivals":(244,440),"chaos_rising":(122,211),"pitch_black":(120,204),"mega_evolution":(188,346),"phantasmal_flames":(130,244),"set_30th_celebration":(161,170)}
+          checked = 0
+          choices = 0
+          for entry in review["sets"]:
+              key = entry["setId"]
+              n, v = counts[key]
+              path = f"sets/{key}/cards.json"
+              old = json.loads(subprocess.check_output(["git","show",base+":"+path]))["cards"]
+              new = json.loads(Path(path).read_text())["cards"]
+              package = importlib.import_module(f"sets.{key}.public_package").build_public_package()
+              assert len(old) == len(new) == len(package["cards"]) == n
+              assert sum(len(c["variants"]) for c in package["cards"]) == v
+              for a,b,c,e in zip(old,new,package["cards"],entry["cards"],strict=True):
+                  assert {k:v for k,v in a.items() if k!="variants"} == {k:v for k,v in b.items() if k!="variants"}
+                  assert b["cardId"] == c["cardId"] == e["cardId"]
+                  assert b["variants"] == c["variants"] == e["proposedVariants"]
+                  assert b["variants"] and len(set(b["variants"])) == len(b["variants"])
+                  assert set(b["variants"]) <= {"normal","reverse-holo","holo","other"}
+                  assert all(q is None or q == 0 or k in b["variants"] for k,q in e["existingQuantities"].items())
+              if key=="set_30th_celebration":
+                  assert [(c["number"]["display"],c["number"]["sortKey"]) for c in package["cards"][-3:]] == [("R/128",159),("G/128",160),("B/128",161)]
+              checked += n
+              choices += v
+              print("PASS:", key, n, v)
+          assert checked == 965 and choices == 1615
+          assert sum(len(s["sheetReconciliation"]) for s in review["sets"]) == 87
+          for p in sorted(Path("sets").glob("*/manifest.json")):
+              loaded = load_schema_v1_package(p.parent)
+              print("Schema PASS:", loaded.set_id, len(loaded.cards))
+          print("PASS: candidate technical validation; separate evidence and sheet gates remain OPEN.")
+          PY
