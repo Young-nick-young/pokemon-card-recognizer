@@ -1,5 +1,5 @@
 {
-  "status": "EVIDENCE_RECONCILED_PENDING_LIVE_SHEET_VERIFICATION",
+  "status": "RECONCILED_AND_VALIDATED_PENDING_RELEASE",
   "date": "2026-12-06",
   "baseCommit": "03b70609f3035bd92597a66f015a9a8bef982882",
   "scope": "English standard-size cards in existing four inventory categories. Only source-supported standard and special editions included; not exhaustive, future or unconfirmed printings deferred. Other aggregates distinct stamped and specialty versions. Plain non-holo deck prints use Normal. 30th Celebration battle-deck reverse uses Reverse Holo. Never clear existing inventory cells.",
@@ -22452,5 +22452,30 @@
       "cardId": "pbl-080",
       "reason": "2027 Regional and Staff listings found but actual distribution not independently verified"
     }
-  ]
+  ],
+  "validation": {
+    "date": "2026-12-06",
+    "sheet": {
+      "verifiedCellsEnabled": 109,
+      "workbooks": 2,
+      "existingQuantitiesPreserved": true,
+      "allOtherValuesFormulasNotesValidationAndFormattingPreserved": true,
+      "allCandidateTargetsNumeric": true
+    },
+    "frontend": {
+      "identities": 965,
+      "addUndoRequestPairs": 1642,
+      "excludedRequestsRejected": 2218,
+      "specialCollectorNumbers": [
+        "R/128",
+        "G/128",
+        "B/128"
+      ]
+    },
+    "limits": [
+      "No live Add/Undo requests sent; physical scanner tests pending.",
+      "303 legacy numeric cells remain unchanged but are hidden by scanner filtering; backend enforcement unchanged.",
+      "Two regional promo entries deferred pending actual distribution confirmation. Special-printing catalogue not guaranteed exhaustive."
+    ]
+  }
 }
