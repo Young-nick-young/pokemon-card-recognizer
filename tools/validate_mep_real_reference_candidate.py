@@ -1,13 +1,12 @@
 """Build a real reference-image library from a review-only MEP candidate.
 This is an isolated compatibility check, not a released catalogue or deployment.
-The shared builder remains unchanged; only the candidate loader is substituted.
+Uses the actual registered MEP package with the shared builder.
 """
 import json
 import sys
 import tempfile
 from pathlib import Path
 from types import SimpleNamespace
-from unittest.mock import patch
 from urllib.request import Request,urlopen
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -40,8 +39,11 @@ def main():
     catalogue=builder.LibraryBuildCatalogue(data["setId"],"MEP",refs)
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"card_library.pkl"
-        with patch.object(builder,"load_build_catalogue",return_value=catalogue):
-            library=builder.build_library(set_id=data["setId"],package_directory=ROOT/"tools",output_path=path,expected_records=118)
+        library=builder.build_library(set_id=data["setId"],package_directory=ROOT/"sets/mega_evolution_promos",output_path=path,expected_records=118)
+        from sets.mega_evolution_promos.public_package import build_public_package
+        public=build_public_package()
+        assert len(public["cards"])==118 and public["cards"][-1]["number"]=="131"
+        assert public["inventoryWritesEnabled"] is False and all(not c["variants"] for c in public["cards"])
         assert library["card_count"]==118
         assert list(library["cards"])==list(range(1,118))+[131]
         assert set(np.unique(library["global_card_numbers"]))==set(range(1,118))|{131}
