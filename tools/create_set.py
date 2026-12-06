@@ -135,7 +135,9 @@ def build_schema_files(c):
         name=required_text(source,"name"); image=source.get("reference_image",source.get("referenceImage"))
         if not isinstance(image,str) or not image.strip(): raise ScaffoldError("Card "+str(number)+" is missing reference_image.")
         rarity,card_type,inventory_variants=resolve_inventory_variants(source,variant_ids,c["inventory_variant_rules"],number)
-        selected=source.get("variants",inventory_variants)
+        selected=inventory_variants
+        if "variants" in source and source["variants"] != inventory_variants:
+            raise ScaffoldError("Card "+str(number)+" recognition variants must mirror reviewed inventory_variants; omit variants to derive them automatically.")
         if not isinstance(selected,list) or not selected: raise ScaffoldError("Card "+str(number)+" variants must be a non-empty array.")
         unknown=[v for v in selected if v not in variant_ids]
         if unknown: raise ScaffoldError("Card "+str(number)+" uses undeclared variants: "+", ".join(unknown))
