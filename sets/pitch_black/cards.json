@@ -1591,7 +1591,8 @@
       "variants": [
         "normal",
         "reverse-holo",
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgData": "me5-84",
