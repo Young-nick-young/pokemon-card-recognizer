@@ -743,7 +743,8 @@
       "name": "Ethan's Ho-Oh ex",
       "referenceImage": "https://images.pokemontcg.io/sv10/39.png",
       "variants": [
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-39",
@@ -1985,7 +1986,8 @@
       "name": "Cynthia's Garchomp ex",
       "referenceImage": "https://images.pokemontcg.io/sv10/104.png",
       "variants": [
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-104",
@@ -2269,7 +2271,8 @@
       "name": "Team Rocket's Nidoking ex",
       "referenceImage": "https://images.pokemontcg.io/sv10/119.png",
       "variants": [
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-119",
@@ -2325,7 +2328,8 @@
       "name": "Team Rocket's Crobat ex",
       "referenceImage": "https://images.pokemontcg.io/sv10/122.png",
       "variants": [
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-122",
@@ -2590,7 +2594,8 @@
       "name": "Marnie's Grimmsnarl ex",
       "referenceImage": "https://images.pokemontcg.io/sv10/136.png",
       "variants": [
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-136",
@@ -2646,7 +2651,8 @@
       "name": "Arven's Mabosstiff ex",
       "referenceImage": "https://images.pokemontcg.io/sv10/139.png",
       "variants": [
-        "holo"
+        "holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-139",
@@ -3083,7 +3089,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/162.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-162",
@@ -3236,7 +3243,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/170.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-170",
@@ -3255,7 +3263,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/171.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-171",
@@ -3293,7 +3302,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/173.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-173",
@@ -3351,7 +3361,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/176.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-176",
@@ -3370,7 +3381,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/177.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-177",
@@ -3389,7 +3401,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/178.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-178",
@@ -3465,7 +3478,8 @@
       "referenceImage": "https://images.pokemontcg.io/sv10/182.png",
       "variants": [
         "normal",
-        "reverse-holo"
+        "reverse-holo",
+        "other"
       ],
       "externalIds": {
         "pokemonTcgIo": "sv10-182",
