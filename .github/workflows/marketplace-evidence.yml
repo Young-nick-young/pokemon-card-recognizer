@@ -30,3 +30,4 @@ jobs:
       - run: node --test tools/test_mep_preview_bridge.js
       - run: node --test tools/test_mep_owner_transactions.js
       - run: node --test tools/test_mep_release_candidate.js
+      - run: node --test tools/test_mep_account_candidate.js
