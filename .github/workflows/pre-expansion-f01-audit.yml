@@ -1,0 +1,68 @@
+name: F01 production read-only route audit
+on:
+  push:
+    branches: ['audit/pre-expansion-f01']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every production catalogue and inventory read route
+        shell: bash
+        env:
+          SHARED_SCRIPT: https://script.google.com/a/macros/ikns.edu.bh/s/AKfycbxzaDPrnUX_a8P7UXxAQ-lWCCbJ9RG_kiXzvUfERWk41cCDhdY5yIr8S1PK9CAD10vv/exec
+          DRI_SCRIPT: https://script.google.com/a/macros/ikns.edu.bh/s/AKfycbwDF5oxhER534DF16jG94SHwJ9jS2ySAWJXIKgUsOpXjsdy26JKiu1FOIAsQnOqk_6f/exec
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, concurrent.futures
+          from pathlib import Path
+          sets=json.loads(Path("schema_v1_builds.json").read_text())["sets"]
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"ScannerLiveValidation/1.0"}),timeout=65) as r:
+                  return json.loads(r.read())
+          def audit(s):
+              sid=s["setId"]
+              n=s["expectedRecords"]
+              m=json.loads(Path(s["package"],"manifest.json").read_text())
+              out=[]
+              catalogue=None
+              try:
+                  p=get("https://pokemon-card-recognizer.onrender.com/api/v1/sets/"+sid+"/package")
+                  assert p["setId"]==sid and len(p["cards"])==n
+                  catalogue=p["cards"]
+                  ids=[str(c["cardId"]).lower() for c in catalogue]
+                  assert all(ids) and len(set(ids))==n
+                  out.append(("catalogue",True,"count="+str(n)+"; unique IDs"))
+              except Exception as e:
+                  out.append(("catalogue",False,type(e).__name__))
+              try:
+                  q={"api":"mepPreview" if sid=="mega-evolution-promos" else "cards"}
+                  if sid not in ("ascended-heroes","destined-rivals"): q["setId"]=sid
+                  result=get(os.environ["DRI_SCRIPT" if sid=="destined-rivals" else "SHARED_SCRIPT"]+"?"+urllib.parse.urlencode(q))
+                  cards=result if isinstance(result,list) else result.get("cards") if isinstance(result,dict) and result.get("success") is True else None
+                  assert isinstance(cards,list) and len(cards)==n
+                  out.append(("inventory read",True,"count="+str(n)))
+                  if catalogue:
+                      ids=[str(c.get("cardId",c.get("card_id",""))).strip().lower() for c in cards]
+                      pids=[str(c["cardId"]).strip().lower() for c in catalogue]
+                      if all(ids):
+                          out.append(("inventory identity order",ids==pids,"matched="+str(sum(a==b for a,b in zip(ids,pids)))+"/"+str(n)))
+                      else:
+                          out.append(("inventory identity order",False,"ID field absent; manual verification needed"))
+              except Exception as e:
+                  out.append(("inventory read",False,type(e).__name__))
+              return sid,out
+          failures=[]
+          # Sequential calls avoid concurrent production API pressure.
+          for s in sets:
+              sid,checks=audit(s)
+              for name,ok,note in checks:
+                  print(("PASS" if ok else "OPEN")+" | "+sid+" | "+name+" | "+note,flush=True)
+                  if not ok: failures.append((sid,name))
+          print("READ_ONLY: no write endpoints called; no card quantities logged",flush=True)
+          print("OPEN_CHECKS="+str(len(failures)),flush=True)
+          if failures: raise SystemExit(1)
+          PY
