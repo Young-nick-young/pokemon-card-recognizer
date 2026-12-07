@@ -59,6 +59,12 @@
       "package": "sets/mega_evolution_promos",
       "expectedRecords": 118,
       "output": "sets/mega_evolution_promos/card_library.pkl"
+    },
+    {
+      "setId": "delta-reign",
+      "package": "sets/delta_reign",
+      "expectedRecords": 141,
+      "output": "sets/delta_reign/card_library.pkl"
     }
   ]
 }

@@ -1,0 +1,2636 @@
+{
+  "schemaVersion": "1.0",
+  "setId": "delta-reign",
+  "cards": [
+    {
+      "cardId": "dlr-001",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "001/103",
+        "sortKey": 1
+      },
+      "name": "Heracross",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-1/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-1",
+        "legacyInventoryCardId": "DLR-001"
+      }
+    },
+    {
+      "cardId": "dlr-002",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "002/103",
+        "sortKey": 2
+      },
+      "name": "Surskit",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-2/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-2",
+        "legacyInventoryCardId": "DLR-002"
+      }
+    },
+    {
+      "cardId": "dlr-003",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "003/103",
+        "sortKey": 3
+      },
+      "name": "Masquerain",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-3/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-3",
+        "legacyInventoryCardId": "DLR-003"
+      }
+    },
+    {
+      "cardId": "dlr-004",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "004/103",
+        "sortKey": 4
+      },
+      "name": "Cacnea",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-4/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-4",
+        "legacyInventoryCardId": "DLR-004"
+      }
+    },
+    {
+      "cardId": "dlr-005",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "005/103",
+        "sortKey": 5
+      },
+      "name": "Cacturne",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-5/large",
+      "variants": [
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-5",
+        "legacyInventoryCardId": "DLR-005"
+      }
+    },
+    {
+      "cardId": "dlr-006",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "006/103",
+        "sortKey": 6
+      },
+      "name": "Combee",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-6/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-6",
+        "legacyInventoryCardId": "DLR-006"
+      }
+    },
+    {
+      "cardId": "dlr-007",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "007/103",
+        "sortKey": 7
+      },
+      "name": "Vespiquen",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-7/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-7",
+        "legacyInventoryCardId": "DLR-007"
+      }
+    },
+    {
+      "cardId": "dlr-008",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "008/103",
+        "sortKey": 8
+      },
+      "name": "Shaymin",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-8/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-8",
+        "legacyInventoryCardId": "DLR-008"
+      }
+    },
+    {
+      "cardId": "dlr-009",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "009/103",
+        "sortKey": 9
+      },
+      "name": "Virizion",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-9/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-9",
+        "legacyInventoryCardId": "DLR-009"
+      }
+    },
+    {
+      "cardId": "dlr-010",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "010/103",
+        "sortKey": 10
+      },
+      "name": "Wimpod",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-10/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-10",
+        "legacyInventoryCardId": "DLR-010"
+      }
+    },
+    {
+      "cardId": "dlr-011",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "011/103",
+        "sortKey": 11
+      },
+      "name": "Mega Golisopod ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-11/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-11",
+        "legacyInventoryCardId": "DLR-011"
+      }
+    },
+    {
+      "cardId": "dlr-012",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "012/103",
+        "sortKey": 12
+      },
+      "name": "Sprigatito",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-12/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-12",
+        "legacyInventoryCardId": "DLR-012"
+      }
+    },
+    {
+      "cardId": "dlr-013",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "013/103",
+        "sortKey": 13
+      },
+      "name": "Floragato",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-13/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-13",
+        "legacyInventoryCardId": "DLR-013"
+      }
+    },
+    {
+      "cardId": "dlr-014",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "014/103",
+        "sortKey": 14
+      },
+      "name": "Meowscarada ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-14/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-14",
+        "legacyInventoryCardId": "DLR-014"
+      }
+    },
+    {
+      "cardId": "dlr-015",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "015/103",
+        "sortKey": 15
+      },
+      "name": "Smoliv",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-15/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-15",
+        "legacyInventoryCardId": "DLR-015"
+      }
+    },
+    {
+      "cardId": "dlr-016",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "016/103",
+        "sortKey": 16
+      },
+      "name": "Dolliv",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-16/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-16",
+        "legacyInventoryCardId": "DLR-016"
+      }
+    },
+    {
+      "cardId": "dlr-017",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "017/103",
+        "sortKey": 17
+      },
+      "name": "Arboliva",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-17/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-17",
+        "legacyInventoryCardId": "DLR-017"
+      }
+    },
+    {
+      "cardId": "dlr-018",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "018/103",
+        "sortKey": 18
+      },
+      "name": "Growlithe",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-18/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-18",
+        "legacyInventoryCardId": "DLR-018"
+      }
+    },
+    {
+      "cardId": "dlr-019",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "019/103",
+        "sortKey": 19
+      },
+      "name": "Arcanine",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-19/large",
+      "variants": [
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-19",
+        "legacyInventoryCardId": "DLR-019"
+      }
+    },
+    {
+      "cardId": "dlr-020",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "020/103",
+        "sortKey": 20
+      },
+      "name": "Magmar",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-20/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-20",
+        "legacyInventoryCardId": "DLR-020"
+      }
+    },
+    {
+      "cardId": "dlr-021",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "021/103",
+        "sortKey": 21
+      },
+      "name": "Magmortar",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-21/large",
+      "variants": [
+        "normal",
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-21",
+        "legacyInventoryCardId": "DLR-021"
+      }
+    },
+    {
+      "cardId": "dlr-022",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "022/103",
+        "sortKey": 22
+      },
+      "name": "Torkoal",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-22/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-22",
+        "legacyInventoryCardId": "DLR-022"
+      }
+    },
+    {
+      "cardId": "dlr-023",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "023/103",
+        "sortKey": 23
+      },
+      "name": "Heat Rotom ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-23/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-23",
+        "legacyInventoryCardId": "DLR-023"
+      }
+    },
+    {
+      "cardId": "dlr-024",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "024/103",
+        "sortKey": 24
+      },
+      "name": "Heatmor",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-24/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-24",
+        "legacyInventoryCardId": "DLR-024"
+      }
+    },
+    {
+      "cardId": "dlr-025",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "025/103",
+        "sortKey": 25
+      },
+      "name": "Mantine",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-25/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-25",
+        "legacyInventoryCardId": "DLR-025"
+      }
+    },
+    {
+      "cardId": "dlr-026",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "026/103",
+        "sortKey": 26
+      },
+      "name": "Kyogre",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-26/large",
+      "variants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-26",
+        "legacyInventoryCardId": "DLR-026"
+      }
+    },
+    {
+      "cardId": "dlr-027",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "027/103",
+        "sortKey": 27
+      },
+      "name": "Frillish",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-27/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-27",
+        "legacyInventoryCardId": "DLR-027"
+      }
+    },
+    {
+      "cardId": "dlr-028",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "028/103",
+        "sortKey": 28
+      },
+      "name": "Jellicent",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-28/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-28",
+        "legacyInventoryCardId": "DLR-028"
+      }
+    },
+    {
+      "cardId": "dlr-029",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "029/103",
+        "sortKey": 29
+      },
+      "name": "Wishiwashi ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-29/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-29",
+        "legacyInventoryCardId": "DLR-029"
+      }
+    },
+    {
+      "cardId": "dlr-030",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "030/103",
+        "sortKey": 30
+      },
+      "name": "Electabuzz",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-30/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-30",
+        "legacyInventoryCardId": "DLR-030"
+      }
+    },
+    {
+      "cardId": "dlr-031",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "031/103",
+        "sortKey": 31
+      },
+      "name": "Electivire",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-31/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-31",
+        "legacyInventoryCardId": "DLR-031"
+      }
+    },
+    {
+      "cardId": "dlr-032",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "032/103",
+        "sortKey": 32
+      },
+      "name": "Jolteon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-32/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-32",
+        "legacyInventoryCardId": "DLR-032"
+      }
+    },
+    {
+      "cardId": "dlr-033",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "033/103",
+        "sortKey": 33
+      },
+      "name": "Raikou ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-33/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-33",
+        "legacyInventoryCardId": "DLR-033"
+      }
+    },
+    {
+      "cardId": "dlr-034",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "034/103",
+        "sortKey": 34
+      },
+      "name": "Rotom",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-34/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-34",
+        "legacyInventoryCardId": "DLR-034"
+      }
+    },
+    {
+      "cardId": "dlr-035",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "035/103",
+        "sortKey": 35
+      },
+      "name": "Thundurus",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-35/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-35",
+        "legacyInventoryCardId": "DLR-035"
+      }
+    },
+    {
+      "cardId": "dlr-036",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "036/103",
+        "sortKey": 36
+      },
+      "name": "Pincurchin",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-36/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-36",
+        "legacyInventoryCardId": "DLR-036"
+      }
+    },
+    {
+      "cardId": "dlr-037",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "037/103",
+        "sortKey": 37
+      },
+      "name": "Pawmi",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-37/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-37",
+        "legacyInventoryCardId": "DLR-037"
+      }
+    },
+    {
+      "cardId": "dlr-038",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "038/103",
+        "sortKey": 38
+      },
+      "name": "Pawmo",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-38/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-38",
+        "legacyInventoryCardId": "DLR-038"
+      }
+    },
+    {
+      "cardId": "dlr-039",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "039/103",
+        "sortKey": 39
+      },
+      "name": "Pawmot",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-39/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-39",
+        "legacyInventoryCardId": "DLR-039"
+      }
+    },
+    {
+      "cardId": "dlr-040",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "040/103",
+        "sortKey": 40
+      },
+      "name": "Wattrel",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-40/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-40",
+        "legacyInventoryCardId": "DLR-040"
+      }
+    },
+    {
+      "cardId": "dlr-041",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "041/103",
+        "sortKey": 41
+      },
+      "name": "Kilowattrel",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-41/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-41",
+        "legacyInventoryCardId": "DLR-041"
+      }
+    },
+    {
+      "cardId": "dlr-042",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "042/103",
+        "sortKey": 42
+      },
+      "name": "Miraidon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-42/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-42",
+        "legacyInventoryCardId": "DLR-042"
+      }
+    },
+    {
+      "cardId": "dlr-043",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "043/103",
+        "sortKey": 43
+      },
+      "name": "Drowzee",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-43/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-43",
+        "legacyInventoryCardId": "DLR-043"
+      }
+    },
+    {
+      "cardId": "dlr-044",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "044/103",
+        "sortKey": 44
+      },
+      "name": "Hypno",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-44/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-44",
+        "legacyInventoryCardId": "DLR-044"
+      }
+    },
+    {
+      "cardId": "dlr-045",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "045/103",
+        "sortKey": 45
+      },
+      "name": "Giratina",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-45/large",
+      "variants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-45",
+        "legacyInventoryCardId": "DLR-045"
+      }
+    },
+    {
+      "cardId": "dlr-046",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "046/103",
+        "sortKey": 46
+      },
+      "name": "Golett",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-46/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-46",
+        "legacyInventoryCardId": "DLR-046"
+      }
+    },
+    {
+      "cardId": "dlr-047",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "047/103",
+        "sortKey": 47
+      },
+      "name": "Mega Golurk ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-47/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-47",
+        "legacyInventoryCardId": "DLR-047"
+      }
+    },
+    {
+      "cardId": "dlr-048",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "048/103",
+        "sortKey": 48
+      },
+      "name": "Enamorus",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-48/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-48",
+        "legacyInventoryCardId": "DLR-048"
+      }
+    },
+    {
+      "cardId": "dlr-049",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "049/103",
+        "sortKey": 49
+      },
+      "name": "Sandshrew",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-49/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-49",
+        "legacyInventoryCardId": "DLR-049"
+      }
+    },
+    {
+      "cardId": "dlr-050",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "050/103",
+        "sortKey": 50
+      },
+      "name": "Sandslash",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-50/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-50",
+        "legacyInventoryCardId": "DLR-050"
+      }
+    },
+    {
+      "cardId": "dlr-051",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "051/103",
+        "sortKey": 51
+      },
+      "name": "Onix",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-51/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-51",
+        "legacyInventoryCardId": "DLR-051"
+      }
+    },
+    {
+      "cardId": "dlr-052",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "052/103",
+        "sortKey": 52
+      },
+      "name": "Steelix",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-52/large",
+      "variants": [
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-52",
+        "legacyInventoryCardId": "DLR-052"
+      }
+    },
+    {
+      "cardId": "dlr-053",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "053/103",
+        "sortKey": 53
+      },
+      "name": "Groudon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-53/large",
+      "variants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-53",
+        "legacyInventoryCardId": "DLR-053"
+      }
+    },
+    {
+      "cardId": "dlr-054",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "054/103",
+        "sortKey": 54
+      },
+      "name": "Landorus",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-54/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-54",
+        "legacyInventoryCardId": "DLR-054"
+      }
+    },
+    {
+      "cardId": "dlr-055",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "055/103",
+        "sortKey": 55
+      },
+      "name": "Nidoran\u2640",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-55/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-55",
+        "legacyInventoryCardId": "DLR-055"
+      }
+    },
+    {
+      "cardId": "dlr-056",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "056/103",
+        "sortKey": 56
+      },
+      "name": "Nidorina",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-56/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-56",
+        "legacyInventoryCardId": "DLR-056"
+      }
+    },
+    {
+      "cardId": "dlr-057",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "057/103",
+        "sortKey": 57
+      },
+      "name": "Nidoqueen",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-57/large",
+      "variants": [
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-57",
+        "legacyInventoryCardId": "DLR-057"
+      }
+    },
+    {
+      "cardId": "dlr-058",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "058/103",
+        "sortKey": 58
+      },
+      "name": "Spinarak",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-58/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-58",
+        "legacyInventoryCardId": "DLR-058"
+      }
+    },
+    {
+      "cardId": "dlr-059",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "059/103",
+        "sortKey": 59
+      },
+      "name": "Ariados",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-59/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-59",
+        "legacyInventoryCardId": "DLR-059"
+      }
+    },
+    {
+      "cardId": "dlr-060",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "060/103",
+        "sortKey": 60
+      },
+      "name": "Sableye",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-60/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-60",
+        "legacyInventoryCardId": "DLR-060"
+      }
+    },
+    {
+      "cardId": "dlr-061",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "061/103",
+        "sortKey": 61
+      },
+      "name": "Carvanha",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-61/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-61",
+        "legacyInventoryCardId": "DLR-061"
+      }
+    },
+    {
+      "cardId": "dlr-062",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "062/103",
+        "sortKey": 62
+      },
+      "name": "Sharpedo",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-62/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-62",
+        "legacyInventoryCardId": "DLR-062"
+      }
+    },
+    {
+      "cardId": "dlr-063",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "063/103",
+        "sortKey": 63
+      },
+      "name": "Darkrai",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-63/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-63",
+        "legacyInventoryCardId": "DLR-063"
+      }
+    },
+    {
+      "cardId": "dlr-064",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "064/103",
+        "sortKey": 64
+      },
+      "name": "Purrloin",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-64/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-64",
+        "legacyInventoryCardId": "DLR-064"
+      }
+    },
+    {
+      "cardId": "dlr-065",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "065/103",
+        "sortKey": 65
+      },
+      "name": "Liepard",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-65/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-65",
+        "legacyInventoryCardId": "DLR-065"
+      }
+    },
+    {
+      "cardId": "dlr-066",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "066/103",
+        "sortKey": 66
+      },
+      "name": "Zorua",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-66/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-66",
+        "legacyInventoryCardId": "DLR-066"
+      }
+    },
+    {
+      "cardId": "dlr-067",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "067/103",
+        "sortKey": 67
+      },
+      "name": "Zoroark ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-67/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-67",
+        "legacyInventoryCardId": "DLR-067"
+      }
+    },
+    {
+      "cardId": "dlr-068",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "068/103",
+        "sortKey": 68
+      },
+      "name": "Inkay",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-68/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-68",
+        "legacyInventoryCardId": "DLR-068"
+      }
+    },
+    {
+      "cardId": "dlr-069",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "069/103",
+        "sortKey": 69
+      },
+      "name": "Mega Malamar ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-69/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-69",
+        "legacyInventoryCardId": "DLR-069"
+      }
+    },
+    {
+      "cardId": "dlr-070",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "070/103",
+        "sortKey": 70
+      },
+      "name": "Morpeko",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-70/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-70",
+        "legacyInventoryCardId": "DLR-070"
+      }
+    },
+    {
+      "cardId": "dlr-071",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "071/103",
+        "sortKey": 71
+      },
+      "name": "Zarude",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-71/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-71",
+        "legacyInventoryCardId": "DLR-071"
+      }
+    },
+    {
+      "cardId": "dlr-072",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "072/103",
+        "sortKey": 72
+      },
+      "name": "Druddigon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-72/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-72",
+        "legacyInventoryCardId": "DLR-072"
+      }
+    },
+    {
+      "cardId": "dlr-073",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "073/103",
+        "sortKey": 73
+      },
+      "name": "Jangmo-o",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-73/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-73",
+        "legacyInventoryCardId": "DLR-073"
+      }
+    },
+    {
+      "cardId": "dlr-074",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "074/103",
+        "sortKey": 74
+      },
+      "name": "Hakamo-o",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-74/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-74",
+        "legacyInventoryCardId": "DLR-074"
+      }
+    },
+    {
+      "cardId": "dlr-075",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "075/103",
+        "sortKey": 75
+      },
+      "name": "Kommo-o",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-75/large",
+      "variants": [
+        "normal",
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-75",
+        "legacyInventoryCardId": "DLR-075"
+      }
+    },
+    {
+      "cardId": "dlr-076",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "076/103",
+        "sortKey": 76
+      },
+      "name": "Cyclizar",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-76/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-76",
+        "legacyInventoryCardId": "DLR-076"
+      }
+    },
+    {
+      "cardId": "dlr-077",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "077/103",
+        "sortKey": 77
+      },
+      "name": "Tauros",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-77/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-77",
+        "legacyInventoryCardId": "DLR-077"
+      }
+    },
+    {
+      "cardId": "dlr-078",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "078/103",
+        "sortKey": 78
+      },
+      "name": "Eevee",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-78/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-78",
+        "legacyInventoryCardId": "DLR-078"
+      }
+    },
+    {
+      "cardId": "dlr-079",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "079/103",
+        "sortKey": 79
+      },
+      "name": "Delibird",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-79/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-79",
+        "legacyInventoryCardId": "DLR-079"
+      }
+    },
+    {
+      "cardId": "dlr-080",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "080/103",
+        "sortKey": 80
+      },
+      "name": "Azurill",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-80/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-80",
+        "legacyInventoryCardId": "DLR-080"
+      }
+    },
+    {
+      "cardId": "dlr-081",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "081/103",
+        "sortKey": 81
+      },
+      "name": "Swablu",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-81/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-81",
+        "legacyInventoryCardId": "DLR-081"
+      }
+    },
+    {
+      "cardId": "dlr-082",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "082/103",
+        "sortKey": 82
+      },
+      "name": "Altaria",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-82/large",
+      "variants": [
+        "reverse-holo",
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-82",
+        "legacyInventoryCardId": "DLR-082"
+      }
+    },
+    {
+      "cardId": "dlr-083",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "083/103",
+        "sortKey": 83
+      },
+      "name": "Kecleon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-83/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-83",
+        "legacyInventoryCardId": "DLR-083"
+      }
+    },
+    {
+      "cardId": "dlr-084",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "084/103",
+        "sortKey": 84
+      },
+      "name": "Mega Rayquaza ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-84/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-84",
+        "legacyInventoryCardId": "DLR-084"
+      }
+    },
+    {
+      "cardId": "dlr-085",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "085/103",
+        "sortKey": 85
+      },
+      "name": "Tornadus",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-85/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-85",
+        "legacyInventoryCardId": "DLR-085"
+      }
+    },
+    {
+      "cardId": "dlr-086",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "086/103",
+        "sortKey": 86
+      },
+      "name": "Fletchling",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-86/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-86",
+        "legacyInventoryCardId": "DLR-086"
+      }
+    },
+    {
+      "cardId": "dlr-087",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "087/103",
+        "sortKey": 87
+      },
+      "name": "Fletchinder",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-87/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-87",
+        "legacyInventoryCardId": "DLR-087"
+      }
+    },
+    {
+      "cardId": "dlr-088",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "088/103",
+        "sortKey": 88
+      },
+      "name": "Talonflame ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-88/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-88",
+        "legacyInventoryCardId": "DLR-088"
+      }
+    },
+    {
+      "cardId": "dlr-089",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "089/103",
+        "sortKey": 89
+      },
+      "name": "Aarune",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-89/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-89",
+        "legacyInventoryCardId": "DLR-089"
+      }
+    },
+    {
+      "cardId": "dlr-090",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "090/103",
+        "sortKey": 90
+      },
+      "name": "Adventure Lantern",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-90/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-90",
+        "legacyInventoryCardId": "DLR-090"
+      }
+    },
+    {
+      "cardId": "dlr-091",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "091/103",
+        "sortKey": 91
+      },
+      "name": "Custom Vest",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-91/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-91",
+        "legacyInventoryCardId": "DLR-091"
+      }
+    },
+    {
+      "cardId": "dlr-092",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "092/103",
+        "sortKey": 92
+      },
+      "name": "Emcee's Hype",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-92/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-92",
+        "legacyInventoryCardId": "DLR-092"
+      }
+    },
+    {
+      "cardId": "dlr-093",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "093/103",
+        "sortKey": 93
+      },
+      "name": "Grisham",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-93/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-93",
+        "legacyInventoryCardId": "DLR-093"
+      }
+    },
+    {
+      "cardId": "dlr-094",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "094/103",
+        "sortKey": 94
+      },
+      "name": "Legendary Pyroduct",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-94/large",
+      "variants": [
+        "normal"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-94",
+        "legacyInventoryCardId": "DLR-094"
+      }
+    },
+    {
+      "cardId": "dlr-095",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "095/103",
+        "sortKey": 95
+      },
+      "name": "Legendary Pyroduct",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-95/large",
+      "variants": [
+        "normal"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-95",
+        "legacyInventoryCardId": "DLR-095"
+      }
+    },
+    {
+      "cardId": "dlr-096",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "096/103",
+        "sortKey": 96
+      },
+      "name": "Legendary Summit",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-96/large",
+      "variants": [
+        "normal"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-96",
+        "legacyInventoryCardId": "DLR-096"
+      }
+    },
+    {
+      "cardId": "dlr-097",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "097/103",
+        "sortKey": 97
+      },
+      "name": "Legendary Summit",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-97/large",
+      "variants": [
+        "normal"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-97",
+        "legacyInventoryCardId": "DLR-097"
+      }
+    },
+    {
+      "cardId": "dlr-098",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "098/103",
+        "sortKey": 98
+      },
+      "name": "Legendary Trench",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-98/large",
+      "variants": [
+        "normal"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-98",
+        "legacyInventoryCardId": "DLR-098"
+      }
+    },
+    {
+      "cardId": "dlr-099",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "099/103",
+        "sortKey": 99
+      },
+      "name": "Legendary Trench",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-99/large",
+      "variants": [
+        "normal"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-99",
+        "legacyInventoryCardId": "DLR-099"
+      }
+    },
+    {
+      "cardId": "dlr-100",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "100/103",
+        "sortKey": 100
+      },
+      "name": "Mega Rayquaza Cap",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-100/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-100",
+        "legacyInventoryCardId": "DLR-100"
+      }
+    },
+    {
+      "cardId": "dlr-101",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "101/103",
+        "sortKey": 101
+      },
+      "name": "Tasty Rice Ball",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-101/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-101",
+        "legacyInventoryCardId": "DLR-101"
+      }
+    },
+    {
+      "cardId": "dlr-102",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "102/103",
+        "sortKey": 102
+      },
+      "name": "Tate & Liza's Training",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-102/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-102",
+        "legacyInventoryCardId": "DLR-102"
+      }
+    },
+    {
+      "cardId": "dlr-103",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "103/103",
+        "sortKey": 103
+      },
+      "name": "Zinnia's Trust",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-103/large",
+      "variants": [
+        "normal",
+        "reverse-holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-103",
+        "legacyInventoryCardId": "DLR-103"
+      }
+    },
+    {
+      "cardId": "dlr-104",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "104/103",
+        "sortKey": 104
+      },
+      "name": "Masquerain",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-104/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-104",
+        "legacyInventoryCardId": "DLR-104"
+      }
+    },
+    {
+      "cardId": "dlr-105",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "105/103",
+        "sortKey": 105
+      },
+      "name": "Sprigatito",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-105/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-105",
+        "legacyInventoryCardId": "DLR-105"
+      }
+    },
+    {
+      "cardId": "dlr-106",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "106/103",
+        "sortKey": 106
+      },
+      "name": "Growlithe",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-106/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-106",
+        "legacyInventoryCardId": "DLR-106"
+      }
+    },
+    {
+      "cardId": "dlr-107",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "107/103",
+        "sortKey": 107
+      },
+      "name": "Magmortar",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-107/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-107",
+        "legacyInventoryCardId": "DLR-107"
+      }
+    },
+    {
+      "cardId": "dlr-108",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "108/103",
+        "sortKey": 108
+      },
+      "name": "Electivire",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-108/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-108",
+        "legacyInventoryCardId": "DLR-108"
+      }
+    },
+    {
+      "cardId": "dlr-109",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "109/103",
+        "sortKey": 109
+      },
+      "name": "Pincurchin",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-109/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-109",
+        "legacyInventoryCardId": "DLR-109"
+      }
+    },
+    {
+      "cardId": "dlr-110",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "110/103",
+        "sortKey": 110
+      },
+      "name": "Enamorus",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-110/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-110",
+        "legacyInventoryCardId": "DLR-110"
+      }
+    },
+    {
+      "cardId": "dlr-111",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "111/103",
+        "sortKey": 111
+      },
+      "name": "Groudon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-111/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-111",
+        "legacyInventoryCardId": "DLR-111"
+      }
+    },
+    {
+      "cardId": "dlr-112",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "112/103",
+        "sortKey": 112
+      },
+      "name": "Zorua",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-112/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-112",
+        "legacyInventoryCardId": "DLR-112"
+      }
+    },
+    {
+      "cardId": "dlr-113",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "113/103",
+        "sortKey": 113
+      },
+      "name": "Inkay",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-113/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-113",
+        "legacyInventoryCardId": "DLR-113"
+      }
+    },
+    {
+      "cardId": "dlr-114",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "114/103",
+        "sortKey": 114
+      },
+      "name": "Eevee",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-114/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-114",
+        "legacyInventoryCardId": "DLR-114"
+      }
+    },
+    {
+      "cardId": "dlr-115",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "115/103",
+        "sortKey": 115
+      },
+      "name": "Azurill",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-115/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-115",
+        "legacyInventoryCardId": "DLR-115"
+      }
+    },
+    {
+      "cardId": "dlr-116",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "116/103",
+        "sortKey": 116
+      },
+      "name": "Altaria",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-116/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-116",
+        "legacyInventoryCardId": "DLR-116"
+      }
+    },
+    {
+      "cardId": "dlr-117",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "117/103",
+        "sortKey": 117
+      },
+      "name": "Kecleon",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-117/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-117",
+        "legacyInventoryCardId": "DLR-117"
+      }
+    },
+    {
+      "cardId": "dlr-118",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "118/103",
+        "sortKey": 118
+      },
+      "name": "Mega Golisopod ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-118/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-118",
+        "legacyInventoryCardId": "DLR-118"
+      }
+    },
+    {
+      "cardId": "dlr-119",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "119/103",
+        "sortKey": 119
+      },
+      "name": "Heat Rotom ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-119/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-119",
+        "legacyInventoryCardId": "DLR-119"
+      }
+    },
+    {
+      "cardId": "dlr-120",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "120/103",
+        "sortKey": 120
+      },
+      "name": "Wishiwashi ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-120/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-120",
+        "legacyInventoryCardId": "DLR-120"
+      }
+    },
+    {
+      "cardId": "dlr-121",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "121/103",
+        "sortKey": 121
+      },
+      "name": "Raikou ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-121/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-121",
+        "legacyInventoryCardId": "DLR-121"
+      }
+    },
+    {
+      "cardId": "dlr-122",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "122/103",
+        "sortKey": 122
+      },
+      "name": "Mega Golurk ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-122/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-122",
+        "legacyInventoryCardId": "DLR-122"
+      }
+    },
+    {
+      "cardId": "dlr-123",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "123/103",
+        "sortKey": 123
+      },
+      "name": "Mega Malamar ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-123/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-123",
+        "legacyInventoryCardId": "DLR-123"
+      }
+    },
+    {
+      "cardId": "dlr-124",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "124/103",
+        "sortKey": 124
+      },
+      "name": "Talonflame ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-124/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-124",
+        "legacyInventoryCardId": "DLR-124"
+      }
+    },
+    {
+      "cardId": "dlr-125",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "125/103",
+        "sortKey": 125
+      },
+      "name": "Aarune",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-125/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-125",
+        "legacyInventoryCardId": "DLR-125"
+      }
+    },
+    {
+      "cardId": "dlr-126",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "126/103",
+        "sortKey": 126
+      },
+      "name": "Adventure Lantern",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-126/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-126",
+        "legacyInventoryCardId": "DLR-126"
+      }
+    },
+    {
+      "cardId": "dlr-127",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "127/103",
+        "sortKey": 127
+      },
+      "name": "Custom Vest",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-127/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-127",
+        "legacyInventoryCardId": "DLR-127"
+      }
+    },
+    {
+      "cardId": "dlr-128",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "128/103",
+        "sortKey": 128
+      },
+      "name": "Emcee's Hype",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-128/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-128",
+        "legacyInventoryCardId": "DLR-128"
+      }
+    },
+    {
+      "cardId": "dlr-129",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "129/103",
+        "sortKey": 129
+      },
+      "name": "Pok\u00e9mon Catcher",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-129/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-129",
+        "legacyInventoryCardId": "DLR-129"
+      }
+    },
+    {
+      "cardId": "dlr-130",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "130/103",
+        "sortKey": 130
+      },
+      "name": "Tate & Liza's Training",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-130/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-130",
+        "legacyInventoryCardId": "DLR-130"
+      }
+    },
+    {
+      "cardId": "dlr-131",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "131/103",
+        "sortKey": 131
+      },
+      "name": "Zinnia's Trust",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-131/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-131",
+        "legacyInventoryCardId": "DLR-131"
+      }
+    },
+    {
+      "cardId": "dlr-132",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "132/103",
+        "sortKey": 132
+      },
+      "name": "Bubbly Water Energy",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-132/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-132",
+        "legacyInventoryCardId": "DLR-132"
+      }
+    },
+    {
+      "cardId": "dlr-133",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "133/103",
+        "sortKey": 133
+      },
+      "name": "Growing Grass Energy",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-133/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-133",
+        "legacyInventoryCardId": "DLR-133"
+      }
+    },
+    {
+      "cardId": "dlr-134",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "134/103",
+        "sortKey": 134
+      },
+      "name": "Nitro Fire Energy",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-134/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-134",
+        "legacyInventoryCardId": "DLR-134"
+      }
+    },
+    {
+      "cardId": "dlr-135",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "135/103",
+        "sortKey": 135
+      },
+      "name": "Mega Golisopod ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-135/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-135",
+        "legacyInventoryCardId": "DLR-135"
+      }
+    },
+    {
+      "cardId": "dlr-136",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "136/103",
+        "sortKey": 136
+      },
+      "name": "Raikou ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-136/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-136",
+        "legacyInventoryCardId": "DLR-136"
+      }
+    },
+    {
+      "cardId": "dlr-137",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "137/103",
+        "sortKey": 137
+      },
+      "name": "Mega Golurk ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-137/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-137",
+        "legacyInventoryCardId": "DLR-137"
+      }
+    },
+    {
+      "cardId": "dlr-138",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "138/103",
+        "sortKey": 138
+      },
+      "name": "Mega Rayquaza ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-138/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-138",
+        "legacyInventoryCardId": "DLR-138"
+      }
+    },
+    {
+      "cardId": "dlr-139",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "139/103",
+        "sortKey": 139
+      },
+      "name": "Aarune",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-139/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-139",
+        "legacyInventoryCardId": "DLR-139"
+      }
+    },
+    {
+      "cardId": "dlr-140",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "140/103",
+        "sortKey": 140
+      },
+      "name": "Zinnia's Trust",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-140/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-140",
+        "legacyInventoryCardId": "DLR-140"
+      }
+    },
+    {
+      "cardId": "dlr-141",
+      "collectionId": "main",
+      "number": {
+        "namespaceId": "main",
+        "display": "141/103",
+        "sortKey": 141
+      },
+      "name": "Mega Rayquaza ex",
+      "referenceImage": "https://images.scrydex.com/pokemon/me6-141/large",
+      "variants": [
+        "holo"
+      ],
+      "externalIds": {
+        "pokemonTcgData": "me6-141",
+        "legacyInventoryCardId": "DLR-141"
+      }
+    }
+  ]
+}

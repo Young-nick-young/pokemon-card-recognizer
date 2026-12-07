@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0",
+  "manifestVersion": 1,
+  "setId": "delta-reign",
+  "displayName": "Delta Reign",
+  "language": "en",
+  "market": "international",
+  "aliases": [
+    "me06",
+    "me6",
+    "dlr",
+    "delta_reign"
+  ],
+  "externalIds": {
+    "displayCode": "DLR",
+    "officialCode": "ME06",
+    "pokemonTcgData": "me6"
+  },
+  "collections": [
+    {
+      "collectionId": "main",
+      "label": "Main Set"
+    }
+  ],
+  "numberingNamespaces": [
+    {
+      "namespaceId": "main",
+      "label": "Main and Secret Cards",
+      "denominator": "103"
+    }
+  ],
+  "variants": [
+    {
+      "variantId": "normal",
+      "label": "Normal",
+      "inventoryKey": "normal"
+    },
+    {
+      "variantId": "reverse-holo",
+      "label": "Reverse Holo",
+      "inventoryKey": "reverse"
+    },
+    {
+      "variantId": "holo",
+      "label": "Holo",
+      "inventoryKey": "holo"
+    },
+    {
+      "variantId": "other",
+      "label": "Other",
+      "inventoryKey": "other"
+    }
+  ],
+  "catalogue": {
+    "path": "cards.json",
+    "expectedRecords": 141
+  },
+  "inventory": {
+    "destinationKey": "delta-reign-inventory",
+    "sheetName": "ME:6",
+    "startRow": 13,
+    "cardIdColumn": 17,
+    "quantityColumns": {
+      "normal": 6,
+      "reverse": 7,
+      "holo": 8,
+      "other": 9
+    }
+  }
+}

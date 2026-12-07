@@ -52,6 +52,11 @@ from sets.mega_evolution_promos.public_package import (
     build_public_package as build_mega_evolution_promos_public_package
 )
 
+from sets.delta_reign import recognizer as delta_reign
+from sets.delta_reign.public_package import (
+    build_public_package as build_delta_reign_public_package
+)
+
 
 # =========================================================
 # SCHEMA V1 SHADOW LOAD
@@ -117,7 +122,8 @@ RECOGNIZERS = {
     "mega-evolution": mega_evolution,
     "phantasmal-flames": phantasmal_flames,
     "30th-c": set_30th_c,
-    "mega-evolution-promos": mega_evolution_promos
+    "mega-evolution-promos": mega_evolution_promos,
+    "delta-reign": delta_reign
 }
 
 
@@ -168,7 +174,12 @@ SET_ALIASES = {
     "30th-classic-collection": "30th-c",
     "mega-evolution-promos": "mega-evolution-promos",
     "mega_evolution_promos": "mega-evolution-promos",
-    "mep": "mega-evolution-promos"
+    "mep": "mega-evolution-promos",
+    "delta-reign": "delta-reign",
+    "me06": "delta-reign",
+    "me6": "delta-reign",
+    "dlr": "delta-reign",
+    "delta_reign": "delta-reign"
 }
 
 
@@ -413,7 +424,10 @@ def root():
             "30th-c":
                 set_30th_c.get_status(),
             "mega-evolution-promos":
-                mega_evolution_promos.get_status()
+                mega_evolution_promos.get_status(),
+
+            "delta-reign":
+                delta_reign.get_status()
         }
     }
 
@@ -536,6 +550,15 @@ def mega_evolution_promos_public_package():
     except Exception as error:
         print("Mega Evolution Promo Cards public package unavailable:", error)
         raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "mega-evolution-promos"}) from error
+
+
+@app.get("/api/v1/sets/delta-reign/package")
+def delta_reign_public_package():
+    try:
+        return build_delta_reign_public_package()
+    except Exception as error:
+        print("Delta Reign public package unavailable:", error)
+        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "delta-reign"}) from error
 
 
 # =========================================================
