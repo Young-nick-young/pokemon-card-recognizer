@@ -58,7 +58,7 @@
   },
   "inventory": {
     "destinationKey": "ascended-heroes-inventory",
-    "sheetName": "Ascended Heroes",
+    "sheetName": "ME2.5",
     "startRow": 13,
     "cardIdColumn": 20,
     "quantityColumns": {
