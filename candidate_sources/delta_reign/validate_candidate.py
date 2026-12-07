@@ -29,13 +29,25 @@ def tracked(card):
     return image
 
 builder.download_card=tracked
-args=["--definition",str(source/"definition.json"),"--variant-evidence",str(source/"variant_evidence.json"),
-      "--frontend-root",str(ROOT/"scanner-candidate"),"--apps-script-root",str(ROOT/"apps-candidate"),"--build-library"]
+# Keep original discovery definition immutable and generate the production-targeted candidate.
+definition=json.loads((source/"definition.json").read_text())
+production=json.loads((source/"production_readback.json").read_text())
+PROD_WORKBOOK="1EsYzX-JqWqzksqaOBrvn6xu6RnIzWhqNJhcW2UQAKsE"
+PROD_TAB="ME:6"
+PROD_TAB_ID=1879649773
+assert definition["spreadsheet_id"]==PROD_WORKBOOK
+assert (production["spreadsheetId"],production["sheetName"],production["sheetId"])==(PROD_WORKBOOK,PROD_TAB,PROD_TAB_ID)
+definition={**definition,"sheet_name":PROD_TAB}
+production_definition=output/"production_definition.json"
+production_definition.write_text(json.dumps(definition,indent=2)+"\n")
+args=["--definition",str(production_definition),"--variant-evidence",str(source/"variant_evidence.json"),
+      "--frontend-root",str(ROOT/"scanner-candidate"),"--apps-script-root",str(ROOT/"apps-candidate"),
+      "--build-library","--sheet-snapshot",str(source/"production_readback.json")]
 try:
     result=onboard_set.main(args)
 finally:
     (output/"images.json").write_text(json.dumps({"downloadDecodedCount":len(seen),"expected":141,"images":seen},indent=2)+"\n")
-assert result==3,("V2 should block only missing live Sheet evidence",result)
+assert result==0,("V2 must pass complete production read-back",result)
 assert len(seen)==141
 pkg=ROOT/"sets/delta_reign"
 with (pkg/"card_library.pkl").open("rb") as fh:
@@ -71,7 +83,6 @@ from copy import deepcopy
 from variant_evidence import EvidenceError, validate_snapshot_destination, validate_snapshot_cells
 from validate_inventory_sheet_v2 import validate_plan, validate_snapshot
 
-definition=json.loads((source/"definition.json").read_text())
 snapshot=json.loads((source/"staging_readback.json").read_text())
 STAGING_WORKBOOK="1V4yeSNIEzss20kiLyizr7yGZ8T3N8hKGv6u7RPt3wGU"
 STAGING_TAB="ME:6"
@@ -89,7 +100,7 @@ def validate_staging_target(actual):
 validate_staging_target(snapshot)
 for changed in (
     {"spreadsheetId":definition["spreadsheet_id"]},
-    {"sheetName":definition["sheet_name"]},
+    {"sheetName":"Delta Reign"},
     {"sheetId":STAGING_TAB_ID+1},
 ):
     bad={**snapshot,**changed}
@@ -106,14 +117,21 @@ validate_snapshot_cells(snapshot,staging_plan)
 layout_errors=validate_snapshot(staging_plan,snapshot)
 assert not layout_errors,layout_errors
 assert plan["sheetName"]==definition["sheet_name"]
+validate_snapshot_destination(production,plan,PROD_WORKBOOK)
+assert production["sheetId"]==PROD_TAB_ID
+validate_snapshot_cells(production,plan)
+assert not validate_snapshot(plan,production)
 summary.update({
-    "status":"STAGING_TARGET_CONTENT_AND_LAYOUT_PASS",
+    "status":"PRODUCTION_TARGET_CANDIDATE_PASS",
+    "productionWorkbookId":PROD_WORKBOOK,
+    "productionTabName":PROD_TAB,
+    "productionTabId":PROD_TAB_ID,
     "stagingWorkbookId":STAGING_WORKBOOK,
     "stagingTabName":STAGING_TAB,
     "stagingTabId":STAGING_TAB_ID,
     "wrongTargetRejectionTests":3,
     "fullLayoutErrors":layout_errors,
-    "promotionGate":"BLOCKED: separate production destination verification and explicit approval required",
+    "promotionGate":"Candidate evidence passed; actual deployment and live route tests remain separate",
 })
 (output/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
 print("DELTA REIGN VALIDATED:",json.dumps(summary))
