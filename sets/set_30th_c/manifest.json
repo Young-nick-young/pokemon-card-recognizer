@@ -57,7 +57,7 @@
   },
   "inventory": {
     "destinationKey": "30th-c-inventory",
-    "sheetName": "30th Classic Collection",
+    "sheetName": "30 CC",
     "startRow": 13,
     "cardIdColumn": 17,
     "quantityColumns": {
