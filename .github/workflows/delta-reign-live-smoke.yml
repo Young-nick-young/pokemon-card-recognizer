@@ -1,0 +1,65 @@
+name: Delta Reign live read-only smoke check
+on:
+  push:
+    branches: ['release/delta-reign-live-check']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify live catalogue and inventory routing without writes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, urllib.request, urllib.parse, time
+          from pathlib import Path
+          BASE="https://pokemon-card-recognizer.onrender.com"
+          SCRIPT="https://script.google.com/a/macros/ikns.edu.bh/s/AKfycbxzaDPrnUX_a8P7UXxAQ-lWCCbJ9RG_kiXzvUfERWk41cCDhdY5yIr8S1PK9CAD10vv/exec"
+          def get(url):
+              for i in range(2):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent":"ScannerLiveValidation/1.0"}),timeout=65) as response:
+                          return json.loads(response.read())
+                  except Exception:
+                      if i==1: raise
+                      time.sleep(2)
+          ids=["destined-rivals","ascended-heroes","perfect-order","chaos-rising","pitch-black","30th-celebration","mega-evolution","phantasmal-flames","30th-c","mega-evolution-promos","delta-reign"]
+          for sid in ids:
+              data=get(BASE+"/api/v1/sets/"+sid+"/package")
+              assert data["setId"]==sid and data["cards"],sid
+              print("PASS live catalogue",sid,len(data["cards"]),flush=True)
+          expected=json.loads(Path("sets/delta_reign/inventory_sheet_plan.json").read_text())["rows"]
+          assert len(data["cards"])==len(expected)==141
+          for card,row in zip(data["cards"],expected):
+              assert card["cardId"]==row["canonicalCardId"]
+              assert card["name"]==row["name"]
+              assert set(card["variants"])==set(row["inventoryVariants"])
+          assert sum(len(c["variants"]) for c in data["cards"])==233
+          status=get(BASE+"/status/delta-reign")
+          assert status["requested_set"]=="delta-reign"
+          print("PASS Delta Reign live package and status: 141 cards, 233 choices",flush=True)
+          # Inventory contents are never printed or saved. All requests use api=cards only.
+          failures=[]
+          for sid in ["","perfect-order","chaos-rising","pitch-black","30th-celebration","mega-evolution","phantasmal-flames","30th-c","mega-evolution-promos","delta-reign"]:
+              try:
+                  query={"api":"cards"}
+                  if sid: query["setId"]=sid
+                  result=get(SCRIPT+"?"+urllib.parse.urlencode(query))
+                  assert isinstance(result,dict) and result.get("success") is True
+                  cards=result.get("cards")
+                  if sid=="delta-reign":
+                      assert isinstance(cards,list) and len(cards)==141
+                  print("PASS inventory read route",sid or "legacy ASC",flush=True)
+              except Exception as exc:
+                  failures.append(sid or "legacy ASC")
+                  print("UNVERIFIED inventory read route",sid or "legacy ASC",type(exc).__name__,flush=True)
+          assert not failures, ("Inventory route verification incomplete",failures)
+          PY
