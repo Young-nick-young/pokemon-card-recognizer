@@ -22,7 +22,17 @@ jobs:
           sets=json.loads(Path("schema_v1_builds.json").read_text())["sets"]
           def get(url):
               with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"ScannerLiveValidation/1.0"}),timeout=65) as r:
-                  return json.loads(r.read())
+                  body=r.read().decode("utf-8-sig").strip()
+                  # DRI's actual browser contract is JSONP receiveCards(...).
+                  # Parse strictly as data; never execute the returned JavaScript.
+                  if body.startswith("receiveCards(") and body.rstrip(";").endswith(")"):
+                      body=body.rstrip(";")[len("receiveCards("):-1]
+                  try:
+                      return json.loads(body)
+                  except json.JSONDecodeError:
+                      if body.lower().startswith(("<!doctype html","<html")):
+                          raise ValueError("HTML response rather than JSON/JSONP") from None
+                      raise
           def audit(s):
               sid=s["setId"]
               n=s["expectedRecords"]
@@ -41,6 +51,9 @@ jobs:
               try:
                   q={"api":"mepPreview" if sid=="mega-evolution-promos" else "cards"}
                   if sid not in ("ascended-heroes","destined-rivals"): q["setId"]=sid
+                  if sid=="destined-rivals":
+                      import time
+                      q.update({"callback":"receiveCards","_":str(int(time.time()*1000))})
                   result=get(os.environ["DRI_SCRIPT" if sid=="destined-rivals" else "SHARED_SCRIPT"]+"?"+urllib.parse.urlencode(q))
                   cards=result if isinstance(result,list) else result.get("cards") if isinstance(result,dict) and result.get("success") is True else None
                   assert isinstance(cards,list) and len(cards)==n
