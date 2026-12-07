@@ -4,13 +4,15 @@ on:
     branches: ['candidate/delta-reign-onboarding-v2']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   delta-reign:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -28,8 +30,57 @@ jobs:
       - name: Generate candidate, build and validate with V2
         shell: bash
         run: |
+          set -euo pipefail
           mkdir -p apps-candidate audit-output
           python -u candidate_sources/delta_reign/validate_candidate.py 2>&1 | tee audit-output/onboarding.log
+      - name: Verify full shared Render build and existing routes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python build_schema_v1_libraries.py 2>&1 | tee audit-output/full-render-build.log
+          python - <<'PY'
+          import main
+          from fastapi.testclient import TestClient
+          client=TestClient(main.app)
+          assert client.get("/").status_code == 200
+          for set_id in main.RECOGNIZERS:
+              response=client.get("/api/v1/sets/"+set_id+"/package")
+              assert response.status_code == 200, (set_id,response.status_code)
+              print("PASS package:",set_id)
+          assert main.normalize_set_id("dlr")=="delta-reign"
+          assert main.normalize_set_id("me06")=="delta-reign"
+          PY
+      - name: Materialize reviewed release files on isolated branches only
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE=4890085dba81cefd7cbcc9e991a8d143b6d44c3c
+          git fetch --no-tags origin main
+          test "$(git rev-parse origin/main)" = "$BASE"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          OUT="$RUNNER_TEMP/dlr-release"
+          git worktree add --detach "$OUT" "$BASE"
+          mkdir -p "$OUT/sets/delta_reign"
+          for file in manifest.json cards.json inventory_metadata.json variant_evidence.json runtime_metadata.py recognizer.py public_package.py inventory_sheet_plan.json; do
+            cp "sets/delta_reign/$file" "$OUT/sets/delta_reign/$file"
+          done
+          cp main.py schema_v1_builds.json "$OUT/"
+          git -C "$OUT" add -- main.py schema_v1_builds.json sets/delta_reign/
+          git -C "$OUT" diff --cached --check
+          git -C "$OUT" diff --cached --name-only | python -c 'import sys; paths=set(sys.stdin.read().splitlines()); expected={"main.py","schema_v1_builds.json"}|{"sets/delta_reign/"+x for x in ("manifest.json","cards.json","inventory_metadata.json","variant_evidence.json","runtime_metadata.py","recognizer.py","public_package.py","inventory_sheet_plan.json")}; assert paths==expected, paths'
+          git -C "$OUT" commit -m "Prepare validated Delta Reign recognizer production release"
+          git -C "$OUT" push origin HEAD:refs/heads/release/delta-reign-recognizer
+          EVIDENCE="$RUNNER_TEMP/dlr-integration"
+          git worktree add --detach "$EVIDENCE" "$GITHUB_SHA"
+          mkdir -p "$EVIDENCE/candidate_sources/delta_reign/integration"
+          cp apps-candidate/delta_reign_config.gs scanner-candidate/js/sets/delta-reign.js scanner-candidate/index.html "$EVIDENCE/candidate_sources/delta_reign/integration/"
+          git -C "$EVIDENCE" add -- candidate_sources/delta_reign/integration/
+          git -C "$EVIDENCE" diff --cached --check
+          git -C "$EVIDENCE" commit -m "Preserve generated Delta Reign frontend and Apps Script release candidates"
+          git -C "$EVIDENCE" push origin HEAD:refs/heads/release/delta-reign-integration
+          echo "Release branches created without changing production main"
       - name: Preserve isolated generated files and evidence
         if: always()
         uses: actions/upload-artifact@v4
