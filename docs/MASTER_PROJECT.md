@@ -107,6 +107,36 @@ P2 — consistency and scalability:
 P3 — later: pricing utility consolidation, cold-start profiling, benchmark hybrid recognition / on-device feasibility; no paid services or architecture rewrite.
 No confirmed current critical outage; current user accepted operational release does not certify every card or transaction path. No new set actively in progress as of this checkpoint.
 
+## 7A. Pre-Expansion Foundation Upgrade — tracked checklist
+
+Created 7 December 2026 at user's request. Each item is individually tracked; unchecked means not accepted as completed, not necessarily that no prior work exists. Plan/audit/staging only until explicit production approval. This checklist is maintained in this same canonical document; each check requires evidence, date, accepted commit/deployment where applicable, and remaining exceptions. Keep all 11 operational sets, 1,673 catalogue identities, quantities, existing transaction history and free infrastructure. Do not use a device key. No set onboarding is started by this checklist.
+
+### Required before expanding into Scarlet & Violet (unless explicitly deferred with evidence and user approval)
+- [ ] F01 — Full read-only production audit and rollback checkpoint: current frontend, recognizer, Render, workbooks, all Apps Script routes; reconcile counts and capture evidence.
+- [ ] F02 — Back up actual deployed shared Apps Script v16 and separate DRI source/version; establish versioned, redacted source and rollback procedure.
+- [ ] F03 — Central multi-block destination registry: workbook ID, numeric sheet ID, stable set ID, layout, row/printing mapping; agree Scarlet & Violet workbook organization without moving DRI unnecessarily.
+- [ ] F04 — Rename-resistant sheet routing: resolve by numeric ID; verify workbook, layout, card and printing destination; fail closed; test actual rename and wrong-target rejection in staging.
+- [ ] F05 — Reconcile stale manifest/config titles and variant-key aliases, retain stable identities and backward compatibility.
+- [ ] F06 — Flexible printing data model: per-card verified printing IDs, independent quantities, standard and special layouts, append-only living promos. Reuse ASC dynamic variant approach where appropriate, not its single shared special-reverse quantity for multiple coexisting finishes.
+- [ ] F07 — Spreadsheet presentation: user-requested ASC-style color-coded Special Pattern dropdown/chips; design and validate multiple coexisting variants without overwriting classification or combining counts. Dropdown is a view/selector, not sole inventory authority. Show each verified printing's independent quantity via suitable layout; preserve existing ASC layout unless separately approved.
+- [ ] F08 — Scanner variant UI: display exact eligible printing labels from verified per-card metadata, e.g. Poké Ball Reverse Holo and Master Ball Reverse Holo as separate choices when both exist. User selects finish after card identity recognition; do not claim automatic finish detection without separately validated evidence. Reject absent/ambiguous printing choices; no generic Other fallback for an unknown variant.
+- [ ] F09 — Inventory write protection: exact destination identity and per-printing eligibility, whole-number quantities, no negatives, scoped idempotency/duplicate replay, locking/concurrency, safe Undo and wrong-target rejection. Assess no-key access-control limitations separately; do not equate idempotency with authentication.
+- [ ] F10 — Comprehensive production validator: all 11 sets including separate DRI and special ASC/MEP routes; read-only default, staged mutation/negative tests and separately approved live round-trip tests; automatically register future sets.
+- [ ] F11 — Recognition build scalability assessment: measure full builds and resource usage; implement selective rebuild only if reliable artifact persistence/cache, input fingerprints and regression evidence justify it on existing free hosting; otherwise document explicit deferral.
+- [ ] F12 — GitHub Actions dependency maintenance: verify compatible versions and successful isolated CI.
+- [ ] F13 — Onboarding v3: integrate accepted foundations, special printing gates, regression suite, documentation and closure checklist into reusable tooling; do not label proposal implemented.
+- [ ] F14 — Controlled release, only with explicit approval: exact allowlisted changes, complete existing-set regression, preserve all quantities/history, live acceptance, rollback readiness, and current master update/read-back.
+
+### Separate deferred improvements (not a prerequisite unless audit uncovers a blocker)
+- [ ] L01 — Pricing utility consolidation.
+- [ ] L02 — Living promo discovery/update automation with reviewed append-only promotion.
+- [ ] L03 — Cold-start/warm scanning benchmark and evidence-led performance improvements.
+- [ ] L04 — OCR/hybrid/image-embedding recognition evaluation; no replacement without evidence.
+- [ ] L05 — On-device feasibility research; retain current working recognition unless justified.
+
+### User-facing printing behavior (design requirement, not implemented)
+ASC's current frontend consumes card.variants dynamically, while its existing sheet uses a Special Pattern classification and one Special Reverse quantity column. An ASC-style dropdown is useful for appearance, not sufficient to track several versions of the same card independently. For new flexible sets, the approved per-card printing registry supplies each exact printing ID, label and inventory destination. Dropdown selection may filter/edit the selected printing quantity, but must never change which physical printings are allowed or transfer a shared quantity from one variant to another. Illustrative options: Normal, Reverse Holo, Poké Ball Reverse Holo, Master Ball Reverse Holo (only when independently verified for that card). Scanner exposes the same eligible labels and writes/undoes only the chosen printing's quantity. Preserve manual selection unless robust finish recognition is separately demonstrated. Validate multiple printings of one identity, single-printing cards, no-printing cases, unsupported requests, separate Add/Undo and duplicate protection. Do not assume these illustrative options exist for every Black Bolt/White Flare card.
+
 ## 8. Evidence map and change log
 - Original locked 5 Oct Master Baseline v1 and 6 Dec addendum retained in project files. They document historical states; current section 2–3 supersedes old commit, counts and titles.
 - 6 Dec accepted variant update recognizer 76846eded5cd0a2e951d813768b17717d3a2aa70: combined 965 identities/1642 choices across DRI, CRI, PBL, MEG, PFL, 30C; 109 cells enabled; POR separate 124/229, 6 enabled; existing quantities retained. V2 adopted 4890085dba81cefd7cbcc9e991a8d143b6d44c3c, CI https://github.com/Young-nick-young/pokemon-card-recognizer/actions/runs/47646916380 .
