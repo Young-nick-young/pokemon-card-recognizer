@@ -21,6 +21,10 @@ Every definition card must explicitly supply `inventory_variants` in standard ca
 
 The validator enforces evidence structure, coverage and consistency. It cannot authenticate claims on remote sites, verify legal rights, or establish an exhaustive printing catalogue. Human/agent source review and accurate read-back remain required. Review and disclose deferred entries before approving release.
 
+### Collecting scope and independent reconciliation (approved 7 December 2026)
+
+Collectr is a useful reference, not the exclusive catalogue authority. Include all independently verified English standard-sized printings, including deck-exclusive non-holos, stamped promos and product-exclusive versions. Exclude jumbo and unverified printings. Corroborate additional printings with independent sources, record disagreements at exact card/printing level, and do not enable speculative choices. If two distinct printings cannot be tracked separately in the standard layout, require an explicit reviewed modeling decision instead of silently grouping them. Apply retrospective review of accepted sets only through a separate controlled audit.
+
 ## New-set candidate
 
 Run in an isolated recognizer branch/worktree (not production main):
@@ -66,6 +70,10 @@ Existing accepted sets without v2 evidence can still be regression-checked, e.g.
 ## Special and living sets
 
 The standard scaffold supports English standard-size contiguous identities and the existing four-category F:I/Q layout. A genuinely different set (e.g. Ascended Heroes-style variants, lettered identities or living Mega Evolution Promos) requires a reviewed custom design with equivalent evidence and compatibility gates; do not force it into the standard scaffold. Living sets are append-only: keep existing canonical IDs, collector identity, row destinations and quantities fixed; validate each addition and prohibit destructive rewrites. Exclude jumbo and unresolved printings. This standard tool deliberately blocks nonstandard layouts rather than claiming to implement their custom append-only flows.
+
+## Renamed-tab compatibility and release regression (mandatory operational gate)
+
+Before promotion, resolve the actual production workbook and numeric tab ID, confirm the current title, header schema, collector sequence and exact card-ID/quantity destination, and verify the same identity after deployment. A staging tab ID never authorizes a production write. Do not assume tab titles are permanent or rewrite inventory to repair routing. For standard sets, verify current route mappings; use the appropriate custom read API for special sets (MEP uses mepPreview; legacy ASC uses blank setId). Verify all applicable existing live read routes as well as the new one. Separately test representative Add/Undo and duplicate replay with exact quantity round-trip and record actual coverage; do not treat offline request tests as live write proof. Preserve MEP ledger, ASC raw source and nonstandard layouts. Numeric-ID-first runtime routing remains a separate controlled improvement, not yet a deployed universal capability.
 
 ## Production promotion and acceptance
 
