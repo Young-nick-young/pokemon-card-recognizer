@@ -1,0 +1,995 @@
+{
+  "status": "STAGED_ONLY_NOT_RUNTIME_AUTHORITY",
+  "setId": "perfect-order",
+  "sourceCommit": "89c7e7d8e8dbfff2a7510dea3d547a1ac1c52632",
+  "catalogueBlob": "d45f9aef6429be2385c93dd4415abf45d2b3a76d",
+  "reviewBlob": "c4a05925843532a3cd890410896ea2f6a449762d",
+  "variantBitOrder": [
+    "normal",
+    "reverse-holo",
+    "holo",
+    "other"
+  ],
+  "cardCount": 124,
+  "allowedChoices": 229,
+  "maskByRow": "33333733333c333433e3c43e333e3343333333337333f3cbbe33c6c333333c3333333b33333b3333b33b3fff444444444444444444444444444444444444",
+  "rows": [
+    {
+      "cardId": "por-001",
+      "row": 13,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-002",
+      "row": 14,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-003",
+      "row": 15,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-004",
+      "row": 16,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-005",
+      "row": 17,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-006",
+      "row": 18,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-007",
+      "row": 19,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-008",
+      "row": 20,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-009",
+      "row": 21,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-010",
+      "row": 22,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-011",
+      "row": 23,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-012",
+      "row": 24,
+      "allowedVariants": [
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-013",
+      "row": 25,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-014",
+      "row": 26,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-015",
+      "row": 27,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-016",
+      "row": 28,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-017",
+      "row": 29,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-018",
+      "row": 30,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-019",
+      "row": 31,
+      "allowedVariants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-020",
+      "row": 32,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-021",
+      "row": 33,
+      "allowedVariants": [
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-022",
+      "row": 34,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-023",
+      "row": 35,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-024",
+      "row": 36,
+      "allowedVariants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-025",
+      "row": 37,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-026",
+      "row": 38,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-027",
+      "row": 39,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-028",
+      "row": 40,
+      "allowedVariants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-029",
+      "row": 41,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-030",
+      "row": 42,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-031",
+      "row": 43,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-032",
+      "row": 44,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-033",
+      "row": 45,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-034",
+      "row": 46,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-035",
+      "row": 47,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-036",
+      "row": 48,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-037",
+      "row": 49,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-038",
+      "row": 50,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-039",
+      "row": 51,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-040",
+      "row": 52,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-041",
+      "row": 53,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-042",
+      "row": 54,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-043",
+      "row": 55,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-044",
+      "row": 56,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-045",
+      "row": 57,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-046",
+      "row": 58,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-047",
+      "row": 59,
+      "allowedVariants": [
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-048",
+      "row": 60,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-049",
+      "row": 61,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-050",
+      "row": 62,
+      "allowedVariants": [
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-051",
+      "row": 63,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-052",
+      "row": 64,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-053",
+      "row": 65,
+      "allowedVariants": [
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-054",
+      "row": 66,
+      "allowedVariants": [
+        "reverse-holo",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-055",
+      "row": 67,
+      "allowedVariants": [
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-056",
+      "row": 68,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-057",
+      "row": 69,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-058",
+      "row": 70,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-059",
+      "row": 71,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-060",
+      "row": 72,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-061",
+      "row": 73,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-062",
+      "row": 74,
+      "allowedVariants": [
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-063",
+      "row": 75,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-064",
+      "row": 76,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-065",
+      "row": 77,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-066",
+      "row": 78,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-067",
+      "row": 79,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-068",
+      "row": 80,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-069",
+      "row": 81,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-070",
+      "row": 82,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-071",
+      "row": 83,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-072",
+      "row": 84,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-073",
+      "row": 85,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-074",
+      "row": 86,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-075",
+      "row": 87,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-076",
+      "row": 88,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-077",
+      "row": 89,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-078",
+      "row": 90,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-079",
+      "row": 91,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-080",
+      "row": 92,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-081",
+      "row": 93,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-082",
+      "row": 94,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-083",
+      "row": 95,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-084",
+      "row": 96,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-085",
+      "row": 97,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo"
+      ]
+    },
+    {
+      "cardId": "por-086",
+      "row": 98,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-087",
+      "row": 99,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-088",
+      "row": 100,
+      "allowedVariants": [
+        "normal",
+        "reverse-holo",
+        "holo",
+        "other"
+      ]
+    },
+    {
+      "cardId": "por-089",
+      "row": 101,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-090",
+      "row": 102,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-091",
+      "row": 103,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-092",
+      "row": 104,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-093",
+      "row": 105,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-094",
+      "row": 106,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-095",
+      "row": 107,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-096",
+      "row": 108,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-097",
+      "row": 109,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-098",
+      "row": 110,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-099",
+      "row": 111,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-100",
+      "row": 112,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-101",
+      "row": 113,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-102",
+      "row": 114,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-103",
+      "row": 115,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-104",
+      "row": 116,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-105",
+      "row": 117,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-106",
+      "row": 118,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-107",
+      "row": 119,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-108",
+      "row": 120,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-109",
+      "row": 121,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-110",
+      "row": 122,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-111",
+      "row": 123,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-112",
+      "row": 124,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-113",
+      "row": 125,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-114",
+      "row": 126,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-115",
+      "row": 127,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-116",
+      "row": 128,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-117",
+      "row": 129,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-118",
+      "row": 130,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-119",
+      "row": 131,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-120",
+      "row": 132,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-121",
+      "row": 133,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-122",
+      "row": 134,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-123",
+      "row": 135,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "por-124",
+      "row": 136,
+      "allowedVariants": [
+        "holo"
+      ]
+    }
+  ],
+  "limitations": [
+    "Reviewed existing scope; not exhaustive physical printing list.",
+    "No runtime integration or inventory modifications."
+  ]
+}
