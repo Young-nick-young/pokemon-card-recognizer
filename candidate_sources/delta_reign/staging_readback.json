@@ -3,8 +3,9 @@
   "spreadsheetId": "1V4yeSNIEzss20kiLyizr7yGZ8T3N8hKGv6u7RPt3wGU",
   "sheetName": "ME:6",
   "sheetId": 1282561740,
-  "capturedAt": "2026-12-07T04:54:42.872Z",
+  "capturedAt": "2026-12-07T04:59:57Z",
   "freezeRows": 12,
+  "logoRange": "A1:E10",
   "headers": [
     "Image",
     "Card #",
@@ -24,6 +25,41 @@
     "Storage Location",
     "Card ID"
   ],
+  "columnWidths": [
+    80,
+    108,
+    180,
+    110,
+    120,
+    120,
+    113,
+    118,
+    116,
+    100,
+    101,
+    99,
+    100,
+    100,
+    100,
+    100,
+    96
+  ],
+  "rowHeights": {
+    "topRows": {
+      "start": 1,
+      "end": 11,
+      "pixelSize": 21
+    },
+    "header": {
+      "row": 12,
+      "pixelSize": 42
+    },
+    "body": {
+      "start": 13,
+      "end": 153,
+      "pixelSize": 96
+    }
+  },
   "summaryBoxes": [
     {
       "label": "Total Bulk Copies",
@@ -43,19 +79,22 @@
       "label": "Normal",
       "labelRange": "I1:J2",
       "valueRange": "I3:J3",
-      "formula": "=SUM(F13:F153)"
+      "formula": "=SUM(F13:F153)",
+      "numberFormat": "0"
     },
     {
       "label": "Holo",
       "labelRange": "L1:M2",
       "valueRange": "L3:M3",
-      "formula": "=SUM(H13:H153)"
+      "formula": "=SUM(H13:H153)",
+      "numberFormat": "0"
     },
     {
       "label": "Reverse Holo",
       "labelRange": "O1:P2",
       "valueRange": "O3:P3",
-      "formula": "=SUM(G13:G153)"
+      "formula": "=SUM(G13:G153)",
+      "numberFormat": "0"
     }
   ],
   "rows": [
@@ -76,7 +115,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F13:I13)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B13=\"\",\"\",IFERROR((F13*K13)+(G13*L13)+(H13*M13)+(I13*N13),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-001"
       }
     },
@@ -97,7 +141,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F14:I14)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B14=\"\",\"\",IFERROR((F14*K14)+(G14*L14)+(H14*M14)+(I14*N14),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-002"
       }
     },
@@ -118,7 +167,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F15:I15)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B15=\"\",\"\",IFERROR((F15*K15)+(G15*L15)+(H15*M15)+(I15*N15),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-003"
       }
     },
@@ -139,7 +193,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F16:I16)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B16=\"\",\"\",IFERROR((F16*K16)+(G16*L16)+(H16*M16)+(I16*N16),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-004"
       }
     },
@@ -160,7 +219,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F17:I17)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B17=\"\",\"\",IFERROR((F17*K17)+(G17*L17)+(H17*M17)+(I17*N17),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-005"
       }
     },
@@ -181,7 +245,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F18:I18)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B18=\"\",\"\",IFERROR((F18*K18)+(G18*L18)+(H18*M18)+(I18*N18),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-006"
       }
     },
@@ -202,7 +271,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F19:I19)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B19=\"\",\"\",IFERROR((F19*K19)+(G19*L19)+(H19*M19)+(I19*N19),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-007"
       }
     },
@@ -223,7 +297,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F20:I20)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B20=\"\",\"\",IFERROR((F20*K20)+(G20*L20)+(H20*M20)+(I20*N20),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-008"
       }
     },
@@ -244,7 +323,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F21:I21)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B21=\"\",\"\",IFERROR((F21*K21)+(G21*L21)+(H21*M21)+(I21*N21),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-009"
       }
     },
@@ -265,7 +349,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F22:I22)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B22=\"\",\"\",IFERROR((F22*K22)+(G22*L22)+(H22*M22)+(I22*N22),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-010"
       }
     },
@@ -285,7 +374,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F23:I23)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B23=\"\",\"\",IFERROR((F23*K23)+(G23*L23)+(H23*M23)+(I23*N23),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-011"
       }
     },
@@ -306,7 +400,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F24:I24)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B24=\"\",\"\",IFERROR((F24*K24)+(G24*L24)+(H24*M24)+(I24*N24),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-012"
       }
     },
@@ -327,7 +426,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F25:I25)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B25=\"\",\"\",IFERROR((F25*K25)+(G25*L25)+(H25*M25)+(I25*N25),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-013"
       }
     },
@@ -347,7 +451,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F26:I26)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B26=\"\",\"\",IFERROR((F26*K26)+(G26*L26)+(H26*M26)+(I26*N26),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-014"
       }
     },
@@ -368,7 +477,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F27:I27)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B27=\"\",\"\",IFERROR((F27*K27)+(G27*L27)+(H27*M27)+(I27*N27),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-015"
       }
     },
@@ -389,7 +503,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F28:I28)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B28=\"\",\"\",IFERROR((F28*K28)+(G28*L28)+(H28*M28)+(I28*N28),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-016"
       }
     },
@@ -410,7 +529,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F29:I29)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B29=\"\",\"\",IFERROR((F29*K29)+(G29*L29)+(H29*M29)+(I29*N29),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-017"
       }
     },
@@ -431,7 +555,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F30:I30)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B30=\"\",\"\",IFERROR((F30*K30)+(G30*L30)+(H30*M30)+(I30*N30),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-018"
       }
     },
@@ -452,7 +581,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F31:I31)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B31=\"\",\"\",IFERROR((F31*K31)+(G31*L31)+(H31*M31)+(I31*N31),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-019"
       }
     },
@@ -473,7 +607,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F32:I32)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B32=\"\",\"\",IFERROR((F32*K32)+(G32*L32)+(H32*M32)+(I32*N32),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-020"
       }
     },
@@ -495,7 +634,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F33:I33)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B33=\"\",\"\",IFERROR((F33*K33)+(G33*L33)+(H33*M33)+(I33*N33),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-021"
       }
     },
@@ -516,7 +660,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F34:I34)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B34=\"\",\"\",IFERROR((F34*K34)+(G34*L34)+(H34*M34)+(I34*N34),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-022"
       }
     },
@@ -536,7 +685,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F35:I35)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B35=\"\",\"\",IFERROR((F35*K35)+(G35*L35)+(H35*M35)+(I35*N35),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-023"
       }
     },
@@ -557,7 +711,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F36:I36)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B36=\"\",\"\",IFERROR((F36*K36)+(G36*L36)+(H36*M36)+(I36*N36),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-024"
       }
     },
@@ -578,7 +737,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F37:I37)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B37=\"\",\"\",IFERROR((F37*K37)+(G37*L37)+(H37*M37)+(I37*N37),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-025"
       }
     },
@@ -600,7 +764,12 @@
         "holoQty": 0,
         "otherQty": 0,
         "totalFormula": "=SUM(F38:I38)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B38=\"\",\"\",IFERROR((F38*K38)+(G38*L38)+(H38*M38)+(I38*N38),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-026"
       }
     },
@@ -621,7 +790,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F39:I39)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B39=\"\",\"\",IFERROR((F39*K39)+(G39*L39)+(H39*M39)+(I39*N39),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-027"
       }
     },
@@ -642,7 +816,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F40:I40)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B40=\"\",\"\",IFERROR((F40*K40)+(G40*L40)+(H40*M40)+(I40*N40),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-028"
       }
     },
@@ -662,7 +841,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F41:I41)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B41=\"\",\"\",IFERROR((F41*K41)+(G41*L41)+(H41*M41)+(I41*N41),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-029"
       }
     },
@@ -683,7 +867,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F42:I42)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B42=\"\",\"\",IFERROR((F42*K42)+(G42*L42)+(H42*M42)+(I42*N42),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-030"
       }
     },
@@ -704,7 +893,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F43:I43)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B43=\"\",\"\",IFERROR((F43*K43)+(G43*L43)+(H43*M43)+(I43*N43),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-031"
       }
     },
@@ -725,7 +919,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F44:I44)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B44=\"\",\"\",IFERROR((F44*K44)+(G44*L44)+(H44*M44)+(I44*N44),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-032"
       }
     },
@@ -745,7 +944,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F45:I45)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B45=\"\",\"\",IFERROR((F45*K45)+(G45*L45)+(H45*M45)+(I45*N45),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-033"
       }
     },
@@ -766,7 +970,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F46:I46)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B46=\"\",\"\",IFERROR((F46*K46)+(G46*L46)+(H46*M46)+(I46*N46),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-034"
       }
     },
@@ -787,7 +996,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F47:I47)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B47=\"\",\"\",IFERROR((F47*K47)+(G47*L47)+(H47*M47)+(I47*N47),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-035"
       }
     },
@@ -808,7 +1022,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F48:I48)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B48=\"\",\"\",IFERROR((F48*K48)+(G48*L48)+(H48*M48)+(I48*N48),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-036"
       }
     },
@@ -829,7 +1048,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F49:I49)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B49=\"\",\"\",IFERROR((F49*K49)+(G49*L49)+(H49*M49)+(I49*N49),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-037"
       }
     },
@@ -850,7 +1074,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F50:I50)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B50=\"\",\"\",IFERROR((F50*K50)+(G50*L50)+(H50*M50)+(I50*N50),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-038"
       }
     },
@@ -871,7 +1100,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F51:I51)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B51=\"\",\"\",IFERROR((F51*K51)+(G51*L51)+(H51*M51)+(I51*N51),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-039"
       }
     },
@@ -892,7 +1126,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F52:I52)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B52=\"\",\"\",IFERROR((F52*K52)+(G52*L52)+(H52*M52)+(I52*N52),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-040"
       }
     },
@@ -913,7 +1152,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F53:I53)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B53=\"\",\"\",IFERROR((F53*K53)+(G53*L53)+(H53*M53)+(I53*N53),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-041"
       }
     },
@@ -934,7 +1178,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F54:I54)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B54=\"\",\"\",IFERROR((F54*K54)+(G54*L54)+(H54*M54)+(I54*N54),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-042"
       }
     },
@@ -955,7 +1204,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F55:I55)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B55=\"\",\"\",IFERROR((F55*K55)+(G55*L55)+(H55*M55)+(I55*N55),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-043"
       }
     },
@@ -976,7 +1230,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F56:I56)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B56=\"\",\"\",IFERROR((F56*K56)+(G56*L56)+(H56*M56)+(I56*N56),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-044"
       }
     },
@@ -998,7 +1257,12 @@
         "holoQty": 0,
         "otherQty": 0,
         "totalFormula": "=SUM(F57:I57)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B57=\"\",\"\",IFERROR((F57*K57)+(G57*L57)+(H57*M57)+(I57*N57),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-045"
       }
     },
@@ -1019,7 +1283,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F58:I58)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B58=\"\",\"\",IFERROR((F58*K58)+(G58*L58)+(H58*M58)+(I58*N58),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-046"
       }
     },
@@ -1039,7 +1308,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F59:I59)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B59=\"\",\"\",IFERROR((F59*K59)+(G59*L59)+(H59*M59)+(I59*N59),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-047"
       }
     },
@@ -1060,7 +1334,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F60:I60)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B60=\"\",\"\",IFERROR((F60*K60)+(G60*L60)+(H60*M60)+(I60*N60),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-048"
       }
     },
@@ -1081,7 +1360,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F61:I61)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B61=\"\",\"\",IFERROR((F61*K61)+(G61*L61)+(H61*M61)+(I61*N61),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-049"
       }
     },
@@ -1102,7 +1386,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F62:I62)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B62=\"\",\"\",IFERROR((F62*K62)+(G62*L62)+(H62*M62)+(I62*N62),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-050"
       }
     },
@@ -1123,7 +1412,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F63:I63)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B63=\"\",\"\",IFERROR((F63*K63)+(G63*L63)+(H63*M63)+(I63*N63),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-051"
       }
     },
@@ -1144,7 +1438,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F64:I64)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B64=\"\",\"\",IFERROR((F64*K64)+(G64*L64)+(H64*M64)+(I64*N64),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-052"
       }
     },
@@ -1166,7 +1465,12 @@
         "holoQty": 0,
         "otherQty": 0,
         "totalFormula": "=SUM(F65:I65)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B65=\"\",\"\",IFERROR((F65*K65)+(G65*L65)+(H65*M65)+(I65*N65),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-053"
       }
     },
@@ -1187,7 +1491,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F66:I66)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B66=\"\",\"\",IFERROR((F66*K66)+(G66*L66)+(H66*M66)+(I66*N66),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-054"
       }
     },
@@ -1208,7 +1517,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F67:I67)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B67=\"\",\"\",IFERROR((F67*K67)+(G67*L67)+(H67*M67)+(I67*N67),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-055"
       }
     },
@@ -1229,7 +1543,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F68:I68)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B68=\"\",\"\",IFERROR((F68*K68)+(G68*L68)+(H68*M68)+(I68*N68),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-056"
       }
     },
@@ -1250,7 +1569,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F69:I69)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B69=\"\",\"\",IFERROR((F69*K69)+(G69*L69)+(H69*M69)+(I69*N69),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-057"
       }
     },
@@ -1271,7 +1595,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F70:I70)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B70=\"\",\"\",IFERROR((F70*K70)+(G70*L70)+(H70*M70)+(I70*N70),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-058"
       }
     },
@@ -1292,7 +1621,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F71:I71)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B71=\"\",\"\",IFERROR((F71*K71)+(G71*L71)+(H71*M71)+(I71*N71),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-059"
       }
     },
@@ -1313,7 +1647,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F72:I72)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B72=\"\",\"\",IFERROR((F72*K72)+(G72*L72)+(H72*M72)+(I72*N72),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-060"
       }
     },
@@ -1334,7 +1673,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F73:I73)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B73=\"\",\"\",IFERROR((F73*K73)+(G73*L73)+(H73*M73)+(I73*N73),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-061"
       }
     },
@@ -1355,7 +1699,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F74:I74)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B74=\"\",\"\",IFERROR((F74*K74)+(G74*L74)+(H74*M74)+(I74*N74),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-062"
       }
     },
@@ -1376,7 +1725,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F75:I75)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B75=\"\",\"\",IFERROR((F75*K75)+(G75*L75)+(H75*M75)+(I75*N75),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-063"
       }
     },
@@ -1397,7 +1751,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F76:I76)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B76=\"\",\"\",IFERROR((F76*K76)+(G76*L76)+(H76*M76)+(I76*N76),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-064"
       }
     },
@@ -1418,7 +1777,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F77:I77)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B77=\"\",\"\",IFERROR((F77*K77)+(G77*L77)+(H77*M77)+(I77*N77),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-065"
       }
     },
@@ -1439,7 +1803,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F78:I78)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B78=\"\",\"\",IFERROR((F78*K78)+(G78*L78)+(H78*M78)+(I78*N78),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-066"
       }
     },
@@ -1459,7 +1828,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F79:I79)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B79=\"\",\"\",IFERROR((F79*K79)+(G79*L79)+(H79*M79)+(I79*N79),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-067"
       }
     },
@@ -1480,7 +1854,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F80:I80)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B80=\"\",\"\",IFERROR((F80*K80)+(G80*L80)+(H80*M80)+(I80*N80),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-068"
       }
     },
@@ -1500,7 +1879,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F81:I81)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B81=\"\",\"\",IFERROR((F81*K81)+(G81*L81)+(H81*M81)+(I81*N81),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-069"
       }
     },
@@ -1521,7 +1905,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F82:I82)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B82=\"\",\"\",IFERROR((F82*K82)+(G82*L82)+(H82*M82)+(I82*N82),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-070"
       }
     },
@@ -1542,7 +1931,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F83:I83)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B83=\"\",\"\",IFERROR((F83*K83)+(G83*L83)+(H83*M83)+(I83*N83),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-071"
       }
     },
@@ -1563,7 +1957,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F84:I84)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B84=\"\",\"\",IFERROR((F84*K84)+(G84*L84)+(H84*M84)+(I84*N84),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-072"
       }
     },
@@ -1584,7 +1983,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F85:I85)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B85=\"\",\"\",IFERROR((F85*K85)+(G85*L85)+(H85*M85)+(I85*N85),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-073"
       }
     },
@@ -1605,7 +2009,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F86:I86)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B86=\"\",\"\",IFERROR((F86*K86)+(G86*L86)+(H86*M86)+(I86*N86),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-074"
       }
     },
@@ -1627,7 +2036,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F87:I87)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B87=\"\",\"\",IFERROR((F87*K87)+(G87*L87)+(H87*M87)+(I87*N87),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-075"
       }
     },
@@ -1648,7 +2062,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F88:I88)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B88=\"\",\"\",IFERROR((F88*K88)+(G88*L88)+(H88*M88)+(I88*N88),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-076"
       }
     },
@@ -1669,7 +2088,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F89:I89)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B89=\"\",\"\",IFERROR((F89*K89)+(G89*L89)+(H89*M89)+(I89*N89),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-077"
       }
     },
@@ -1690,7 +2114,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F90:I90)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B90=\"\",\"\",IFERROR((F90*K90)+(G90*L90)+(H90*M90)+(I90*N90),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-078"
       }
     },
@@ -1711,7 +2140,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F91:I91)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B91=\"\",\"\",IFERROR((F91*K91)+(G91*L91)+(H91*M91)+(I91*N91),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-079"
       }
     },
@@ -1732,7 +2166,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F92:I92)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B92=\"\",\"\",IFERROR((F92*K92)+(G92*L92)+(H92*M92)+(I92*N92),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-080"
       }
     },
@@ -1753,7 +2192,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F93:I93)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B93=\"\",\"\",IFERROR((F93*K93)+(G93*L93)+(H93*M93)+(I93*N93),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-081"
       }
     },
@@ -1774,7 +2218,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F94:I94)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B94=\"\",\"\",IFERROR((F94*K94)+(G94*L94)+(H94*M94)+(I94*N94),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-082"
       }
     },
@@ -1795,7 +2244,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F95:I95)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B95=\"\",\"\",IFERROR((F95*K95)+(G95*L95)+(H95*M95)+(I95*N95),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-083"
       }
     },
@@ -1815,7 +2269,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F96:I96)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B96=\"\",\"\",IFERROR((F96*K96)+(G96*L96)+(H96*M96)+(I96*N96),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-084"
       }
     },
@@ -1836,7 +2295,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F97:I97)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B97=\"\",\"\",IFERROR((F97*K97)+(G97*L97)+(H97*M97)+(I97*N97),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-085"
       }
     },
@@ -1857,7 +2321,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F98:I98)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B98=\"\",\"\",IFERROR((F98*K98)+(G98*L98)+(H98*M98)+(I98*N98),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-086"
       }
     },
@@ -1878,7 +2347,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F99:I99)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B99=\"\",\"\",IFERROR((F99*K99)+(G99*L99)+(H99*M99)+(I99*N99),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-087"
       }
     },
@@ -1898,7 +2372,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F100:I100)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B100=\"\",\"\",IFERROR((F100*K100)+(G100*L100)+(H100*M100)+(I100*N100),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-088"
       }
     },
@@ -1919,7 +2398,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F101:I101)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B101=\"\",\"\",IFERROR((F101*K101)+(G101*L101)+(H101*M101)+(I101*N101),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-089"
       }
     },
@@ -1940,7 +2424,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F102:I102)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B102=\"\",\"\",IFERROR((F102*K102)+(G102*L102)+(H102*M102)+(I102*N102),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-090"
       }
     },
@@ -1961,7 +2450,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F103:I103)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B103=\"\",\"\",IFERROR((F103*K103)+(G103*L103)+(H103*M103)+(I103*N103),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-091"
       }
     },
@@ -1982,7 +2476,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F104:I104)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B104=\"\",\"\",IFERROR((F104*K104)+(G104*L104)+(H104*M104)+(I104*N104),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-092"
       }
     },
@@ -2003,7 +2502,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F105:I105)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B105=\"\",\"\",IFERROR((F105*K105)+(G105*L105)+(H105*M105)+(I105*N105),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-093"
       }
     },
@@ -2023,7 +2527,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F106:I106)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B106=\"\",\"\",IFERROR((F106*K106)+(G106*L106)+(H106*M106)+(I106*N106),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-094"
       }
     },
@@ -2043,7 +2552,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F107:I107)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B107=\"\",\"\",IFERROR((F107*K107)+(G107*L107)+(H107*M107)+(I107*N107),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-095"
       }
     },
@@ -2063,7 +2577,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F108:I108)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B108=\"\",\"\",IFERROR((F108*K108)+(G108*L108)+(H108*M108)+(I108*N108),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-096"
       }
     },
@@ -2083,7 +2602,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F109:I109)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B109=\"\",\"\",IFERROR((F109*K109)+(G109*L109)+(H109*M109)+(I109*N109),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-097"
       }
     },
@@ -2103,7 +2627,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F110:I110)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B110=\"\",\"\",IFERROR((F110*K110)+(G110*L110)+(H110*M110)+(I110*N110),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-098"
       }
     },
@@ -2123,7 +2652,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F111:I111)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B111=\"\",\"\",IFERROR((F111*K111)+(G111*L111)+(H111*M111)+(I111*N111),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-099"
       }
     },
@@ -2144,7 +2678,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F112:I112)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B112=\"\",\"\",IFERROR((F112*K112)+(G112*L112)+(H112*M112)+(I112*N112),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-100"
       }
     },
@@ -2165,7 +2704,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F113:I113)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B113=\"\",\"\",IFERROR((F113*K113)+(G113*L113)+(H113*M113)+(I113*N113),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-101"
       }
     },
@@ -2186,7 +2730,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F114:I114)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B114=\"\",\"\",IFERROR((F114*K114)+(G114*L114)+(H114*M114)+(I114*N114),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-102"
       }
     },
@@ -2207,7 +2756,12 @@
         "holoQty": null,
         "otherQty": null,
         "totalFormula": "=SUM(F115:I115)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B115=\"\",\"\",IFERROR((F115*K115)+(G115*L115)+(H115*M115)+(I115*N115),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-103"
       }
     },
@@ -2227,7 +2781,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F116:I116)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B116=\"\",\"\",IFERROR((F116*K116)+(G116*L116)+(H116*M116)+(I116*N116),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-104"
       }
     },
@@ -2247,7 +2806,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F117:I117)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B117=\"\",\"\",IFERROR((F117*K117)+(G117*L117)+(H117*M117)+(I117*N117),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-105"
       }
     },
@@ -2267,7 +2831,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F118:I118)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B118=\"\",\"\",IFERROR((F118*K118)+(G118*L118)+(H118*M118)+(I118*N118),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-106"
       }
     },
@@ -2287,7 +2856,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F119:I119)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B119=\"\",\"\",IFERROR((F119*K119)+(G119*L119)+(H119*M119)+(I119*N119),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-107"
       }
     },
@@ -2307,7 +2881,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F120:I120)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B120=\"\",\"\",IFERROR((F120*K120)+(G120*L120)+(H120*M120)+(I120*N120),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-108"
       }
     },
@@ -2327,7 +2906,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F121:I121)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B121=\"\",\"\",IFERROR((F121*K121)+(G121*L121)+(H121*M121)+(I121*N121),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-109"
       }
     },
@@ -2347,7 +2931,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F122:I122)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B122=\"\",\"\",IFERROR((F122*K122)+(G122*L122)+(H122*M122)+(I122*N122),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-110"
       }
     },
@@ -2367,7 +2956,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F123:I123)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B123=\"\",\"\",IFERROR((F123*K123)+(G123*L123)+(H123*M123)+(I123*N123),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-111"
       }
     },
@@ -2387,7 +2981,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F124:I124)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B124=\"\",\"\",IFERROR((F124*K124)+(G124*L124)+(H124*M124)+(I124*N124),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-112"
       }
     },
@@ -2407,7 +3006,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F125:I125)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B125=\"\",\"\",IFERROR((F125*K125)+(G125*L125)+(H125*M125)+(I125*N125),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-113"
       }
     },
@@ -2427,7 +3031,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F126:I126)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B126=\"\",\"\",IFERROR((F126*K126)+(G126*L126)+(H126*M126)+(I126*N126),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-114"
       }
     },
@@ -2447,7 +3056,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F127:I127)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B127=\"\",\"\",IFERROR((F127*K127)+(G127*L127)+(H127*M127)+(I127*N127),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-115"
       }
     },
@@ -2467,7 +3081,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F128:I128)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B128=\"\",\"\",IFERROR((F128*K128)+(G128*L128)+(H128*M128)+(I128*N128),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-116"
       }
     },
@@ -2487,7 +3106,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F129:I129)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B129=\"\",\"\",IFERROR((F129*K129)+(G129*L129)+(H129*M129)+(I129*N129),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-117"
       }
     },
@@ -2507,7 +3131,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F130:I130)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B130=\"\",\"\",IFERROR((F130*K130)+(G130*L130)+(H130*M130)+(I130*N130),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-118"
       }
     },
@@ -2527,7 +3156,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F131:I131)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B131=\"\",\"\",IFERROR((F131*K131)+(G131*L131)+(H131*M131)+(I131*N131),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-119"
       }
     },
@@ -2547,7 +3181,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F132:I132)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B132=\"\",\"\",IFERROR((F132*K132)+(G132*L132)+(H132*M132)+(I132*N132),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-120"
       }
     },
@@ -2567,7 +3206,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F133:I133)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B133=\"\",\"\",IFERROR((F133*K133)+(G133*L133)+(H133*M133)+(I133*N133),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-121"
       }
     },
@@ -2587,7 +3231,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F134:I134)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B134=\"\",\"\",IFERROR((F134*K134)+(G134*L134)+(H134*M134)+(I134*N134),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-122"
       }
     },
@@ -2607,7 +3256,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F135:I135)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B135=\"\",\"\",IFERROR((F135*K135)+(G135*L135)+(H135*M135)+(I135*N135),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-123"
       }
     },
@@ -2627,7 +3281,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F136:I136)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B136=\"\",\"\",IFERROR((F136*K136)+(G136*L136)+(H136*M136)+(I136*N136),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-124"
       }
     },
@@ -2647,7 +3306,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F137:I137)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B137=\"\",\"\",IFERROR((F137*K137)+(G137*L137)+(H137*M137)+(I137*N137),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-125"
       }
     },
@@ -2667,7 +3331,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F138:I138)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B138=\"\",\"\",IFERROR((F138*K138)+(G138*L138)+(H138*M138)+(I138*N138),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-126"
       }
     },
@@ -2687,7 +3356,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F139:I139)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B139=\"\",\"\",IFERROR((F139*K139)+(G139*L139)+(H139*M139)+(I139*N139),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-127"
       }
     },
@@ -2707,7 +3381,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F140:I140)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B140=\"\",\"\",IFERROR((F140*K140)+(G140*L140)+(H140*M140)+(I140*N140),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-128"
       }
     },
@@ -2727,7 +3406,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F141:I141)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B141=\"\",\"\",IFERROR((F141*K141)+(G141*L141)+(H141*M141)+(I141*N141),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-129"
       }
     },
@@ -2747,7 +3431,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F142:I142)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B142=\"\",\"\",IFERROR((F142*K142)+(G142*L142)+(H142*M142)+(I142*N142),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-130"
       }
     },
@@ -2767,7 +3456,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F143:I143)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B143=\"\",\"\",IFERROR((F143*K143)+(G143*L143)+(H143*M143)+(I143*N143),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-131"
       }
     },
@@ -2787,7 +3481,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F144:I144)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B144=\"\",\"\",IFERROR((F144*K144)+(G144*L144)+(H144*M144)+(I144*N144),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-132"
       }
     },
@@ -2807,7 +3506,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F145:I145)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B145=\"\",\"\",IFERROR((F145*K145)+(G145*L145)+(H145*M145)+(I145*N145),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-133"
       }
     },
@@ -2827,7 +3531,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F146:I146)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B146=\"\",\"\",IFERROR((F146*K146)+(G146*L146)+(H146*M146)+(I146*N146),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-134"
       }
     },
@@ -2847,7 +3556,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F147:I147)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B147=\"\",\"\",IFERROR((F147*K147)+(G147*L147)+(H147*M147)+(I147*N147),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-135"
       }
     },
@@ -2867,7 +3581,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F148:I148)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B148=\"\",\"\",IFERROR((F148*K148)+(G148*L148)+(H148*M148)+(I148*N148),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-136"
       }
     },
@@ -2887,7 +3606,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F149:I149)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B149=\"\",\"\",IFERROR((F149*K149)+(G149*L149)+(H149*M149)+(I149*N149),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-137"
       }
     },
@@ -2907,7 +3631,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F150:I150)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B150=\"\",\"\",IFERROR((F150*K150)+(G150*L150)+(H150*M150)+(I150*N150),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-138"
       }
     },
@@ -2927,7 +3656,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F151:I151)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B151=\"\",\"\",IFERROR((F151*K151)+(G151*L151)+(H151*M151)+(I151*N151),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-139"
       }
     },
@@ -2947,7 +3681,12 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F152:I152)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B152=\"\",\"\",IFERROR((F152*K152)+(G152*L152)+(H152*M152)+(I152*N152),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-140"
       }
     },
@@ -2967,12 +3706,14 @@
         "holoQty": 0,
         "otherQty": null,
         "totalFormula": "=SUM(F153:I153)",
+        "normalPriceBhd": null,
+        "reversePriceBhd": null,
+        "holoPriceBhd": null,
+        "otherPriceBhd": null,
         "collectionValueFormula": "=IF(B153=\"\",\"\",IFERROR((F153*K153)+(G153*L153)+(H153*M153)+(I153*N153),0))",
+        "storageLocation": null,
         "compatibilityCardId": "DLR-141"
       }
     }
-  ],
-  "verificationLimits": [
-    "Dimensions and merged ranges not exposed by this read; do not treat as full V2 structural snapshot."
   ]
 }
