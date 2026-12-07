@@ -1,0 +1,2406 @@
+{
+  "status": "STAGED_ONLY_NOT_RUNTIME_AUTHORITY",
+  "setId": "ascended-heroes",
+  "sourceCommit": "89c7e7d8e8dbfff2a7510dea3d547a1ac1c52632",
+  "catalogueBlob": "8735cce52d0c1694cdfd239b1f3c8c061ba43f9b",
+  "variantBitOrder": [
+    "normal",
+    "energy-reverse-holo",
+    "special-reverse",
+    "holo",
+    "other"
+  ],
+  "cardCount": 295,
+  "allowedChoices": 613,
+  "maskByRow": "77877e777877777777e7787ee87777877777787777877788777777778877877777e8787e87787e877e787e778777777e7ee77777e78e77878878777e8e7787e7777777878787e8e7877e8778eee77778787877877e7877777e833333333333333333333333333333333333333888888888888888888888888888888888888888888888888888888888888888888888888888888",
+  "rows": [
+    {
+      "cardId": "asc-001",
+      "row": 13,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-002",
+      "row": 14,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-003",
+      "row": 15,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-004",
+      "row": 16,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-005",
+      "row": 17,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-006",
+      "row": 18,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-007",
+      "row": 19,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-008",
+      "row": 20,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-009",
+      "row": 21,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-010",
+      "row": 22,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-011",
+      "row": 23,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-012",
+      "row": 24,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-013",
+      "row": 25,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-014",
+      "row": 26,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-015",
+      "row": 27,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-016",
+      "row": 28,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-017",
+      "row": 29,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-018",
+      "row": 30,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-019",
+      "row": 31,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-020",
+      "row": 32,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-021",
+      "row": 33,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-022",
+      "row": 34,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-023",
+      "row": 35,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-024",
+      "row": 36,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-025",
+      "row": 37,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-026",
+      "row": 38,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-027",
+      "row": 39,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-028",
+      "row": 40,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-029",
+      "row": 41,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-030",
+      "row": 42,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-031",
+      "row": 43,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-032",
+      "row": 44,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-033",
+      "row": 45,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-034",
+      "row": 46,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-035",
+      "row": 47,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-036",
+      "row": 48,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-037",
+      "row": 49,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-038",
+      "row": 50,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-039",
+      "row": 51,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-040",
+      "row": 52,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-041",
+      "row": 53,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-042",
+      "row": 54,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-043",
+      "row": 55,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-044",
+      "row": 56,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-045",
+      "row": 57,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-046",
+      "row": 58,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-047",
+      "row": 59,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-048",
+      "row": 60,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-049",
+      "row": 61,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-050",
+      "row": 62,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-051",
+      "row": 63,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-052",
+      "row": 64,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-053",
+      "row": 65,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-054",
+      "row": 66,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-055",
+      "row": 67,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-056",
+      "row": 68,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-057",
+      "row": 69,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-058",
+      "row": 70,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-059",
+      "row": 71,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-060",
+      "row": 72,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-061",
+      "row": 73,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-062",
+      "row": 74,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-063",
+      "row": 75,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-064",
+      "row": 76,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-065",
+      "row": 77,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-066",
+      "row": 78,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-067",
+      "row": 79,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-068",
+      "row": 80,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-069",
+      "row": 81,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-070",
+      "row": 82,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-071",
+      "row": 83,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-072",
+      "row": 84,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-073",
+      "row": 85,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-074",
+      "row": 86,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-075",
+      "row": 87,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-076",
+      "row": 88,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-077",
+      "row": 89,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-078",
+      "row": 90,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-079",
+      "row": 91,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-080",
+      "row": 92,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-081",
+      "row": 93,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-082",
+      "row": 94,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-083",
+      "row": 95,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-084",
+      "row": 96,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-085",
+      "row": 97,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-086",
+      "row": 98,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-087",
+      "row": 99,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-088",
+      "row": 100,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-089",
+      "row": 101,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-090",
+      "row": 102,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-091",
+      "row": 103,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-092",
+      "row": 104,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-093",
+      "row": 105,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-094",
+      "row": 106,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-095",
+      "row": 107,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-096",
+      "row": 108,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-097",
+      "row": 109,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-098",
+      "row": 110,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-099",
+      "row": 111,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-100",
+      "row": 112,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-101",
+      "row": 113,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-102",
+      "row": 114,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-103",
+      "row": 115,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-104",
+      "row": 116,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-105",
+      "row": 117,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-106",
+      "row": 118,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-107",
+      "row": 119,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-108",
+      "row": 120,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-109",
+      "row": 121,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-110",
+      "row": 122,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-111",
+      "row": 123,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-112",
+      "row": 124,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-113",
+      "row": 125,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-114",
+      "row": 126,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-115",
+      "row": 127,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-116",
+      "row": 128,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-117",
+      "row": 129,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-118",
+      "row": 130,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-119",
+      "row": 131,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-120",
+      "row": 132,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-121",
+      "row": 133,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-122",
+      "row": 134,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-123",
+      "row": 135,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-124",
+      "row": 136,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-125",
+      "row": 137,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-126",
+      "row": 138,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-127",
+      "row": 139,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-128",
+      "row": 140,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-129",
+      "row": 141,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-130",
+      "row": 142,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-131",
+      "row": 143,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-132",
+      "row": 144,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-133",
+      "row": 145,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-134",
+      "row": 146,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-135",
+      "row": 147,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-136",
+      "row": 148,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-137",
+      "row": 149,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-138",
+      "row": 150,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-139",
+      "row": 151,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-140",
+      "row": 152,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-141",
+      "row": 153,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-142",
+      "row": 154,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-143",
+      "row": 155,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-144",
+      "row": 156,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-145",
+      "row": 157,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-146",
+      "row": 158,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-147",
+      "row": 159,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-148",
+      "row": 160,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-149",
+      "row": 161,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-150",
+      "row": 162,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-151",
+      "row": 163,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-152",
+      "row": 164,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-153",
+      "row": 165,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-154",
+      "row": 166,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-155",
+      "row": 167,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-156",
+      "row": 168,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-157",
+      "row": 169,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-158",
+      "row": 170,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-159",
+      "row": 171,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-160",
+      "row": 172,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-161",
+      "row": 173,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-162",
+      "row": 174,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-163",
+      "row": 175,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-164",
+      "row": 176,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-165",
+      "row": 177,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-166",
+      "row": 178,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-167",
+      "row": 179,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-168",
+      "row": 180,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-169",
+      "row": 181,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-170",
+      "row": 182,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-171",
+      "row": 183,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-172",
+      "row": 184,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-173",
+      "row": 185,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-174",
+      "row": 186,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-175",
+      "row": 187,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-176",
+      "row": 188,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-177",
+      "row": 189,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo",
+        "special-reverse"
+      ]
+    },
+    {
+      "cardId": "asc-178",
+      "row": 190,
+      "allowedVariants": [
+        "energy-reverse-holo",
+        "special-reverse",
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-179",
+      "row": 191,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-180",
+      "row": 192,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-181",
+      "row": 193,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-182",
+      "row": 194,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-183",
+      "row": 195,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-184",
+      "row": 196,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-185",
+      "row": 197,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-186",
+      "row": 198,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-187",
+      "row": 199,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-188",
+      "row": 200,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-189",
+      "row": 201,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-190",
+      "row": 202,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-191",
+      "row": 203,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-192",
+      "row": 204,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-193",
+      "row": 205,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-194",
+      "row": 206,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-195",
+      "row": 207,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-196",
+      "row": 208,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-197",
+      "row": 209,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-198",
+      "row": 210,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-199",
+      "row": 211,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-200",
+      "row": 212,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-201",
+      "row": 213,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-202",
+      "row": 214,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-203",
+      "row": 215,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-204",
+      "row": 216,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-205",
+      "row": 217,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-206",
+      "row": 218,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-207",
+      "row": 219,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-208",
+      "row": 220,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-209",
+      "row": 221,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-210",
+      "row": 222,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-211",
+      "row": 223,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-212",
+      "row": 224,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-213",
+      "row": 225,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-214",
+      "row": 226,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-215",
+      "row": 227,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-216",
+      "row": 228,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-217",
+      "row": 229,
+      "allowedVariants": [
+        "normal",
+        "energy-reverse-holo"
+      ]
+    },
+    {
+      "cardId": "asc-218",
+      "row": 230,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-219",
+      "row": 231,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-220",
+      "row": 232,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-221",
+      "row": 233,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-222",
+      "row": 234,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-223",
+      "row": 235,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-224",
+      "row": 236,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-225",
+      "row": 237,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-226",
+      "row": 238,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-227",
+      "row": 239,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-228",
+      "row": 240,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-229",
+      "row": 241,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-230",
+      "row": 242,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-231",
+      "row": 243,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-232",
+      "row": 244,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-233",
+      "row": 245,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-234",
+      "row": 246,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-235",
+      "row": 247,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-236",
+      "row": 248,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-237",
+      "row": 249,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-238",
+      "row": 250,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-239",
+      "row": 251,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-240",
+      "row": 252,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-241",
+      "row": 253,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-242",
+      "row": 254,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-243",
+      "row": 255,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-244",
+      "row": 256,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-245",
+      "row": 257,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-246",
+      "row": 258,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-247",
+      "row": 259,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-248",
+      "row": 260,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-249",
+      "row": 261,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-250",
+      "row": 262,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-251",
+      "row": 263,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-252",
+      "row": 264,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-253",
+      "row": 265,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-254",
+      "row": 266,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-255",
+      "row": 267,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-256",
+      "row": 268,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-257",
+      "row": 269,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-258",
+      "row": 270,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-259",
+      "row": 271,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-260",
+      "row": 272,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-261",
+      "row": 273,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-262",
+      "row": 274,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-263",
+      "row": 275,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-264",
+      "row": 276,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-265",
+      "row": 277,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-266",
+      "row": 278,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-267",
+      "row": 279,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-268",
+      "row": 280,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-269",
+      "row": 281,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-270",
+      "row": 282,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-271",
+      "row": 283,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-272",
+      "row": 284,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-273",
+      "row": 285,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-274",
+      "row": 286,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-275",
+      "row": 287,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-276",
+      "row": 288,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-277",
+      "row": 289,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-278",
+      "row": 290,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-279",
+      "row": 291,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-280",
+      "row": 292,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-281",
+      "row": 293,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-282",
+      "row": 294,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-283",
+      "row": 295,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-284",
+      "row": 296,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-285",
+      "row": 297,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-286",
+      "row": 298,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-287",
+      "row": 299,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-288",
+      "row": 300,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-289",
+      "row": 301,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-290",
+      "row": 302,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-291",
+      "row": 303,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-292",
+      "row": 304,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-293",
+      "row": 305,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-294",
+      "row": 306,
+      "allowedVariants": [
+        "holo"
+      ]
+    },
+    {
+      "cardId": "asc-295",
+      "row": 307,
+      "allowedVariants": [
+        "holo"
+      ]
+    }
+  ],
+  "limitations": [
+    "Existing reviewed catalogue scope, not exhaustive physical printing authority.",
+    "Named special-pattern labels remain a separate sheet-verified attribute.",
+    "No approval of Other or new printings."
+  ]
+}
