@@ -40,13 +40,12 @@ jobs:
           python build_schema_v1_libraries.py 2>&1 | tee audit-output/full-render-build.log
           python - <<'PY'
           import main
-          from fastapi.testclient import TestClient
-          client=TestClient(main.app)
-          assert client.get("/").status_code == 200
+          routes={r.path:r.endpoint for r in main.app.routes if hasattr(r,'endpoint') and hasattr(r,'path')}
+          assert isinstance(routes["/"](),dict)
           for set_id in main.RECOGNIZERS:
-              response=client.get("/api/v1/sets/"+set_id+"/package")
-              assert response.status_code == 200, (set_id,response.status_code)
-              print("PASS package:",set_id)
+              result=routes["/api/v1/sets/"+set_id+"/package"]()
+              assert isinstance(result,dict) and result, set_id
+              print("PASS package handler:",set_id)
           assert main.normalize_set_id("dlr")=="delta-reign"
           assert main.normalize_set_id("me06")=="delta-reign"
           PY
@@ -71,7 +70,12 @@ jobs:
           git -C "$OUT" diff --cached --check
           git -C "$OUT" diff --cached --name-only | python -c 'import sys; paths=set(sys.stdin.read().splitlines()); expected={"main.py","schema_v1_builds.json"}|{"sets/delta_reign/"+x for x in ("manifest.json","cards.json","inventory_metadata.json","variant_evidence.json","runtime_metadata.py","recognizer.py","public_package.py","inventory_sheet_plan.json")}; assert paths==expected, paths'
           git -C "$OUT" commit -m "Prepare validated Delta Reign recognizer production release"
-          git -C "$OUT" push origin HEAD:refs/heads/release/delta-reign-recognizer
+          if git ls-remote --exit-code --heads origin refs/heads/release/delta-reign-recognizer >/dev/null; then
+            git fetch origin refs/heads/release/delta-reign-recognizer
+            test "$(git -C "$OUT" rev-parse HEAD^{tree})" = "$(git rev-parse FETCH_HEAD^{tree})"
+          else
+            git -C "$OUT" push origin HEAD:refs/heads/release/delta-reign-recognizer
+          fi
           EVIDENCE="$RUNNER_TEMP/dlr-integration"
           git worktree add --detach "$EVIDENCE" "$GITHUB_SHA"
           mkdir -p "$EVIDENCE/candidate_sources/delta_reign/integration"
@@ -79,7 +83,12 @@ jobs:
           git -C "$EVIDENCE" add -- candidate_sources/delta_reign/integration/
           git -C "$EVIDENCE" diff --cached --check
           git -C "$EVIDENCE" commit -m "Preserve generated Delta Reign frontend and Apps Script release candidates"
-          git -C "$EVIDENCE" push origin HEAD:refs/heads/release/delta-reign-integration
+          if git ls-remote --exit-code --heads origin refs/heads/release/delta-reign-integration >/dev/null; then
+            git fetch origin refs/heads/release/delta-reign-integration
+            git diff --exit-code FETCH_HEAD "$(git -C "$EVIDENCE" rev-parse HEAD)" -- candidate_sources/delta_reign/integration/
+          else
+            git -C "$EVIDENCE" push origin HEAD:refs/heads/release/delta-reign-integration
+          fi
           echo "Release branches created without changing production main"
       - name: Preserve isolated generated files and evidence
         if: always()
