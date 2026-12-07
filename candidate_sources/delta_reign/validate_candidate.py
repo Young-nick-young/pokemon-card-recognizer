@@ -64,5 +64,64 @@ assert plan["rows"][-1]["canonicalCardId"]=="dlr-141"
 summary={"status":"STAGING_PASS_LIVE_SHEET_GATE_OPEN","images":len(seen),"uniqueImageHashes":len(seen),"cards":141,
          "choices":233,"descriptors":len(d),"serializedBytes":(pkg/"card_library.pkl").stat().st_size,
          "first":plan["rows"][0]["name"],"last":plan["rows"][-1]["name"],"promotionGate":"BLOCKED: actual Sheet read-back not supplied"}
+
+# Validate the real isolated workbook without changing the future production plan.
+# This is deliberately a partial read-back gate, never a promotion approval.
+from copy import deepcopy
+from variant_evidence import EvidenceError, validate_snapshot_destination, validate_snapshot_cells
+from validate_inventory_sheet_v2 import validate_plan, validate_snapshot
+
+definition=json.loads((source/"definition.json").read_text())
+snapshot=json.loads((source/"staging_readback.json").read_text())
+STAGING_WORKBOOK="1V4yeSNIEzss20kiLyizr7yGZ8T3N8hKGv6u7RPt3wGU"
+STAGING_TAB="ME:6"
+STAGING_TAB_ID=1282561740
+assert definition["spreadsheet_id"]!=STAGING_WORKBOOK
+assert plan["sheetName"]==definition["sheet_name"]
+staging_plan=deepcopy(plan)
+staging_plan["sheetName"]=STAGING_TAB
+
+def validate_staging_target(actual):
+    validate_snapshot_destination(actual,staging_plan,STAGING_WORKBOOK)
+    if actual["sheetId"]!=STAGING_TAB_ID:
+        raise EvidenceError("Snapshot numeric tab ID mismatch")
+
+validate_staging_target(snapshot)
+for changed in (
+    {"spreadsheetId":definition["spreadsheet_id"]},
+    {"sheetName":definition["sheet_name"]},
+    {"sheetId":STAGING_TAB_ID+1},
+):
+    bad={**snapshot,**changed}
+    try:
+        validate_staging_target(bad)
+    except EvidenceError:
+        pass
+    else:
+        raise AssertionError(("incorrect staging target accepted",changed))
+
+assert not validate_plan(staging_plan)
+validate_snapshot_cells(snapshot,staging_plan)
+# The recorded read-back does not expose merge ranges or pixel dimensions.
+# Validate the captured summary labels/formulas separately; leave full layout open.
+assert [(b["label"],b["formula"]) for b in snapshot["summaryBoxes"]]==[
+    (b["label"],b["formula"]) for b in staging_plan["summaryBoxes"]]
+layout_errors=validate_snapshot(staging_plan,snapshot)
+permitted_unverified={
+    "logo reserve mismatch","column widths mismatch","row heights mismatch",
+    "summary box values/formulas mismatch",
+}
+assert set(layout_errors)<=permitted_unverified,layout_errors
+assert plan["sheetName"]==definition["sheet_name"]
+summary.update({
+    "status":"STAGING_TARGET_AND_CONTENT_PASS_LAYOUT_GATE_OPEN",
+    "stagingWorkbookId":STAGING_WORKBOOK,
+    "stagingTabName":STAGING_TAB,
+    "stagingTabId":STAGING_TAB_ID,
+    "wrongTargetRejectionTests":3,
+    "fullLayoutErrors":layout_errors,
+    "promotionGate":"BLOCKED: complete staging structural read-back and separate production approval required",
+})
+
 (output/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
 print("DELTA REIGN VALIDATED:",json.dumps(summary))
