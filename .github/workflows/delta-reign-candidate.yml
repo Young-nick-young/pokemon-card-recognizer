@@ -1,0 +1,46 @@
+name: Delta Reign isolated V2 candidate
+on:
+  push:
+    branches: ['candidate/delta-reign-onboarding-v2']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  delta-reign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/checkout@v4
+        with:
+          repository: Young-nick-young/pokemon-card-scanner
+          ref: b8c5bd8801737a8dfa747393d1666c20d2cfaebd
+          path: scanner-candidate
+          persist-credentials: false
+      - name: Install accepted recognition dependencies
+        run: pip install -r requirements.txt
+      - name: Generate candidate, build and validate with V2
+        shell: bash
+        run: |
+          mkdir -p apps-candidate audit-output
+          python -u candidate_sources/delta_reign/validate_candidate.py 2>&1 | tee audit-output/onboarding.log
+      - name: Preserve isolated generated files and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: delta-reign-v2-candidate
+          path: |
+            audit-output/
+            sets/delta_reign/
+            schema_v1_builds.json
+            main.py
+            scanner-candidate/js/sets/delta-reign.js
+            scanner-candidate/index.html
+            apps-candidate/
+          retention-days: 14
