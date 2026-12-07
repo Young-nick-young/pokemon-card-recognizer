@@ -64,6 +64,29 @@ jobs:
                   else:
                       print("Unexpected response shape",sid or "legacy ASC",type(result).__name__,
                             "success flag",result.get("success") if isinstance(result,dict) and isinstance(result.get("success"),bool) else "absent",flush=True)
+                      if isinstance(result,dict) and result.get("success") is False:
+                          # Only emit known error categories; never publish arbitrary
+                          # spreadsheet names, IDs, email addresses, or inventory data.
+                          import re
+                          message=str(result.get("error",result.get("message","")))
+                          checks=[
+                              ("SHEET_NOT_FOUND",r"sheet.*(not found|does not exist|missing|not exist|could not find)|cannot find.*sheet|no sheet"),
+                              ("PERMISSION",r"permission|access denied|not authorized|authorization|not have access"),
+                              ("REFERENCE_ERROR",r"is not defined|referenceerror"),
+                              ("NULL_OBJECT",r"cannot read properties of null|cannot call method.*null"),
+                              ("UNKNOWN_SET",r"unknown set"),
+                              ("UNKNOWN_API",r"unknown api|unsupported api|unsupported action|unknown action"),
+                              ("SPREADSHEET_OPEN",r"openById|spreadsheet.*(not found|missing|does not exist)|document.*(missing|not found)"),
+                              ("CARD_ID",r"card.?id|identity|canonical"),
+                              ("CONFIG",r"config|registry"),
+                              ("SERVICE_ERROR",r"service|quota|timeout|internal error"),
+                              ("PREVIEW",r"preview|disabled|not enabled"),
+                          ]
+                          category=next((label for label,pattern in checks if re.search(pattern,message,re.I)),"UNCLASSIFIED")
+                          print("API_ERROR_CATEGORY",sid or "legacy ASC",category,flush=True)
+                          if category=="REFERENCE_ERROR":
+                              match=re.fullmatch(r"(get[A-Za-z0-9_]+_|route[A-Za-z0-9_]+_) is not defined",message)
+                              if match: print("MISSING_FUNCTION",match.group(1),flush=True)
                       raise AssertionError("Unexpected inventory response")
                   counts={"":295,"perfect-order":124,"chaos-rising":122,"pitch-black":120,"30th-celebration":161,"mega-evolution":188,"phantasmal-flames":130,"30th-c":30,"mega-evolution-promos":118,"delta-reign":141}
                   assert len(cards)==counts[sid],("inventory count",sid,len(cards),counts[sid])
