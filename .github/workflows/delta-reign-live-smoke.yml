@@ -50,7 +50,7 @@ jobs:
           failures=[]
           for sid in ["","perfect-order","chaos-rising","pitch-black","30th-celebration","mega-evolution","phantasmal-flames","30th-c","mega-evolution-promos","delta-reign"]:
               try:
-                  query={"api":"cards"}
+                  query={"api":"mepPreview" if sid=="mega-evolution-promos" else "cards"}
                   if sid: query["setId"]=sid
                   result=get(SCRIPT+"?"+urllib.parse.urlencode(query))
                   # Legacy receiveCards(data) expects a raw array. Accept that
