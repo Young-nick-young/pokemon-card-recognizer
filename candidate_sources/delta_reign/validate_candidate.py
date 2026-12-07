@@ -66,7 +66,7 @@ summary={"status":"STAGING_PASS_LIVE_SHEET_GATE_OPEN","images":len(seen),"unique
          "first":plan["rows"][0]["name"],"last":plan["rows"][-1]["name"],"promotionGate":"BLOCKED: actual Sheet read-back not supplied"}
 
 # Validate the real isolated workbook without changing the future production plan.
-# This is deliberately a partial read-back gate, never a promotion approval.
+# This is an isolated staging read-back gate, never a production approval.
 from copy import deepcopy
 from variant_evidence import EvidenceError, validate_snapshot_destination, validate_snapshot_cells
 from validate_inventory_sheet_v2 import validate_plan, validate_snapshot
@@ -102,26 +102,18 @@ for changed in (
 
 assert not validate_plan(staging_plan)
 validate_snapshot_cells(snapshot,staging_plan)
-# The recorded read-back does not expose merge ranges or pixel dimensions.
-# Validate the captured summary labels/formulas separately; leave full layout open.
-assert [(b["label"],b["formula"]) for b in snapshot["summaryBoxes"]]==[
-    (b["label"],b["formula"]) for b in staging_plan["summaryBoxes"]]
+# Require full native structural evidence; no exceptions or synthetic fields.
 layout_errors=validate_snapshot(staging_plan,snapshot)
-permitted_unverified={
-    "logo reserve mismatch","column widths mismatch","row heights mismatch",
-    "summary box values/formulas mismatch",
-}
-assert set(layout_errors)<=permitted_unverified,layout_errors
+assert not layout_errors,layout_errors
 assert plan["sheetName"]==definition["sheet_name"]
 summary.update({
-    "status":"STAGING_TARGET_AND_CONTENT_PASS_LAYOUT_GATE_OPEN",
+    "status":"STAGING_TARGET_CONTENT_AND_LAYOUT_PASS",
     "stagingWorkbookId":STAGING_WORKBOOK,
     "stagingTabName":STAGING_TAB,
     "stagingTabId":STAGING_TAB_ID,
     "wrongTargetRejectionTests":3,
     "fullLayoutErrors":layout_errors,
-    "promotionGate":"BLOCKED: complete staging structural read-back and separate production approval required",
+    "promotionGate":"BLOCKED: separate production destination verification and explicit approval required",
 })
-
 (output/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
 print("DELTA REIGN VALIDATED:",json.dumps(summary))
