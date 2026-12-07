@@ -57,7 +57,7 @@
   },
   "inventory": {
     "destinationKey": "chaos-rising-inventory",
-    "sheetName": "Chaos Rising",
+    "sheetName": "ME:4",
     "startRow": 13,
     "cardIdColumn": 17,
     "quantityColumns": {
