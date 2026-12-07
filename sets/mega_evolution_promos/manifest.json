@@ -149,7 +149,7 @@
   },
   "inventory": {
     "destinationKey": "mega-evolution-promos-inventory",
-    "sheetName": "Mega Evolution Promo Cards",
+    "sheetName": "ME: Promo",
     "startRow": 13,
     "cardIdColumn": 41,
     "quantityColumns": {
