@@ -64,7 +64,17 @@ def check_public(entry, local):
     live = get_json(RECOGNIZER + "/api/v1/sets/" + urllib.parse.quote(sid, safe="") + "/package")
     require(live["setId"] == sid, "Public package set identity mismatch")
     projection = [(c["cardId"], c["number"]["display"], c["name"], c["variants"]) for c in local]
-    public = [(c["cardId"], c["number"], c["name"], c["variants"]) for c in live["cards"]]
+    # Two accepted public projections use {display, sortKey}; others use text.
+    # Preserve exact display text and verify sortKey when the object is supplied.
+    public = []
+    for c, ref in zip(live["cards"], local):
+        number = c["number"]
+        if isinstance(number, dict):
+            require(number.get("sortKey") == ref["number"]["sortKey"], "Public collector sort key mismatch")
+            number = number.get("display")
+        require(isinstance(number, str), "Invalid public collector number")
+        public.append((c["cardId"], number, c["name"], c["variants"]))
+    require(len(live["cards"]) == len(local), "Public package count mismatch")
     require(public == projection, "Public package differs from local reviewed package")
 
 def check_route(entry, local):
