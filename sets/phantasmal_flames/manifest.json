@@ -57,7 +57,7 @@
   },
   "inventory": {
     "destinationKey": "phantasmal-flames-inventory",
-    "sheetName": "Phantasmal Flames",
+    "sheetName": "ME:2",
     "startRow": 13,
     "cardIdColumn": 17,
     "quantityColumns": {
