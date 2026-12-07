@@ -53,11 +53,26 @@ jobs:
                   query={"api":"cards"}
                   if sid: query["setId"]=sid
                   result=get(SCRIPT+"?"+urllib.parse.urlencode(query))
-                  assert isinstance(result,dict) and result.get("success") is True
-                  cards=result.get("cards")
+                  # Legacy receiveCards(data) expects a raw array. Accept that
+                  # contract or an explicit successful cards envelope.
+                  if isinstance(result,list):
+                      cards=result
+                      shape="array"
+                  elif isinstance(result,dict) and result.get("success") is True and isinstance(result.get("cards"),list):
+                      cards=result["cards"]
+                      shape="success envelope"
+                  else:
+                      print("Unexpected response shape",sid or "legacy ASC",type(result).__name__,
+                            "success flag",result.get("success") if isinstance(result,dict) and isinstance(result.get("success"),bool) else "absent",flush=True)
+                      raise AssertionError("Unexpected inventory response")
+                  counts={"":295,"perfect-order":124,"chaos-rising":122,"pitch-black":120,"30th-celebration":161,"mega-evolution":188,"phantasmal-flames":130,"30th-c":30,"mega-evolution-promos":118,"delta-reign":141}
+                  assert len(cards)==counts[sid],("inventory count",sid,len(cards),counts[sid])
                   if sid=="delta-reign":
-                      assert isinstance(cards,list) and len(cards)==141
-                  print("PASS inventory read route",sid or "legacy ASC",flush=True)
+                      numbers=[int(c.get("number",c.get("cardNumber",c.get("Card #",0)))) for c in cards]
+                      assert numbers==list(range(1,142)), "Collector sequence mismatch"
+                      names=[c.get("name",c.get("cardName",c.get("Card Name"))) for c in cards]
+                      assert names==[r["name"] for r in expected], "Card names mismatch"
+                  print("PASS inventory read route",sid or "legacy ASC",shape,len(cards),flush=True)
               except Exception as exc:
                   failures.append(sid or "legacy ASC")
                   print("UNVERIFIED inventory read route",sid or "legacy ASC",type(exc).__name__,flush=True)
