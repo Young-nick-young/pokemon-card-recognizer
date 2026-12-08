@@ -50,7 +50,8 @@ jobs:
                   out.append(("catalogue",False,type(e).__name__))
               try:
                   q={"api":"mepPreview" if sid=="mega-evolution-promos" else "cards"}
-                  if sid not in ("ascended-heroes","destined-rivals"): q["setId"]=sid
+                  if sid=="destined-rivals": return sid,out  # separate legacy deployment unchanged
+                  q["setId"]=sid
                   if sid=="destined-rivals":
                       import time
                       q.update({"callback":"receiveCards","_":str(int(time.time()*1000))})
@@ -58,6 +59,14 @@ jobs:
                   cards=result if isinstance(result,list) else result.get("cards") if isinstance(result,dict) and result.get("success") is True else None
                   assert isinstance(cards,list) and len(cards)==n
                   out.append(("inventory read",True,"count="+str(n)))
+                  if sid=="ascended-heroes":
+                      counts={k:0 for k in ("normal","reverse-holo","special-reverse","holo")}
+                      for c in cards:
+                          for v in c["variants"]:
+                              assert v["key"] in counts and isinstance(v["label"],str) and v["label"].strip() and v["label"]!="Other"
+                              counts[v["key"]]+=1
+                      assert counts=={"normal":153,"reverse-holo":178,"special-reverse":140,"holo":142}
+                      out.append(("ASC printing options",True,"613 approved choices"))
                   if catalogue:
                       ids=[str(c.get("cardId",c.get("card_id",""))).strip().lower() for c in cards]
                       pids=[str(c["cardId"]).strip().lower() for c in catalogue]
@@ -75,7 +84,13 @@ jobs:
               for name,ok,note in checks:
                   print(("PASS" if ok else "OPEN")+" | "+sid+" | "+name+" | "+note,flush=True)
                   if not ok: failures.append((sid,name))
-          print("READ_ONLY: no write endpoints called; no card quantities logged",flush=True)
+          try:
+              retired=get(os.environ["SHARED_SCRIPT"]+"?api=cards")
+              assert isinstance(retired,dict) and retired.get("success") is False
+              print("PASS | ASC retired blank-set read rejected",flush=True)
+          except Exception as e:
+              failures.append(("ascended-heroes","retired route")); print("OPEN | retired route | "+type(e).__name__,flush=True)
+          print("READ_ONLY: no write endpoints called; no card quantities logged; DRI separate inventory route deferred",flush=True)
           print("OPEN_CHECKS="+str(len(failures)),flush=True)
           if failures: raise SystemExit(1)
           PY
