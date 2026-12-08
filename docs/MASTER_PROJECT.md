@@ -1,6 +1,6 @@
 # Pokémon Inventory Scanner — Master Project / Source of Truth
 
-**Accepted checkpoint:** 7 December 2026 (Bahrain). **Status:** operational; explicit remaining verification gaps below.
+**Accepted checkpoint:** 8 December 2026 (Bahrain). **Status:** operational; ASC scanner rebuild accepted, dashboard migration and legacy retirement pending; explicit remaining verification gaps below.
 **Purpose:** one canonical working reference across all project chats. Supersedes historical instructions where they disagree with current accepted production. Preserve historical evidence, not multiple competing baselines.
 
 ## 1. How to use this source
@@ -19,14 +19,14 @@
 ## 2. Production infrastructure — current accepted reference
 | Component | Current checkpoint | Evidence |
 |---|---|---|
-| Frontend | https://young-nick-young.github.io/pokemon-card-scanner/ ; Young-nick-young/pokemon-card-scanner main at 9bc9e16b12948bef6055e0aee990d017d0e415f8 | Source verified; user phone acceptance |
-| PWA cache | tcg-scanner-v24-dlr | Current source |
+| Frontend | https://young-nick-young.github.io/pokemon-card-scanner/ ; Young-nick-young/pokemon-card-scanner main at 17eb5540cdf29d71e981a942db28e9e219ac1dca | Source verified; user ASC and POR physical acceptance |
+| PWA cache | tcg-scanner-v26-asc | Current source; updated ASC client behavior confirmed |
 | Recognizer | Young-nick-young/pokemon-card-recognizer main at 89c7e7d8e8dbfff2a7510dea3d547a1ac1c52632 | Source/live deploy |
 | Render | pokemon-card-recognizer, My Workspace, service srv-da9tpa1srm7s73dapk10, free, Oregon, 1 instance, main auto-deploy on commit | Live service config |
 | Render build | pip install -r requirements.txt && python build_schema_v1_libraries.py | Live config; resolves October uncertainty |
 | Render start | uvicorn main:app --host 0.0.0.0 --port $PORT | Live config |
 | Render live | dep-dcb46h8ae00c73emic30, above recognizer commit | Live deployment |
-| Shared Apps Script | v16, existing deployment URL unchanged, 7 Dec 2026 | User deployment screenshot + live read API |
+| Shared Apps Script | v17, existing deployment URL unchanged, 8 Dec 2026 | User deployment screenshot + live read API + ASC physical and replay tests |
 | DRI Apps Script | separate deployment; current version not independently confirmed (historical v9 superseded/uncertain) | Frontend URL verified |
 | Mega inventory | Pokémon Inventory - Mega Evolution | Live workbook metadata |
 | DRI inventory | Pokémon Card Inventory | Live workbook metadata |
@@ -47,7 +47,7 @@ All listed sets are registered in live catalogue tests (11/11), current frontend
 | Mega Evolution Promos / MEP | mega-evolution-promos | 118 | ME: Promo | 2129390169 | 13–130 | custom 69-col / AO |
 | Mega Evolution / MEG | mega-evolution | 188 | ME:1 | 790865927 | 13–200 | F:I / Q |
 | Phantasmal Flames / PFL | phantasmal-flames | 130 | ME:2 | 283373234 | 13–142 | F:I / Q |
-| Ascended Heroes / ASC | ascended-heroes | 295 | ME2.5 | 1126823581 | 13–307 | G:K / T |
+| Ascended Heroes / ASC | ascended-heroes | 295 | ASC NEW | 468516085 | 13–307 | F:I / Q (ASC-specific mapping) |
 | Perfect Order / POR | perfect-order | 124 | ME:3 | 568158894 | 13–136 | F:I / Q |
 | Chaos Rising / CRI | chaos-rising | 122 | ME:4 | 2090388439 | 13–134 | F:I / Q |
 | Pitch Black / PBL | pitch-black | 120 | ME:5 | 2025224166 | 13–132 | F:I / Q |
@@ -59,7 +59,7 @@ Mega Evolutions dashboard gid 2129390168, raw ASC_ascended-heroes gid 2012776070
 
 ### Set-specific accepted work and exceptions
 - DRI: first set, migrated to shared Schema v1 engine/builder; separate workbook and deployment deliberately retained. Historical Stage B equivalence: 244 cards, 121865 descriptors, exact array/keypoint/recognition parity. Legacy unavailable-cell enforcement and current separate Apps Script revision need review; prior variant authority gaps not erased by public-package updates.
-- ASC: first mature scanner baseline; recognition modern, frontend inventory deliberately legacy (row/variant/change/transactionId; blank setId on shared API). Five columns G–K: normal, energy/plain reverse, special reverse, holo, other. Source tab supplies image and pattern information. Do not force into generic F:I/Q. v16 corrected read/write destination and replaced document lock with script lock; legacy Add/Undo validation remains a targeted follow-up.
+- ASC: clean rebuild accepted 8 Dec 2026; 295 identities, 613 choices (153 normal, 178 reverse/energy, 140 special reverse, 142 holo), 567 unavailable blanks. Explicit ascended-heroes route; canonical cardId/variantId, original Add undoOf, durable transaction journal ASC Transactions gid 1642700519. F normal, G reverse/energy, H special reverse, I holo, Q ID, R pattern; no generic Other. Reuses unchanged recognizer. Live physical all four representative categories, exact Oddish display, duplicate/rejection tests, and user POR regression pass. Fresh-start zero inventory; legacy ME2.5 gid 1126823581 still contains 787 copies and dashboard D14:G14 still points to it. Do not delete or rename either tab before dashboard/dependency migration and approved retirement. Retain raw ASC source, verified backup and v16 rollback. Parallel/crash, retry/reload, journal scalability open.
 - POR: shared reference pattern and accepted physical Add/Undo; 124 identities / 229 choices in 6 Dec update. CRI and PBL adopted selectively, not wholesale RG2 merges. Historical libraries CRI 61040, PBL 60043 descriptors; PBL-001 Normal F13 0→1→0 accepted.
 - MEG/PFL: standard set packages, accepted production; MEG base and MEP distinct. 6 Dec combined variant update supersedes earlier rarity-derived choices.
 - 30C/30CC: distinct sets (161 vs 30). 30CC holo-only acceptance and Add/Undo evidence from earlier work; do not confuse IDs or tabs.
@@ -67,7 +67,7 @@ Mega Evolutions dashboard gid 2129390168, raw ASC_ascended-heroes gid 2012776070
 - DLR: first complete V2 end-to-end onboarding. 141 cards/233 choices (85 normal,87 reverse,58 holo,3 other); 70552 descriptors, 36835658 serialized bytes. Magmortar 021 and Kommo-o 075 verified deck non-holos retained in addition to holo/reverse. User confirmed scanner + Add/Undo operational and existing-set working after repair. Live duplicate replay not independently evidenced.
 
 ## 4. Architecture and authority
-Set selector → frontend registry/schema loader → camera → FastAPI recognizer → shared SIFT/OpenCV engine → selected-set library → card identity → per-card printing choices → canonical inventory request (except ASC legacy) → Apps Script validation/lock/transaction → exact Sheets quantity cell → response/Undo. Keep one active recognition library at a time; unload previous on switching. Shared library builder reads schema_v1_builds.json and rebuilds all 11 on a Render build. New standard set = package + evidence + plan + generated integration, not another shared-engine rewrite.
+Set selector → frontend registry/schema loader → camera → FastAPI recognizer → shared SIFT/OpenCV engine → selected-set library → card identity → per-card printing choices → canonical inventory request (ASC explicit setId/cardId/variantId and Undo reference; DRI separate legacy route) → Apps Script validation/lock/transaction → exact Sheets quantity cell → response/Undo. Keep one active recognition library at a time; unload previous on switching. Shared library builder reads schema_v1_builds.json and rebuilds all 11 on a Render build. New standard set = package + evidence + plan + generated integration, not another shared-engine rewrite.
 Current tools: tools/onboard_set.py, tools/create_set.py, schema_v1_library_builder.py, build_schema_v1_libraries.py, tools/NEW_SET_ONBOARDING.md. Public package is display authority only where reviewed inventory projection matches actual permitted cells. Do not equate generic recognition variants, rarity, or catalogue listings with inventory availability. UI filtering does not by itself prove backend enforcement. Preserve exact variant key mapping (older standard manifests use reverse, DLR uses reverse-holo; ASC custom; MEP printing-specific).
 Historical architecture evolution: Aug first DRI; early Sep stable v12 frontend/ASC reference; Sep RG2 tooling adoption e62efd1eb101e2f48c39aaa5784be123c1ffadd4 and selective POR/CRI/PBL; DRI modernization; Oct locked Master Baseline and offline production validator Stages 1A/B/C + mock adapter 2A and authority review; Nov additions, technology audit, MEP living set; 6 Dec combined per-card variants + mandatory V2; 7 Dec DLR and renamed-tab repair. Historic commits are rollback/evidence only, not current production instructions.
 
@@ -79,7 +79,7 @@ One set at a time. Each gate must produce evidence and stop on failure. Do not a
 4. Build/validate shared recognition library, decoded image uniqueness/failures, descriptor count/serialized size, load/unload, selected-set routing, full existing build regression. Preserve exact generated release files and allowlisted diffs; no new services.
 5. Prepare isolated Sheet; actual native read-back including workbook ID, numeric gid, current title, frozen rows, header, logo reserve, widths/heights, summary ranges/formulas, row values/IDs and enabled cells. Compare against plan. Reject wrong destinations; never use staging gid for production writes.
 6. Verify generated frontend adapter/selector, every allowed Add/Undo request pair and excluded choices. Simulated requests do not prove real writes. Verify production destination plan separately from staging. Prepare rollback checkpoint, request explicit approval; stop until granted.
-7. Controlled promotion: create/copy only new tab, verify actual production read-back; register configuration/router using existing Apps Script deployment and correct API, preserve special cases; promote recognizer release after full regression, check live Render commit; verify all live catalogues and applicable inventory reads (shared legacy ASC, MEP mepPreview, separate DRI); publish minimal frontend changes and cache bump only once dependencies work. No unsafe direct merge.
+7. Controlled promotion: create/copy only new tab, verify actual production read-back; register configuration/router using existing Apps Script deployment and correct API, preserve special cases; promote recognizer release after full regression, check live Render commit; verify all live catalogues and applicable inventory reads (shared explicit ASC, MEP mepPreview, separate DRI); publish minimal frontend changes and cache bump only once dependencies work. No unsafe direct merge.
 8. Live acceptance: verify physical recognition, exact displayed choices, Add then Undo returning exact initial quantity, repeat same transaction ID to confirm duplicate protection, invalid variant rejection, representative existing set regression. Record exact coverage, not blanket claims. Check actual Pages/client release. If failing, stop and use rollback as appropriate.
 9. Update this master source with date, set status, counts, tab gid/title, current commits/deploy/version, validation links, exceptions, open follow-up. Historical artifacts remain archived; no new parallel master notes.
 
@@ -96,9 +96,9 @@ Keep current SIFT until evidence supports improvement. Cold-start historical ~22
 
 ## 7. Open work, ranked by impact (not an active deployment plan)
 P1 — protect data and future releases:
-- Rename-resistant numeric sheet-ID resolution and central destination registry; use numeric gid+workbook+header/card identity checks. Current v16 mapping works; old names remain in 9 manifests (ASC, MEP, 7 standard sets), some direct legacy maintenance functions may still use old names. Fix through separate controlled review, not blind rename. Verify exact mappings for all writes.
-- Extend live validator coverage to separate DRI deployment and all relevant existing read/write paths; DLR and MEP live duplicate replay remain unverified. ASC legacy row/blank/transaction scope and no-key authorization risk need review. User rejects device key; evaluate compatible safeguards without introducing it. Do not claim idempotency is authentication.
-- Preserve actual Apps Script v16 source snapshot and deployment details; currently user-provided scripts/screenshots + live read evidence, not independently exported complete deployed source.
+- Rename-resistant numeric sheet-ID resolution and central destination registry; use numeric gid+workbook+header/card identity checks. Current v17 mapping works; historical old names remain in 9 manifests (ASC, MEP, 7 standard sets), some direct legacy maintenance functions may still use old names. Fix through separate controlled review, not blind rename. Verify exact mappings for all writes.
+- Extend live validator coverage to separate DRI deployment and all relevant existing read/write paths; DLR and MEP live duplicate replay remain unverified. ASC legacy blank route retired; dashboard/dependency cleanup, cross-tab/crash recovery, journal scalability and no-key authorization risk remain open. User rejects device key; evaluate compatible safeguards without introducing it. Do not claim idempotency is authentication.
+- Preserve actual Apps Script v16 rollback source snapshot and v17 release source/deployment details; user-provided scripts/screenshots + live read/write evidence, not independently exported complete deployed source.
 P2 — consistency and scalability:
 - Reconcile stale manifests/configs and variant-key aliases without changing stable identities. Update machine-readable baseline for all 11; older validator baseline may still be 5-set historical scope; verify before using as global gate.
 - Selective/incremental recognition builds rather than rebuilding every set each deployment; protect one active library and existing free hosting.
@@ -329,6 +329,10 @@ Prepared standalone append-only test function testASCLiveReplayAndRejection in A
 ### ASC deployed transaction replay and rejection PASS — 8 December 2026
 
 User screenshot of standalone testASCLiveReplayAndRejection execution 08:44:15–08:44:27 Bahrain time confirms PASS for live catalogue and exact Oddish labels, original Add replay (no extra transaction), original Undo replay (no extra transaction), conflicting replay rejection, unavailable printing rejection. Final log: 8 original journal entries unchanged; inventory unchanged; no deployment. Harness compares replacement and legacy quantities and journal after every probe. No new transactions or deployment. Native live duplicate and invalid-printing acceptance gate passed; all four representative physical categories already passed. Remaining: explicit confirmation of on-device displayed labels, representative existing-set physical regression, then dependency/backup verification before any approved legacy retirement. Parallel/crash, ambiguous retry/reload and journal scalability remain open; no claim of full concurrency protection. No cleanup performed.
+
+### ASC scanner production acceptance and dashboard cleanup blocker — 8 December 2026
+
+User explicitly confirms Erika's Oddish displays all three reviewed labels and Perfect Order existing-set physical regression succeeds following requested scan/Add/Undo. This closes mandatory live scanner acceptance checks; POR evidence user-reported, not independent write trace. Reverified frontend main exact 17eb5540cdf29d71e981a942db28e9e219ac1dca, recognizer main exact 89c7e7d8e8dbfff2a7510dea3d547a1ac1c52632, Render live dep-dcb46h8ae00c73emic30 unchanged, production workbook/tab IDs retained. New ASC inventory 613 zeros, total 0, eight committed journal entries, old inventory 787 unchanged. Backup workbook 1wLy_Zr1SWIAXDWrJ0OlGvsXFa-OAwE9Gx0RQtxjlWb4 still exists, includes original ME2.5 and raw ASC source; historical exact-copy evidence retained. Current dashboard Mega Evolutions gid 2129390168 D14:F14 references old ME2.5 L/R columns, G14 hyperlink old gid 1126823581. Correct future targets D14 COUNTIF('ASC NEW'!J13:J307,">0"), E14 SUM('ASC NEW'!J13:J307), F14 SUM('ASC NEW'!O13:O307), G14 hyperlink gid 468516085. Do not delete legacy tab: dashboard would break. Propose targeted four-cell dashboard migration, dependency check and archive/hide old tab under separate approval; no sheet rename or legacy code deletion without verifying cross-file references. Raw source and backup preserved. ASC scanner release accepted; housekeeping still open, no overall cleanup completion claim. Separate DRI inventory access limitation and parallel/crash/reload and journal capacity remain recorded, not waived. No writes to inventory, dashboard, scripts or deployments in this acceptance check.
 
 ### F01 audit evidence — 7 December 2026 (IN PROGRESS)
 
