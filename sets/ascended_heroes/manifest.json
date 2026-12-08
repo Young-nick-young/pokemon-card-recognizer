@@ -32,9 +32,9 @@
       "inventoryKey": "normal"
     },
     {
-      "variantId": "energy-reverse-holo",
-      "label": "Energy / Reverse Holo",
-      "inventoryKey": "energy-reverse-holo"
+      "variantId": "reverse-holo",
+      "label": "Reverse / Energy Holo",
+      "inventoryKey": "reverse-holo"
     },
     {
       "variantId": "special-reverse",
@@ -45,11 +45,6 @@
       "variantId": "holo",
       "label": "Holo",
       "inventoryKey": "holo"
-    },
-    {
-      "variantId": "other",
-      "label": "Other",
-      "inventoryKey": "other"
     }
   ],
   "catalogue": {
@@ -58,15 +53,14 @@
   },
   "inventory": {
     "destinationKey": "ascended-heroes-inventory",
-    "sheetName": "Ascended Heroes",
+    "sheetName": "ME: 2.5",
     "startRow": 13,
-    "cardIdColumn": 20,
+    "cardIdColumn": 17,
     "quantityColumns": {
-      "normal": 7,
-      "energy-reverse-holo": 8,
-      "special-reverse": 9,
-      "holo": 10,
-      "other": 11
+      "normal": 6,
+      "reverse-holo": 7,
+      "special-reverse": 8,
+      "holo": 9
     }
   }
 }
