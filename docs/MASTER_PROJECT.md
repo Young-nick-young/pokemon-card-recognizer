@@ -26,7 +26,7 @@
 | Render build | pip install -r requirements.txt && python build_schema_v1_libraries.py | Live config; resolves October uncertainty |
 | Render start | uvicorn main:app --host 0.0.0.0 --port $PORT | Live config |
 | Render live | dep-dcb46h8ae00c73emic30, above recognizer commit | Live deployment |
-| Shared Apps Script | v18 reported deployed, existing deployment URL, 8 Dec 2026 | Prior-chat deployment report; native v18 preflight PASS; post-rename user physical Add/Undo PASS with native journal readback (v17 previously accepted) |
+| Shared Apps Script | v19 deployed, existing deployment, 8 Dec 2026 12:23 Bahrain | User deployment screenshot; 10/10 native editor read routes PASS; post-v19 physical/write validation pending |
 | DRI Apps Script | separate deployment; current version not independently confirmed (historical v9 superseded/uncertain) | Frontend URL verified |
 | Mega inventory | Pokémon Inventory - Mega Evolution | Live workbook metadata |
 | DRI inventory | Pokémon Card Inventory | Live workbook metadata |
@@ -413,3 +413,7 @@ User confirmed the requested physical scan, Add to ME: 2.5 and Undo test works. 
 ### ASC legacy cleanup — native pricing preflight, 8 December 2026
 
 User supplied legacy AscendedHeroes.gs.gs and AscendedHeroesScanner.gs and current rename-ready ScannerAPI.gs. Current router explicitly invokes asc2ReadCards_/asc2ChangeQuantity_, rejects blank setId, and targets numeric gid 468516085; no direct calls to old scanner entry points. Legacy price updater targeted old ME2.5 and M:Q, incompatible with new K:N layout. User installed cleaned maintenance candidate in editor; screenshot at 12:12:17–12:12:18 Bahrain shows testAscendedHeroesPricesReadOnly PASS, scope READ ONLY, ME: 2.5, 295 cards, 613 eligible, prices found 153 normal/178 reverse/140 special/142 holo, no missing or ambiguous, unchangedMissingOrAmbiguous true. Native price planning only; no price write or new deployment demonstrated. Before deleting AscendedHeroesScanner.gs verify remaining source references and installed triggers; then run testASCReplacementReadOnly in editor and validate controlled deployment. Keep legacy tab and backup until dependency/recovery checks complete. Scope remains ASC cleanup only.
+
+### ASC v19 cleanup deployment — 8 December 2026
+
+User screenshots show zero installed triggers in current account, native read-only regression PASS after disabling then deleting AscendedHeroesScanner.gs (12:22:19 Bahrain): 10 routes, 295 ASC cards, 613 choices, current quantity 0, journal entries 10, ME: 2.5. Existing deployment successfully updated to Version 19 at 12:23 Bahrain per screenshot. Cleaned maintenance pricing preflight previously PASS 613/613. Version 18 retained as rollback checkpoint. Post-v19 physical Add/Undo, actual price refresh and representative existing-set write regression pending. Full untested maintenance dependencies not independently verified; old hidden inventory remains preserved pending retirement checks. No recognizer/frontend changes in this step.
