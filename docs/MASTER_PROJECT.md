@@ -1,6 +1,6 @@
 # Pokémon Inventory Scanner — Master Project / Source of Truth
 
-**Accepted checkpoint:** 8 December 2026 (Bahrain). **Status:** operational; ASC scanner rebuild accepted, dashboard migrated and legacy inventory archived; optional legacy source removal pending verified full-project dependency review; explicit remaining verification gaps below.
+**Accepted checkpoint:** 8 December 2026 (Bahrain). **Status:** operational; ASC scanner rebuild accepted, dashboard migrated, active inventory renamed ME: 2.5 and legacy inventory archived; post-rename live scanner confirmation and legacy source dependency review pending.
 **Purpose:** one canonical working reference across all project chats. Supersedes historical instructions where they disagree with current accepted production. Preserve historical evidence, not multiple competing baselines.
 
 ## 1. How to use this source
@@ -26,7 +26,7 @@
 | Render build | pip install -r requirements.txt && python build_schema_v1_libraries.py | Live config; resolves October uncertainty |
 | Render start | uvicorn main:app --host 0.0.0.0 --port $PORT | Live config |
 | Render live | dep-dcb46h8ae00c73emic30, above recognizer commit | Live deployment |
-| Shared Apps Script | v17, existing deployment URL unchanged, 8 Dec 2026 | User deployment screenshot + live read API + ASC physical and replay tests |
+| Shared Apps Script | v18 reported deployed, existing deployment URL, 8 Dec 2026 | Prior-chat deployment report; native v18 preflight PASS; post-rename live API/physical confirmation pending (v17 previously accepted) |
 | DRI Apps Script | separate deployment; current version not independently confirmed (historical v9 superseded/uncertain) | Frontend URL verified |
 | Mega inventory | Pokémon Inventory - Mega Evolution | Live workbook metadata |
 | DRI inventory | Pokémon Card Inventory | Live workbook metadata |
@@ -47,7 +47,7 @@ All listed sets are registered in live catalogue tests (11/11), current frontend
 | Mega Evolution Promos / MEP | mega-evolution-promos | 118 | ME: Promo | 2129390169 | 13–130 | custom 69-col / AO |
 | Mega Evolution / MEG | mega-evolution | 188 | ME:1 | 790865927 | 13–200 | F:I / Q |
 | Phantasmal Flames / PFL | phantasmal-flames | 130 | ME:2 | 283373234 | 13–142 | F:I / Q |
-| Ascended Heroes / ASC | ascended-heroes | 295 | ASC NEW | 468516085 | 13–307 | F:I / Q (ASC-specific mapping) |
+| Ascended Heroes / ASC | ascended-heroes | 295 | ME: 2.5 | 468516085 | 13–307 | F:I / Q (ASC-specific mapping) |
 | Perfect Order / POR | perfect-order | 124 | ME:3 | 568158894 | 13–136 | F:I / Q |
 | Chaos Rising / CRI | chaos-rising | 122 | ME:4 | 2090388439 | 13–134 | F:I / Q |
 | Pitch Black / PBL | pitch-black | 120 | ME:5 | 2025224166 | 13–132 | F:I / Q |
@@ -59,7 +59,7 @@ Mega Evolutions dashboard gid 2129390168, raw ASC_ascended-heroes gid 2012776070
 
 ### Set-specific accepted work and exceptions
 - DRI: first set, migrated to shared Schema v1 engine/builder; separate workbook and deployment deliberately retained. Historical Stage B equivalence: 244 cards, 121865 descriptors, exact array/keypoint/recognition parity. Legacy unavailable-cell enforcement and current separate Apps Script revision need review; prior variant authority gaps not erased by public-package updates.
-- ASC: clean rebuild accepted 8 Dec 2026; 295 identities, 613 choices (153 normal, 178 reverse/energy, 140 special reverse, 142 holo), 567 unavailable blanks. Explicit ascended-heroes route; canonical cardId/variantId, original Add undoOf, durable transaction journal ASC Transactions gid 1642700519. F normal, G reverse/energy, H special reverse, I holo, Q ID, R pattern; no generic Other. Reuses unchanged recognizer. Live physical all four representative categories, exact Oddish display, duplicate/rejection tests, and user POR regression pass. Fresh-start zero inventory; legacy ME2.5 gid 1126823581 is hidden and retains 787 copies. Dashboard D14:G14 now points to ASC NEW. Preserve old tab/backup for rollback; do not rename ASC NEW (v17 title guard) or delete legacy code until full-project dependencies are verified. Retain raw ASC source, verified backup and v16 rollback. Parallel/crash, retry/reload, journal scalability open.
+- ASC: clean rebuild accepted 8 Dec 2026; 295 identities, 613 choices (153 normal, 178 reverse/energy, 140 special reverse, 142 holo), 567 unavailable blanks. Explicit ascended-heroes route; canonical cardId/variantId, original Add undoOf, durable transaction journal ASC Transactions gid 1642700519. F normal, G reverse/energy, H special reverse, I holo, Q ID, R pattern; no generic Other. Reuses unchanged recognizer. Live physical all four representative categories, exact Oddish display, duplicate/rejection tests, and user POR regression pass. Fresh-start zero inventory; legacy ME2.5 gid 1126823581 is hidden and retains 787 copies. Dashboard D14:G14 now points to ME: 2.5. Active tab renamed and moved after reported v18 deployment, numeric gid preserved. Preserve old tab/backup for rollback; do not delete legacy code until full-project dependencies are verified. Retain raw ASC source, verified backup and v16 rollback. Parallel/crash, retry/reload, journal scalability open.
 - POR: shared reference pattern and accepted physical Add/Undo; 124 identities / 229 choices in 6 Dec update. CRI and PBL adopted selectively, not wholesale RG2 merges. Historical libraries CRI 61040, PBL 60043 descriptors; PBL-001 Normal F13 0→1→0 accepted.
 - MEG/PFL: standard set packages, accepted production; MEG base and MEP distinct. 6 Dec combined variant update supersedes earlier rarity-derived choices.
 - 30C/30CC: distinct sets (161 vs 30). 30CC holo-only acceptance and Add/Undo evidence from earlier work; do not confuse IDs or tabs.
@@ -401,3 +401,7 @@ ASC's current frontend consumes card.variants dynamically, while its existing sh
 - 7 Dec DLR full shared regression https://github.com/Young-nick-young/pokemon-card-recognizer/actions/runs/47755355880 ; live API v16 https://github.com/Young-nick-young/pokemon-card-recognizer/actions/runs/47760099976 (11 catalogues, 10 inventory reads, DLR 141/233). Prior smoke failures: response shape assumption then confirmed renamed titles, wrong MEP read command; repaired in v16. Full DLR baseline detail: docs/MASTER_BASELINE_ADDENDUM_2026-12-07.md on this branch. Onboarding specification: tools/NEW_SET_ONBOARDING.md on this branch.
 - Source consolidation covered available project conversations on initial scanner/ASC, DRI modernization, RG2, POR/CRI/PBL, validator and Master Baseline, 30th sets, Mega/PFL/MEP, tech audit, V2, DLR and tab repair. Chat retrieval is selective, not exhaustive full transcript access; historical detail not retrieved is not invented. Verified live metadata and main registry/manifests plus accepted tests are stronger than older summaries. No runtime modification for this consolidation.
 - Canonical documentation branch baseline/2026-12-07-delta-reign; keep docs separate to avoid auto-deploy. Main remains the runtime source, not this docs branch. Maintain this file as the single operating reference; do not create a new competing master per set.
+
+### ASC v18 sheet rename — 8 December 2026
+
+Resumed after previous chat length limit. User supplied screenshot of prior assistant reporting v18 deployed; exact deployment metadata not independently accessible. Native v18 preflight previously PASS. Live connector metadata initially confirmed ASC NEW gid 468516085 at index 13. Authorized narrow updateSheetProperties title/index only renamed it to `ME: 2.5` and moved it to index 6, visibly between ME:2 and ME:3. Readback verified same gid, 12 frozen rows, 295/295 exact ASC-001 through ASC-295 ordered IDs, 613 numeric eligible quantity cells and total 0; dashboard D14:F14 automatically adjusted to new title, G14 retains gid hyperlink. All other tab IDs/titles preserved, including hidden ME2.5, raw reference and ASC Transactions. No quantity writes, reset, runtime GitHub edits or Render deploy. Frontend ASC config fetched and confirms explicit canonical route and dynamic variants; live post-rename scanner connectivity/Add/Undo not yet verified. Full bound Apps Script source and triggers unavailable via connector; do not delete obsolete functions or archived tab until dependency and recovery gates pass. Physical post-rename test and source cleanup remain open; no claim of full closure.
