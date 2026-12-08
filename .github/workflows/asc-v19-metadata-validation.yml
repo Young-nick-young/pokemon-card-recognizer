@@ -1,0 +1,67 @@
+name: ASC isolated metadata validation
+on:
+  push:
+    branches: [staging/asc-v19-metadata-validation]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dadd20da9005d7f6a0bfd28762f6bec3283a6687
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Validate packages and recognition inputs
+        run: |
+          git worktree add --detach /tmp/asc-baseline 89c7e7d8e8dbfff2a7510dea3d547a1ac1c52632
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter
+          from schema_v1_loader import load_schema_v1_packages_in_shadow
+          from schema_v1_library_builder import load_build_catalogue
+          from sets.ascended_heroes.runtime_metadata import load_runtime_metadata
+          from sets.ascended_heroes.public_package import build_public_package
+          old=Path('/tmp/asc-baseline/sets/ascended_heroes')
+          new=Path('sets/ascended_heroes')
+          report=load_schema_v1_packages_in_shadow('sets')
+          assert not report.errors, report.errors
+          assert len(report.packages)==11
+          assert sum(len(p.cards) for p in report.packages.values())==1673
+          assert load_build_catalogue(old,'ascended-heroes',295)==load_build_catalogue(new,'ascended-heroes',295)
+          assert load_runtime_metadata(old)==load_runtime_metadata(new)
+          public=build_public_package(new)
+          metadata=json.loads((new/'inventory_metadata.json').read_text())
+          assert len(public['cards'])==len(metadata['cards'])==295
+          counts=Counter()
+          for c,m in zip(public['cards'],metadata['cards']):
+              assert c['cardId']==m['cardId']
+              assert c['variants']==[v['variantId'] for v in m['variants']]
+              counts.update(c['variants'])
+          assert counts=={'normal':153,'reverse-holo':178,'special-reverse':140,'holo':142},counts
+          print('PACKAGE_AND_INPUT_PARITY_PASS',counts)
+          PY
+      - name: Build ASC library in isolation
+        run: python schema_v1_library_builder.py --set-id ascended-heroes --package sets/ascended_heroes --expected-records 295 --output /tmp/asc-candidate.pkl
+      - name: Verify serialized library
+        run: |
+          python - <<'PY'
+          import pickle,numpy as np
+          with open('/tmp/asc-candidate.pkl','rb') as f: lib=pickle.load(f)
+          assert lib['card_count']==295 and list(lib['cards'])==list(range(1,296))
+          d=lib['global_descriptors']; n=lib['global_card_numbers']
+          assert d.ndim==2 and d.shape[1]==128 and len(d)==len(n) and np.isfinite(d).all()
+          pos=0
+          for i,c in lib['cards'].items():
+              a,b=c['descriptor_start'],c['descriptor_end']
+              assert a==pos and b>a and (n[a:b]==i).all() and len(c['keypoints'])==b-a
+              pos=b
+          assert pos==len(d)
+          print('ASC_LIBRARY_PASS',len(d))
+          PY
