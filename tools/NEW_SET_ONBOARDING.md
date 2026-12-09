@@ -1,4 +1,4 @@
-# New Set Onboarding v2
+# New Set Onboarding — v2 generation with mandatory v3 foundation gate
 
 This is the single entrypoint for adding or regression-checking a modern standard-layout Schema v1 set. The accepted production architecture is unchanged. No paid APIs, new services, device keys, or deployment actions are introduced.
 
@@ -73,10 +73,35 @@ The standard scaffold supports English standard-size contiguous identities and t
 
 ## Renamed-tab compatibility and release regression (mandatory operational gate)
 
-Before promotion, resolve the actual production workbook and numeric tab ID, confirm the current title, header schema, collector sequence and exact card-ID/quantity destination, and verify the same identity after deployment. A staging tab ID never authorizes a production write. Do not assume tab titles are permanent or rewrite inventory to repair routing. For standard sets, verify current route mappings; use the appropriate custom read API for special sets (MEP uses mepPreview; legacy ASC uses blank setId). Verify all applicable existing live read routes as well as the new one. Separately test representative Add/Undo and duplicate replay with exact quantity round-trip and record actual coverage; do not treat offline request tests as live write proof. Preserve MEP ledger, ASC raw source and nonstandard layouts. Numeric-ID-first runtime routing remains a separate controlled improvement, not yet a deployed universal capability.
+Before promotion, resolve the actual production workbook and numeric tab ID, confirm the current title, header schema, collector sequence and exact card-ID/quantity destination, and verify the same identity after deployment. A staging tab ID never authorizes a production write. Do not assume tab titles are permanent or rewrite inventory to repair routing. For standard sets, verify current route mappings; use the appropriate custom read API for special sets (MEP uses mepPreview; ASC uses explicit ascended-heroes setId). Verify all applicable existing live read routes as well as the new one. Separately test representative Add/Undo and duplicate replay with exact quantity round-trip and record actual coverage; do not treat offline request tests as live write proof. Preserve MEP ledger, ASC raw source and nonstandard layouts. Numeric-ID-first runtime routing is deployed for the eight standard shared sets and ASC; MEP retains its custom contract. DRI remains separate and is not covered by the shared write protection.
 
 ## Production promotion and acceptance
 
 Separate explicit approval is required after the pre-release gate passes. Recheck the candidate commit, current production baseline and rollback point; deploy through the existing services only. Verify live catalogue, scanner choices, representative physical/manual recognition, Add/Undo and exact destination quantity round-trip; record the accepted commit, set, counts, validation evidence, remaining exceptions and date in the Master Baseline. These post-release steps cannot be certified by offline pre-release tests.
 
 The onboarding tool never deploys Render, Apps Script, production Sheets or frontend. A PASS is a necessary release condition, not an automatic deployment. Direct GitHub writes outside this workflow are not technically prevented by this tool; use the agreed approval procedure.
+
+
+## V3 foundation companion — accepted standard-layout tooling, 9 December 2026
+
+For all future standard-layout sets, retain the existing v2 discovery/evidence/scaffold stages. In the isolated candidate, use the accepted V20 shared runtime as the reference, not historical v16 templates alone. The v2 generator does not automatically integrate the hardened registry or journal.
+
+- Capture the actual workbook and numeric tab ID; extend the reviewed InventoryDestinations registry and ScannerAPI route. Verify the actual production destination separately at cutover, including distinct dashboard, raw-source and journal gids.
+- Regenerate the reviewed F10 eligibility entry from exact catalogue bytes and per-card inventory metadata; pin the catalogue Git blob and physical-column masks. No new legacy-zero exceptions.
+- Register the new standard set in the F09 frontend protocol; retain canonical identity, durable transaction ID and linked Undo. For a new block, review the destination registry and journal scope before enabling writes; do not route it to the Mega Evolution workbook by default.
+- Bring the exact tested `tools/foundation_onboarding_gate.py` from the canonical branch into the isolated recognizer candidate. After creating the candidate and actual new-tab snapshot, run:
+
+```bash
+python tools/foundation_onboarding_gate.py --set new-set-id \
+  --frontend-root /path/to/frontend-candidate \
+  --apps-script-root /path/to/apps-script-candidate \
+  --sheet-snapshot /path/to/google-sheet-readback.json
+```
+
+The companion checks actual source literals for numeric destination/layout/identity, catalogue blob and eligibility masks, F09 set registration and router presence. It then runs the unchanged v2 gate (including build, evidence, actual adapter requests and native snapshot validation), followed by the shared offline catalogue validator on the candidate registry. It blocks on missing/disagreeing input or failed subprocesses. Keep candidate roots explicit; never run the new-tab scaffold on an existing collection. The companion does not deploy, independently authenticate a snapshot, execute real Apps Script or verify a route simply from its presence in source. Its source parser targets the currently accepted standard registry format and deliberately blocks special layouts; revise/review it when introducing a new block format.
+
+Before approval, run the staged numeric rename/wrong-target fixture and transaction suite on the actual new configuration: eligibility, replay, conflicting payload, Undo linkage, repeat Undo, unavailable variant, lock and ambiguous-response handling; verify existing set routes and unchanged quantities. Record native readback and exact release allowlist, rollback versions and workbook backup. No live mutation tests without approved scope. At cutover preserve the same deployment URL, journal history, no-device-key decision and free services. Verify public catalogues, deployed asset hashes and all applicable read routes; physically test the new set's representative Add/Undo with exact journal and quantity readback, plus changed existing paths. Document actual coverage of replay/rejection/crash tests; never claim those passed live from mock evidence. Stop on ambiguous transaction and reconcile its exact ID with the journal; no blanket storage clearing or automatic retry with a new ID. Keep the current v31 incident-specific recovery distinct from general recovery.
+
+Special/living layouts and Scarlet & Violet multi-printing gates remain separately reviewed, not implemented by this companion. Poké Ball/Master Ball and other independently verified finishes require independent quantities and exact display labels; no merging distinct printings into Other. Preserve DRI until its dedicated workstream.
+
+Closure: write the set register, counts, accepted commits/version, evidence links, exceptions and outstanding work to the canonical Master Project; read back the committed update. Isolated companion regression: run 48270726660 at d2a2e751aec4e07cde4ec0a6d06f2908b51cef07, 10/10 tests with reviewed DLR catalogue and synthetic destination fixtures, 11/1673 offline catalogue pass. This establishes tested standard companion tooling, not a newly onboarded V3 production set. No runtime main change required.
