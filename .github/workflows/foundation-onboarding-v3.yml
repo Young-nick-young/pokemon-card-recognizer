@@ -1,0 +1,17 @@
+name: Foundation onboarding companion gate
+on:
+  push:
+    branches: [staging/foundation-onboarding-v3]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: python tools/test_foundation_onboarding_gate.py -v
+      - run: python tools/validate_inventory_readonly.py
