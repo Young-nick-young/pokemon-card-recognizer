@@ -77,13 +77,13 @@ def check_foundation(root, frontend, apps, snapshot, sid):
         require(len(set(variants)) == len(variants) and set(variants) <= set(cols) and set(card["variants"]) == set(variants), "Printing authority disagreement")
         masks.append(format(sum(1 << (cols[v]-6) for v in variants), "x"))
     source = (apps / "InventoryTransactions.gs").read_text(encoding="utf-8")
-    authority = literal_after(source, "Object.entries(")
+    authority = literal_after(source, "const F10_ELIGIBILITY = Object.freeze(Object.fromEntries(Object.entries(")
     a = authority[sid]
     data = catalogue_path.read_bytes()
-    blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\\0" + data).hexdigest()
+    blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
     require(a["blob"] == blob and a["count"] == count and a["masks"] == "".join(masks) and a["allowed"] == sum(int(m,16).bit_count() for m in masks) and not any(c != "0" for c in a.get("legacyZeroMasks","")), "Pinned write eligibility mismatch")
     ui = (frontend / "js/inventory.js").read_text(encoding="utf-8")
-    protocol = re.search(r"function usesF09InventoryProtocol\\(setId\\)\\s*\\{\\s*return\\s*(\\[[^\\]]*\\])\\.includes\\(setId\\)", ui, re.S)
+    protocol = re.search(r"function usesF09InventoryProtocol\(setId\)\s*\{\s*return\s*(\[[^\]]*\])\.includes\(setId\)", ui, re.S)
     require(protocol is not None and sid in json.loads(protocol.group(1)), "F09 client registration missing")
     require(('"' + sid + '"') in (apps / "ScannerAPI.gs").read_text(encoding="utf-8"), "Router registration missing")
     return count
