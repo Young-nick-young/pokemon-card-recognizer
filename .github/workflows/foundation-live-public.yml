@@ -1,0 +1,36 @@
+name: Foundation live public release check
+on:
+  push:
+    branches: [staging/foundation-v19-release-check]
+    paths: [.github/workflows/foundation-live-public.yml]
+permissions:
+  contents: read
+jobs:
+  public-read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 1d24f7d2893f0ac7063a2a3ec5c5936fdbb07852
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: |
+          python - <<'PY'
+          import hashlib, urllib.request, time
+          from tools.validate_inventory_readonly import ROOT, load, local_package, check_public
+          for path, sha in [('js/inventory.js','ea38952b3af0e3f6dde6f752a5041395c1320f9c'),('service-worker.js','f34851927ca48863f793e6a82e57900e832f5324')]:
+              with urllib.request.urlopen('https://young-nick-young.github.io/pokemon-card-scanner/'+path+'?v='+str(time.time_ns()),timeout=30) as r:
+                  data=r.read()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha,path
+              print('PASS public frontend',path,flush=True)
+          total=0
+          for e in load(ROOT/'schema_v1_builds.json')['sets']:
+              c=local_package(e)
+              check_public(e,c)
+              total+=len(c)
+              print('PASS public catalogue',e['setId'],len(c),flush=True)
+          assert total==1673
+          print('PASS 11 live catalogue projections, 1673 identities, two public frontend asset hashes',flush=True)
+          PY
