@@ -1,0 +1,44 @@
+name: Foundation v19 isolated validation
+on:
+  push:
+    branches: [staging/foundation-v19-validation]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python tools/validate_inventory_readonly.py
+      - name: Verify exact title-only diff and all recognition inputs
+        run: |
+          git worktree add --detach /tmp/foundation-base dadd20da9005d7f6a0bfd28762f6bec3283a6687
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          from schema_v1_loader import load_schema_v1_packages_in_shadow
+          from schema_v1_library_builder import load_build_catalogue
+          base=Path('/tmp/foundation-base')
+          registry=json.loads(Path('schema_v1_builds.json').read_text())['sets']
+          titles={'perfect-order':'ME:3','chaos-rising':'ME:4','pitch-black':'ME:5','mega-evolution':'ME:1','phantasmal-flames':'ME:2','30th-celebration':'30 C','30th-c':'30 CC','mega-evolution-promos':'ME: Promo'}
+          expected={e['package']+'/manifest.json' for e in registry if e['setId'] in titles}
+          diff=set(subprocess.check_output(['git','diff','--name-only','dadd20da9005d7f6a0bfd28762f6bec3283a6687','1ae0e07001a1137617e973476f20d92e2bcb98af'],text=True).splitlines())
+          assert diff==expected,diff
+          for e in registry:
+              p=Path(e['package']); sid=e['setId']; count=e['expectedRecords']
+              old=json.loads((base/p/'manifest.json').read_text()); new=json.loads((p/'manifest.json').read_text())
+              if sid in titles: old['inventory']['sheetName']=titles[sid]
+              assert old==new,sid
+              assert load_build_catalogue(base/p,sid,count)==load_build_catalogue(p,sid,count),sid
+          report=load_schema_v1_packages_in_shadow('sets')
+          assert not report.errors,report.errors
+          assert len(report.packages)==11 and sum(len(p.cards) for p in report.packages.values())==1673
+          print('PASS: eight title-only changes, 11 packages, 1673 identities, recognition input parity')
+          PY
