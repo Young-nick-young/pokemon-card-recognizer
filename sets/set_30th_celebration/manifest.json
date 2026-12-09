@@ -56,7 +56,7 @@
   },
   "inventory": {
     "destinationKey": "30th-celebration-inventory",
-    "sheetName": "30th Celebration",
+    "sheetName": "30 C",
     "startRow": 13,
     "cardIdColumn": 17,
     "quantityColumns": {
