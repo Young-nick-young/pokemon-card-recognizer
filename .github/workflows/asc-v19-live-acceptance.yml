@@ -1,0 +1,42 @@
+name: ASC live catalogue acceptance
+on:
+  push:
+    branches: [staging/asc-v19-live-acceptance]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare live catalogues to accepted source
+        run: |
+          python - <<'PY'
+          import json, urllib.request, time
+          from pathlib import Path
+          from collections import Counter
+          sets=json.loads(Path('schema_v1_builds.json').read_text())['sets']
+          for s in sets:
+              path=Path(s['package'])
+              source=json.loads((path/'cards.json').read_text())['cards']
+              url='https://pokemon-card-recognizer.onrender.com/api/v1/sets/'+s['setId']+'/package'
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(url,timeout=100) as r: live=json.load(r)
+                      break
+                  except Exception:
+                      if attempt==2: raise
+                      time.sleep(3)
+              assert live['setId']==s['setId'],s['setId']
+              cards=live['cards']
+              assert len(cards)==s['expectedRecords'],s['setId']
+              assert [c['cardId'] for c in cards]==[c['cardId'] for c in source],s['setId']
+              if s['setId']=='ascended-heroes':
+                  assert all(c['variants']==o['variants'] for c,o in zip(cards,source))
+                  counts=Counter(v for c in cards for v in c['variants'])
+                  assert counts=={'normal':153,'reverse-holo':178,'special-reverse':140,'holo':142}
+                  print('ASC_LIVE_VARIANTS_PASS',counts)
+              print('LIVE_CATALOGUE_PASS',s['setId'],len(cards))
+          print('LIVE_CATALOGUE_SUITE_PASS',len(sets))
+          PY
