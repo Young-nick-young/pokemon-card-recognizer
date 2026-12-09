@@ -1,13 +1,13 @@
 # Pokémon Inventory Scanner — Master Project / Source of Truth
 
-**Accepted checkpoint:** 9 December 2026 (Bahrain). **Status:** operational; ASC v19 rebuild, legacy retirement and recognizer metadata cleanup accepted in production; final physical and 11/11 live catalogue regression passed. Sole active ASC inventory ME: 2.5; historical backup preserved. Residual system-wide and untested maintenance limitations recorded below.
+**Accepted checkpoint:** 9 December 2026 (Bahrain). **Status:** Mega Evolution shared foundation V20 and frontend v31 operationally accepted; all ten shared sets passed representative Add/Undo with independently verified restored quantities, all eleven catalogue projections passed. 1,429 shared identities; 1,673 total including unchanged separate DRI. Standard NSO v3 companion implemented and tested, with v2 generation retained. Scoped release closed; global/deferred limitations and evidence below.
 **Purpose:** one canonical working reference across all project chats. Supersedes historical instructions where they disagree with current accepted production. Preserve historical evidence, not multiple competing baselines.
 
 ## 1. How to use this source
 - Use one MASTER PROJECT control-centre chat and separate dedicated SET — <set name> chats inside the Pokémon Inventory Scanner project. The master chat is for status, selecting work, approvals/decisions and closure summaries; detailed implementation, code, logs and tests belong in the dedicated set chat. This replaces the earlier single-conversation-only recommendation.
 - Canonical source: this same docs/MASTER_PROJECT.md file on branch baseline/2026-12-07-delta-reign. Always fetch its latest branch version via GitHub before starting/resuming work; do not rely on a copied chat summary, cached file, or historical commit alone. If inaccessible, disclose the blocker and do not guess production state.
 - Start command: "Add <set name>" or "I am adding <set name>". In the master chat, identify the scope, check whether the set already exists or has unfinished work, and provide a short launch message for a new dedicated chat within the same project. The user creates/branches the chat; the assistant cannot silently create or switch conversations. Alternatively the user can type the same command directly into a new project chat and start there immediately. Use the actual set name, never treat the literal placeholder as a set.
-- In a set chat, work on that set only; preserve all other production sets. Verify live configuration, read the latest mandatory V2 documentation, start discovery and proceed through safe staging without repeated approvals. Stop for explicit production promotion approval, necessary user deployment actions, unresolved safety gates or physical testing. Do not introduce paid services, keys or unrelated architecture changes.
+- In a set chat, work on that set only; preserve all other production sets. Verify live configuration, read the latest mandatory onboarding documentation (v2 generation plus v3 foundation companion), start discovery and proceed through safe staging without repeated approvals. Stop for explicit production promotion approval, necessary user deployment actions, unresolved safety gates or physical testing. Do not introduce paid services, keys or unrelated architecture changes.
 - Closure: only classify a set as fully accepted after required release checks and user-confirmed live behavior; record any residual or incomplete tests honestly and use operational/pending status as applicable. In the dedicated chat, update this canonical master file using the latest blob SHA (refresh/reconcile any conflicting change); update affected production checkpoint, set register/counts, evidence, decisions and open items. Never rewrite unrelated accepted history. Read back the commit to verify the update. Keep documentation changes off runtime main to avoid unnecessary Render rebuilds.
 - Handover: return a concise completion report with set identity/counts, deployment checkpoints, inventory destination, tests passed, exceptions, and canonical master update link/commit. User returns to the master chat if desired; it reloads the updated GitHub source and can summarize status. No copying the full set transcript or maintaining separate master documents. If the GitHub write is blocked, provide a clearly marked pending handover instead of claiming the master updated.
 - The master source must stay current for the next set even if the user never revisits the master chat. All work remains within the same project; older set chats are historical evidence, not authoritative instructions.
@@ -19,14 +19,14 @@
 ## 2. Production infrastructure — current accepted reference
 | Component | Current checkpoint | Evidence |
 |---|---|---|
-| Frontend | https://young-nick-young.github.io/pokemon-card-scanner/ ; Young-nick-young/pokemon-card-scanner main at 17eb5540cdf29d71e981a942db28e9e219ac1dca | Source verified; user ASC and POR physical acceptance |
-| PWA cache | tcg-scanner-v26-asc | Current source; updated ASC client behavior confirmed |
-| Recognizer | Young-nick-young/pokemon-card-recognizer main at dadd20da9005d7f6a0bfd28762f6bec3283a6687 | Source/live deploy verified; ASC metadata reconciled |
+| Frontend | https://young-nick-young.github.io/pokemon-card-scanner/ ; Young-nick-young/pokemon-card-scanner main at fa2bb12029f471e44f0608a03b652e4272b599cf | Pages run 48267588168 success; 10/10 shared representative phone round-trips accepted |
+| PWA cache | tcg-scanner-v31-f09-recovery-trigger | Current source; formerly blocked sets now verified |
+| Recognizer | Young-nick-young/pokemon-card-recognizer main at 1d24f7d2893f0ac7063a2a3ec5c5936fdbb07852 | Source/live deploy verified; 11/11 public packages passed |
 | Render | pokemon-card-recognizer, My Workspace, service srv-da9tpa1srm7s73dapk10, free, Oregon, 1 instance, main auto-deploy on commit | Live service config |
 | Render build | pip install -r requirements.txt && python build_schema_v1_libraries.py | Live config; resolves October uncertainty |
 | Render start | uvicorn main:app --host 0.0.0.0 --port $PORT | Live config |
-| Render live | dep-dcbtan5g1s2s73ec0n0g, above recognizer commit | Live deployment verified; completed 8 Dec 2026 13:07 Bahrain |
-| Shared Apps Script | v19 deployed, existing deployment, 8 Dec 2026 12:23 Bahrain | User deployment screenshot; 10/10 native editor read routes PASS; post-v19 ASC and POR physical Add/Undo and pricing refresh user-confirmed; ASC native journal/price coverage readback verified |
+| Render live | dep-dccg2o142hec73efovo0, above recognizer commit | Live deployment verified; completed 9 Dec 2026 10:26 Bahrain |
+| Shared Apps Script | v20 deployed, existing deployment, 9 Dec 2026 10:17 Bahrain | User deployment screenshot; configured native preflight and 10/10 live reads passed; 10/10 representative Add/Undo accepted; retain v19 rollback |
 | DRI Apps Script | separate deployment; current version not independently confirmed (historical v9 superseded/uncertain) | Frontend URL verified |
 | Mega inventory | Pokémon Inventory - Mega Evolution | Live workbook metadata |
 | DRI inventory | Pokémon Card Inventory | Live workbook metadata |
@@ -39,7 +39,7 @@ DRI workbook: https://docs.google.com/spreadsheets/d/1Fkgs9gtgrpeeyPkaIWOKHgPnv3
 Shared and DRI script endpoints are defined in current frontend js/sets/*.js. Use existing deployments, not a new URL.
 
 ## 3. Set register (11 sets, 1,673 catalogue identities)
-All listed sets are registered in live catalogue tests (11/11), current frontend and shared builder. Counts describe distinct card identities, not physical printings or cards owned. Last live shared read suite 10/10; DRI separate read/write API not covered.
+All listed sets are registered in live catalogue tests (11/11), current frontend and shared builder. Counts describe distinct card identities, not physical printings or cards owned. Last live shared read suite 10/10 and representative Add/Undo 10/10, with exact test quantities restored. DRI separate read/write API not covered.
 
 | Set / code | setId | Cards | Live tab | Numeric gid | Rows | Qty / ID |
 |---|---|---:|---|---:|---|---|
@@ -55,7 +55,7 @@ All listed sets are registered in live catalogue tests (11/11), current frontend
 | 30th Celebration / 30C | 30th-celebration | 161 | 30 C | 1786505309 | 13–173 | F:I / Q |
 | 30th Classic Collection / 30CC | 30th-c | 30 | 30 CC | 202638074 | 13–42 | F:I / Q |
 
-Mega Evolutions dashboard gid 2129390168, raw ASC_ascended-heroes gid 2012776070, hidden MEP Transaction Ledger gid 237150981. DRI raw DRI_destined-rivals gid 290670449. These are not extra inventory sets; preserve them. Standard layouts use header row 12, start row 13, 12 frozen rows, B number, C name, F normal, G reverse, H holo, I other, Q legacy ID; standard generated V2 plan defines dimensions, formulas and summary boxes. Unavailable quantity cells blank; allowed cells initialized zero only for new empty inventory. Never reinitialize quantities on existing sets.
+Mega Evolutions dashboard gid 2129390168, raw ASC_ascended-heroes gid 2012776070, hidden MEP Transaction Ledger gid 237150981, hidden ME Transactions gid 1909202609 and ASC Transactions gid 1642700519. DRI raw DRI_destined-rivals gid 290670449. These are not extra inventory sets; preserve them. Standard layouts use header row 12, start row 13, 12 frozen rows, B number, C name, F normal, G reverse, H holo, I other, Q legacy ID; standard generated V2 plan defines dimensions, formulas and summary boxes. Unavailable quantity cells blank; allowed cells initialized zero only for new empty inventory. Never reinitialize quantities on existing sets.
 
 ### Set-specific accepted work and exceptions
 - DRI: first set, migrated to shared Schema v1 engine/builder; separate workbook and deployment deliberately retained. Historical Stage B equivalence: 244 cards, 121865 descriptors, exact array/keypoint/recognition parity. Legacy unavailable-cell enforcement and current separate Apps Script revision need review; prior variant authority gaps not erased by public-package updates.
@@ -71,14 +71,14 @@ Set selector → frontend registry/schema loader → camera → FastAPI recogniz
 Current tools: tools/onboard_set.py, tools/create_set.py, schema_v1_library_builder.py, build_schema_v1_libraries.py, tools/NEW_SET_ONBOARDING.md. Public package is display authority only where reviewed inventory projection matches actual permitted cells. Do not equate generic recognition variants, rarity, or catalogue listings with inventory availability. UI filtering does not by itself prove backend enforcement. Preserve exact variant key mapping (older standard manifests use reverse, DLR uses reverse-holo; ASC custom; MEP printing-specific).
 Historical architecture evolution: Aug first DRI; early Sep stable v12 frontend/ASC reference; Sep RG2 tooling adoption e62efd1eb101e2f48c39aaa5784be123c1ffadd4 and selective POR/CRI/PBL; DRI modernization; Oct locked Master Baseline and offline production validator Stages 1A/B/C + mock adapter 2A and authority review; Nov additions, technology audit, MEP living set; 6 Dec combined per-card variants + mandatory V2; 7 Dec DLR and renamed-tab repair. Historic commits are rollback/evidence only, not current production instructions.
 
-## 5. Mandatory new set onboarding (V2 + accepted clarifications)
+## 5. Mandatory new set onboarding (v2 generation + v3 foundation companion)
 One set at a time. Each gate must produce evidence and stop on failure. Do not ask for repetitive approvals on read-only discovery; separate explicit production approval after staging.
 1. Discovery: exact set name, stable setId, display/official code, language, printed denominator, collector list, identities/names/rarity, source links, reference images, standard vs special/living design.
 2. Printing review: at least two reliable public/free source hosts; card-specific evidence for every category, including confirmed/not-listed/deferred decisions. Collectr is reconciliation reference, not final authority. Include independently verified standard English deck/stamped/product exclusives; exclude jumbo/unverified. Resolve distinct printing modeling before collapsing to Other; defer ambiguity. Do not derive availability from rarity.
 3. Generate isolated V2 candidate with tools/onboard_set.py and reviewed variant_evidence.json; do not rerun scaffold over existing set files. Validate canonical IDs, collector sequence, unique identities/images, inventory metadata, public projection, deterministic plan, correct mapping.
 4. Build/validate shared recognition library, decoded image uniqueness/failures, descriptor count/serialized size, load/unload, selected-set routing, full existing build regression. Preserve exact generated release files and allowlisted diffs; no new services.
 5. Prepare isolated Sheet; actual native read-back including workbook ID, numeric gid, current title, frozen rows, header, logo reserve, widths/heights, summary ranges/formulas, row values/IDs and enabled cells. Compare against plan. Reject wrong destinations; never use staging gid for production writes.
-6. Verify generated frontend adapter/selector, every allowed Add/Undo request pair and excluded choices. Simulated requests do not prove real writes. Verify production destination plan separately from staging. Prepare rollback checkpoint, request explicit approval; stop until granted.
+6. Verify generated frontend adapter/selector, every allowed Add/Undo request pair and excluded choices. For standard candidates run the tested canonical tools/foundation_onboarding_gate.py as specified in tools/NEW_SET_ONBOARDING.md: exact numeric destination, pinned printing eligibility, F09 registration, existing v2 and offline shared validator. Run actual staged resolver/transaction tests. Simulated requests do not prove real writes. Verify production destination plan separately from staging. Prepare rollback checkpoint, request explicit approval; stop until granted.
 7. Controlled promotion: create/copy only new tab, verify actual production read-back; register configuration/router using existing Apps Script deployment and correct API, preserve special cases; promote recognizer release after full regression, check live Render commit; verify all live catalogues and applicable inventory reads (shared explicit ASC, MEP mepPreview, separate DRI); publish minimal frontend changes and cache bump only once dependencies work. No unsafe direct merge.
 8. Live acceptance: verify physical recognition, exact displayed choices, Add then Undo returning exact initial quantity, repeat same transaction ID to confirm duplicate protection, invalid variant rejection, representative existing set regression. Record exact coverage, not blanket claims. Check actual Pages/client release. If failing, stop and use rollback as appropriate.
 9. Update this master source with date, set status, counts, tab gid/title, current commits/deploy/version, validation links, exceptions, open follow-up. Historical artifacts remain archived; no new parallel master notes.
@@ -94,18 +94,13 @@ DEFER: on-device recognition, vector DB, database migration, paid services, chan
 REJECT: direct restricted TCGplayer/Cardmarket API access without authorization, OCR-only replacement, automatic unreviewed production merges, rarity-only variant assumptions, forcing special sets into standard schema.
 Keep current SIFT until evidence supports improvement. Cold-start historical ~22 s; warm ~0.5–1.1 s (historical, not current benchmark).
 
-## 7. Open work, ranked by impact (not an active deployment plan)
-P1 — protect data and future releases:
-- Rename-resistant numeric sheet-ID resolution and central destination registry; use numeric gid+workbook+header/card identity checks. Current v17 mapping works; historical old names remain in 9 manifests (ASC, MEP, 7 standard sets), some direct legacy maintenance functions may still use old names. Fix through separate controlled review, not blind rename. Verify exact mappings for all writes.
-- Extend live validator coverage to separate DRI deployment and all relevant existing read/write paths; DLR and MEP live duplicate replay remain unverified. ASC legacy blank route retired, dashboard migrated, obsolete scanner file and old production inventory tab removed in v19; full untested maintenance dependency coverage remains a residual limitation. Cross-tab/crash recovery, journal scalability and no-key authorization risk remain open. User rejects device key; evaluate compatible safeguards without introducing it. Do not claim idempotency is authentication.
-- Preserve actual Apps Script v16 rollback source snapshot and v17 release source/deployment details; user-provided scripts/screenshots + live read/write evidence, not independently exported complete deployed source.
-P2 — consistency and scalability:
-- Reconcile stale manifests/configs and variant-key aliases without changing stable identities. Update machine-readable baseline for all 11; older validator baseline may still be 5-set historical scope; verify before using as global gate.
-- Selective/incremental recognition builds rather than rebuilding every set each deployment; protect one active library and existing free hosting.
-- Verify distinct special printings vs generic Other, deferred printings, MEP future additions and prior per-card variant enforcement; controlled audits only.
-- GitHub Actions deprecated Node20 actions; update and test separately.
-P3 — later: pricing utility consolidation, cold-start profiling, benchmark hybrid recognition / on-device feasibility; no paid services or architecture rewrite.
-No confirmed current critical outage; current user accepted operational release does not certify every card or transaction path. No new set actively in progress as of this checkpoint.
+## 7. Current follow-up scope — after accepted V20/v31 shared release
+
+- Next dedicated workstream: Scarlet & Violet, with DRI kept active and unchanged until its approved rebuild. Its separate source, access, live writes, multi-block destinations and independently tracked special-printing quantities require review. F06–F08 are not implemented.
+- Retain accepted shared numeric resolver, per-card write authority, transaction protection, read-only validator, tested standard onboarding companion and exact release/rollback evidence. Do not restart the shared foundation audit or repeat the ten accepted physical round-trips.
+- Residual limits: full deployed V19 byte equivalence was not independently exported; retain V19 and reproducible private rollback inputs. Shared route physical replay/conflict/repeat-Undo/excluded-printing cases were validated in staging rather than exhaustively live. Original interrupted client acknowledgement cause remains unverified; v31 resolves the exact known incident only, not arbitrary ambiguous transactions. Journal 20,000 cap/full-history read and anonymous deployer-authorized access remain documented limitations, not new workstreams. MEP custom and untested legacy maintenance/title dependencies remain.
+- Retain full free Render builds (observed 394s V19, ~329s V20); selective build deferred without persistence or peak-resource proof. No paid services, device key, new archiving or architecture redesign. Existing NSO v2 plus tested v3 companion required for standard candidates; first new-set end-to-end v3 run remains a future-set gate.
+- No current confirmed shared outage; no new set currently in progress.
 
 ## 7A. Pre-Expansion Foundation Upgrade — tracked checklist
 
@@ -123,6 +118,24 @@ Created 7 December 2026 at user's request. Each item is individually tracked; un
 - [ ] F12 — GitHub Actions dependency maintenance: verify compatible versions and successful isolated CI.
 - [ ] F13 — Onboarding v3: integrate accepted foundations, regression suite, documentation and closure checklist into reusable tooling; retain special printing gates as requirements for the deferred Scarlet & Violet implementation, not as completed capabilities; do not label proposal implemented.
 - [ ] F14 — Controlled release, only with explicit approval: exact allowlisted changes, complete existing-set regression, preserve all quantities/history, live acceptance, rollback readiness, and current master update/read-back.
+
+### Shared-scope disposition — 9 December 2026
+
+The historical global checkboxes above include DRI, multi-block and future special-layout requirements. Do not interpret them as a mandate to restart accepted shared work. Current shared disposition:
+
+| Gate | Shared-scope disposition |
+|---|---|
+| F01 | Accepted shared audit and rollback checkpoint; DRI read/write access deferred |
+| F02 | Reproducible reconciled source inputs and retained V19 rollback; exact independently exported deployed bytes and DRI source remain open |
+| F03/F04 | Accepted shared registry and numeric resolution in actual V20; future block/custom maintenance coverage separate |
+| F05 | Accepted title-only manifest reconciliation and standard alias tests; special maintenance residuals recorded |
+| F09 | Accepted staged protection tests and 10/10 representative physical round-trips; no claim of all live negative/replay/crash cases; no-key risk retained |
+| F10 | Accepted shared live reads, 11 public projections and offline validator; DRI inventory route deferred |
+| F11 | Full-build timings recorded; retain current free full build, selective rebuild explicitly deferred for lack of reliable persistence/peak measurements |
+| F12 | Dependency updates promoted, isolated compatibility and combined regression passed; no claim that every historical workflow was separately executed |
+| F13 | Standard companion implemented and tested; existing v2 generator retained; new-block and special-layout onboarding requires dedicated review |
+| F14 | Approved shared V20/v31 release and representative acceptance, current production verified, quantities and history preserved; exact incident recovery limitation retained |
+| F06–F08 | Deferred to dedicated Scarlet & Violet workstream |
 
 ### Mega Evolution-first implementation scope — 7 December 2026
 
@@ -575,3 +588,12 @@ User reports scanner looks to be working after v31 correction. Live workbook jou
 ### All ten shared set round-trips accepted — 9 December 2026
 
 User confirmed the last three physical checks complete. Live readback of ME Transactions shows 16/16 committed records: eight standard sets each have a linked Add/Undo pair; Pitch Black pbl-001 normal F13 0→1→0 at 09:18:38.680/09:18:47.543 UTC, 30th Classic Collection 30cc-001 holo H13 0→1→0 at 09:19:29.336/09:19:36.807 UTC. MEP ledger historical prefix unchanged; exactly two appended records for mep-001:prerelease-holo, row 13 column 10, delta +1 and -1 linked to original Add. Full tested quantity ranges of PBL, 30CC and MEP match pre-release backup. Previously accepted seven checks remain valid. All 10 shared inventory sets (1429 identities) pass representative phone Add/Undo; all 11 public catalogue projections (1673 identities) passed earlier. No further physical round-trips required for those accepted tests. No inventory edits by assistant. This is representative round-trip acceptance, not live proof of every printing, duplicate replay, conflict, concurrent/crash scenarios or DRI writes. Original acknowledgement interruption cause remains unknown; exact incident recovery succeeded, general recovery remains a limitation. F13 reusable onboarding consolidation and scoped closure record follow; do not reopen successful tests or introduce new runtime work.
+
+
+### Shared foundation release closure and onboarding companion — 9 December 2026
+
+All ten shared representative Add/Undo tests accepted as recorded above: 16 committed standard journal records, 2 ASC and 2 MEP test records; tested quantities restored. Rechecked exact current frontend and recognizer main comparisons (identical to fa2bb12029f471e44f0608a03b652e4272b599cf and 1d24f7d2893f0ac7063a2a3ec5c5936fdbb07852), Pages run 48267588168 SUCCESS, Render dep-dccg2o142hec73efovo0 live. Apps Script V20 deployment retained per existing screenshot/route evidence and current verified journal behavior. No further runtime, spreadsheet or inventory changes.
+
+F13 standard companion implemented on isolated staging/foundation-onboarding-v3 at d2a2e751aec4e07cde4ec0a6d06f2908b51cef07, CI run 48270726660 SUCCESS: 10/10 tests using actual reviewed DLR catalogue with synthetic registry/readback and mocked wrapper subprocess outcomes, offline 11 packages/1673 identities PASS. Tested companion and test sources copied byte-for-byte to canonical branch, blobs 2338add96ad12b88bd7a0f41563be0373da6c73f and 6ce90ee4f4e6d4176bb02139ee4c3e14ad3d4a33. Mandatory workflow documentation updated, commit a95a8e288edcc37cab69594232525f4107a7fb3c; read-back verified. The companion checks standard candidate numeric destination/layout, pinned reviewed catalogue blob/masks, F09 registration and router presence, then runs v2 and F10 offline gates. Native/staged transaction tests, actual production destination validation, approval, live regression and closure checklist remain required. Not a new general-purpose generator or evidence of a completed new-set v3 deployment. No runtime main modification, no extra hosting. Canonical document and tooling now ready for the next dedicated set/block conversation.
+
+Decision: close the accepted shared operational release without opening additional runtime projects. Preserve global unchecked items where broader mandatory requirements remain outstanding, particularly DRI/multi-block and special printing implementation, independent deployed-source provenance and exhaustive live negative/replay/recovery evidence. Do not misrepresent these as completed. Carry limitations forward in the next relevant workstream, not by reopening accepted tests. Next task is dedicated Scarlet & Violet planning/onboarding, with DRI unchanged until specifically approved. All services remain free and no device key introduced.
