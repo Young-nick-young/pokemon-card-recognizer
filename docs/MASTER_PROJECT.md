@@ -102,6 +102,32 @@ Keep current SIFT until evidence supports improvement. Cold-start historical ~22
 - Full free Render builds retained; selective rebuild deferred for lack of persistence/peak-resource evidence. No paid services or device key. Existing v2 generation and accepted v3 companion mandatory, first new-set end-to-end v3 demonstration remains a future-set gate.
 - No confirmed shared outage or new set in progress. Global checklist below includes deferred/unverified scope; its unchecked items are not all complete.
 
+## 7B. Universal Multi-Block Architecture — Phase 1 & 2 (opened 10 December 2026)
+
+User's dedicated Phase 1/2 instruction supersedes the next-workstream ordering in section 7: finish Mega Evolution legacy cleanup and universal architecture before production Scarlet & Violet onboarding. Preserve DRI unchanged. No production promotion approved. Accepted V21/v33 shared release remains in force.
+
+Status legend: VERIFIED = evidence complete for the stated narrow item; PENDING = not completed; BLOCKED = prerequisite/access unavailable. No implied deferrals or acceptance.
+
+| Gate | Requirement | Status / evidence |
+|---|---|---|
+| P1-00 | Fetch canonical baseline; check production source and infrastructure | VERIFIED source/main refs identical to accepted frontend 0add3f01 and recognizer 1d24f7d2; native Mega metadata 15 tabs and all 10 active gids match; Render free/main auto-deploy unchanged. V21 native deployment evidence retained; independent Google source unavailable. |
+| P1-01 | Comprehensive function/file/dependency audit incl formulas, menus, triggers, properties, pricing and external calls | PENDING; actual pinned source review started. Exact deployed Google export and trigger inventory not yet accessible. |
+| P1-02 | Consolidate Apps Script config, inventory/routing, pricing and logical modules; preserve ASC/MEP exceptions and transaction contract | PENDING |
+| P1-03 | Archive verified obsolete production tests, historical functions/comments and redundant dependencies | PENDING; do not remove based solely on name or static search. |
+| P1-04 | Frontend configuration-driven routing, request and inventory cleanup; retain UI, DRI, recovery and card-specific choices | PENDING |
+| P1-05 | Recognizer/onboarding audit and safe simplification; preserve engine/library behavior | PENDING |
+| P1-06 | Isolated 10-set identity/printing/inventory/history/pricing/dashboard regression, all shared recognition regression, Add/Undo/replay/recovery and browser startup | PENDING |
+| P1-07 | Archive and reproducible rollback, Phase 1 acceptance gate before Phase 2 | PENDING |
+| P2-01 | Canonical modular block Apps Script template and deterministic generator | PENDING, gated on P1-07 |
+| P2-02 | Multi-block registry with workbook/gid/route/capability/identity/price/journal configuration and cross-block fail-closed isolation | PENDING |
+| P2-03 | Arbitrary independently verified printing columns, labels, dropdowns, pricing; no generic merging or rarity inference | PENDING |
+| P2-04 | Extend existing NSO v3 for block/set generation, validation, integration, rollback and closure | PENDING |
+| P2-05 | Journal retention/dedup, crash/multi-tab/ambiguous response, free hosting and resource limits, configuration drift and reproducible backup assessment | PENDING |
+| P2-06 | Isolated representative new-block/set generation, native workbook and Apps Script separation, wrong-block rejection, complete existing regression, actual browser/recovery and rollback | PENDING |
+| P2-07 | Explicit production approval, controlled promotion and physical acceptance, verify inventory/history/rollback, compare all requirements and update canonical master | PENDING |
+
+Initial audit: V21 reconstructed source archive private archive/mega-appsscript-v21 remains rollback basis (not independent deployed byte export). ScannerAPI.gs duplicates standard configuration already held by InventoryDestinations.gs; stale V17 comments and duplicated callback validation are candidates. SchemaV1Inventory.gs has a historical cache-key helper requiring reference check. ASC and MEP retain separate journals, eligibility, price/source and special layout semantics; MEP title-based lookups and old initialization/key maintenance require dependency/trigger review before any changes. Frontend defines loadSheetData twice (inventory.js and later schema-v1-inventory-loader.js), duplicates endpoint registration, and has set-name-specific F09/ASC/MEP branches. Recognizer main.py repeats set registrations, aliases, status and package routes despite config-driven build list. Preserve public contracts and DRI defaults; no blind deletion. No production modification or new set begun.
+
 ## 7A. Pre-Expansion Foundation Upgrade — tracked checklist
 
 Created 7 December 2026 at user's request. Each item is individually tracked; unchecked means not accepted as completed, not necessarily that no prior work exists. Plan/audit/staging only until explicit production approval. This checklist is maintained in this same canonical document; each check requires evidence, date, accepted commit/deployment where applicable, and remaining exceptions. Keep all 11 operational sets, 1,673 catalogue identities, quantities, existing transaction history and free infrastructure. Do not use a device key. No set onboarding is started by this checklist.
