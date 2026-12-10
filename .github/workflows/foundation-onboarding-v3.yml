@@ -1,7 +1,7 @@
-name: Foundation onboarding companion gate
+name: V21 onboarding companion gate
 on:
   push:
-    branches: [staging/foundation-onboarding-v3]
+    branches: [staging/foundation-onboarding-v21]
 permissions:
   contents: read
 jobs:
