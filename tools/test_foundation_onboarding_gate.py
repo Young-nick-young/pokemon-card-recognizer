@@ -34,9 +34,9 @@ class GateTest(unittest.TestCase):
 
     def write_sources(self):
         (self.apps/"InventoryDestinations.gs").write_text("const FOUNDATION_V19_REGISTRY = "+json.dumps(self.registry)+";")
-        (self.apps/"InventoryTransactions.gs").write_text("const F10_ELIGIBILITY = Object.freeze(Object.fromEntries(Object.entries("+json.dumps(self.authority)+")));")
-        (self.apps/"ScannerAPI.gs").write_text('const registry = {"delta-reign": true};')
-        (self.front/"js/inventory.js").write_text('function usesF09InventoryProtocol(setId){return ["delta-reign"].includes(setId);}')
+        (self.apps/"InventoryTransactions.gs").write_text("const F10_ELIGIBILITY = Object.freeze(Object.fromEntries(Object.entries("+json.dumps(self.authority)+"))); function inventoryTxStatus_(config,params){return \"f09-status-v1\";}")
+        (self.apps/"ScannerAPI.gs").write_text('const registry = {"delta-reign": true}; if (api === "transactionStatus") return inventoryTxStatus_(config,params);')
+        (self.front/"js/inventory.js").write_text('function usesF09InventoryProtocol(setId){return ["delta-reign"].includes(setId);} function matchesF09Receipt(p,r){} sendQuantityRequest(p.target,p.delta,p.tx,p.endpoint,"transactionStatus"); sendQuantityRequest(p.target,p.delta,p.tx,p.endpoint,"changeQuantity");')
 
     def check(self):
         return check_foundation(ROOT,self.front,self.apps,self.snapshot,self.sid)
@@ -81,6 +81,16 @@ class GateTest(unittest.TestCase):
     def test_missing_f09(self):
         (self.front/"js/inventory.js").write_text('function usesF09InventoryProtocol(setId){return ["other"].includes(setId);}')
         with self.assertRaisesRegex(ValueError,"F09"):
+            self.check()
+
+    def test_missing_recovery_backend(self):
+        (self.apps/"ScannerAPI.gs").write_text('const registry = {"delta-reign": true};')
+        with self.assertRaisesRegex(ValueError,"status route"):
+            self.check()
+
+    def test_missing_recovery_client(self):
+        (self.front/"js/inventory.js").write_text('function usesF09InventoryProtocol(setId){return ["delta-reign"].includes(setId);}')
+        with self.assertRaisesRegex(ValueError,"recovery client"):
             self.check()
 
     def test_non_live_snapshot(self):
