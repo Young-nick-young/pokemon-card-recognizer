@@ -85,7 +85,17 @@ def check_foundation(root, frontend, apps, snapshot, sid):
     ui = (frontend / "js/inventory.js").read_text(encoding="utf-8")
     protocol = re.search(r"function usesF09InventoryProtocol\(setId\)\s*\{\s*return\s*(\[[^\]]*\])\.includes\(setId\)", ui, re.S)
     require(protocol is not None and sid in json.loads(protocol.group(1)), "F09 client registration missing")
-    require(('"' + sid + '"') in (apps / "ScannerAPI.gs").read_text(encoding="utf-8"), "Router registration missing")
+    router = (apps / "ScannerAPI.gs").read_text(encoding="utf-8")
+    require(('"' + sid + '"') in router, "Router registration missing")
+    # Presence checks are structural only; the actual staged recovery suite
+    # must also exercise the new set's configuration before release.
+    require('if (api === "transactionStatus") return inventoryTxStatus_(config,params);' in router and
+            'function inventoryTxStatus_(config,params)' in source and
+            "f09-status-v1" in source, "Read-only transaction status route missing")
+    require("function matchesF09Receipt(p,r)" in ui and
+            'sendQuantityRequest(p.target,p.delta,p.tx,p.endpoint,"transactionStatus")' in ui and
+            'sendQuantityRequest(p.target,p.delta,p.tx,p.endpoint,"changeQuantity")' in ui,
+            "General same-ID recovery client missing")
     return count
 
 
