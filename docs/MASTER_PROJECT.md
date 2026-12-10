@@ -1,6 +1,6 @@
 # Pokémon Inventory Scanner — Master Project / Source of Truth
 
-**Current live checkpoint:** 10 December 2026 (Bahrain). **Status:** V21 Apps Script and v33 frontend deployed, live read/replay and actual published browser recovery validated; one targeted phone Add/Undo acceptance pending. Prior V20/v31 accepted all ten shared sets; do not repeat their accepted tests. 1,429 shared identities; 1,673 total including unchanged DRI. Updated F13 companion and browser validation requirements tested/staged, adopt after device acceptance. Residual limits below.
+**Accepted checkpoint:** 10 December 2026 (Bahrain). **Status:** Mega Evolution shared recovery release V21 Apps Script / v33 frontend accepted: all ten earlier representative phone tests retained, final targeted device Add/Undo verified, 10 live inventory routes and 8 status routes, live replay/conflict rejection, actual published browser recovery, inventory parity and rollback backup verified. 1,429 shared identities; 1,673 total including unchanged separate DRI. Updated standard NSO v3 companion and real-browser recovery requirements accepted. Shared release closed; explicit residual limits and global/deferred gates below.
 **Purpose:** one canonical working reference across all project chats. Supersedes historical instructions where they disagree with current accepted production. Preserve historical evidence, not multiple competing baselines.
 
 ## 1. How to use this source
@@ -19,14 +19,14 @@
 ## 2. Production infrastructure — current accepted reference
 | Component | Current checkpoint | Evidence |
 |---|---|---|
-| Frontend | https://young-nick-young.github.io/pokemon-card-scanner/ ; Young-nick-young/pokemon-card-scanner main at 0add3f01a7c0ead23178e5041f23d682c89c6bf8 | Pages run 48467116014 success; published hashes and browser recovery verified; one targeted device round-trip pending |
+| Frontend | https://young-nick-young.github.io/pokemon-card-scanner/ ; Young-nick-young/pokemon-card-scanner main at 0add3f01a7c0ead23178e5041f23d682c89c6bf8 | Pages run 48467116014 success; published hashes and browser recovery verified; targeted device round-trip accepted |
 | PWA cache | tcg-scanner-v33-f09-startup-ready | Published hash verified; real-browser startup/recovery passed |
 | Recognizer | Young-nick-young/pokemon-card-recognizer main at 1d24f7d2893f0ac7063a2a3ec5c5936fdbb07852 | Source/live deploy verified; 11/11 public packages passed |
 | Render | pokemon-card-recognizer, My Workspace, service srv-da9tpa1srm7s73dapk10, free, Oregon, 1 instance, main auto-deploy on commit | Live service config |
 | Render build | pip install -r requirements.txt && python build_schema_v1_libraries.py | Live config; resolves October uncertainty |
 | Render start | uvicorn main:app --host 0.0.0.0 --port $PORT | Live config |
 | Render live | dep-dccg2o142hec73efovo0, above recognizer commit | Live deployment verified; completed 9 Dec 2026 10:26 Bahrain |
-| Shared Apps Script | v21 deployed, existing deployment, 10 Dec 2026 06:37 Bahrain | Native preflight, 10/10 live routes, 8/8 new status lookups, exact historical Add/Undo replay/conflict checks passed; retain v20 rollback |
+| Shared Apps Script | v21 deployed, existing deployment, 10 Dec 2026 06:37 Bahrain | Native preflight, 10/10 live routes, 8/8 new status lookups, exact historical Add/Undo replay/conflict checks and targeted device round-trip passed; retain v20 rollback |
 | DRI Apps Script | separate deployment; current version not independently confirmed (historical v9 superseded/uncertain) | Frontend URL verified |
 | Mega inventory | Pokémon Inventory - Mega Evolution | Live workbook metadata |
 | DRI inventory | Pokémon Card Inventory | Live workbook metadata |
@@ -94,15 +94,13 @@ DEFER: on-device recognition, vector DB, database migration, paid services, chan
 REJECT: direct restricted TCGplayer/Cardmarket API access without authorization, OCR-only replacement, automatic unreviewed production merges, rarity-only variant assumptions, forcing special sets into standard schema.
 Keep current SIFT until evidence supports improvement. Cold-start historical ~22 s; warm ~0.5–1.1 s (historical, not current benchmark).
 
-## 7. Current follow-up scope — after accepted V20/v31 shared release
+## 7. Current follow-up scope — accepted V21/v33 shared release
 
-**10 December follow-up:** User requested completion of residual shared recovery/backup/onboarding priorities before expansion. V21/v32 general recovery and companion update are tested in isolation, pending explicit approval, native preflight, controlled release and targeted acceptance; V20/v31 remains accepted production. See latest staged checkpoint below.
-
-- Next dedicated workstream: Scarlet & Violet, with DRI kept active and unchanged until its approved rebuild. Its separate source, access, live writes, multi-block destinations and independently tracked special-printing quantities require review. F06–F08 are not implemented.
-- Retain accepted shared numeric resolver, per-card write authority, transaction protection, read-only validator, tested standard onboarding companion and exact release/rollback evidence. Do not restart the shared foundation audit or repeat the ten accepted physical round-trips.
-- Residual limits: full deployed V19 byte equivalence was not independently exported; retain V19 and reproducible private rollback inputs. Shared route physical replay/conflict/repeat-Undo/excluded-printing cases were validated in staging rather than exhaustively live. Original interrupted client acknowledgement cause remains unverified; v31 resolves the exact known incident only, not arbitrary ambiguous transactions. Journal 20,000 cap/full-history read and anonymous deployer-authorized access remain documented limitations, not new workstreams. MEP custom and untested legacy maintenance/title dependencies remain.
-- Retain full free Render builds (observed 394s V19, ~329s V20); selective build deferred without persistence or peak-resource proof. No paid services, device key, new archiving or architecture redesign. Existing NSO v2 plus tested v3 companion required for standard candidates; first new-set end-to-end v3 run remains a future-set gate.
-- No current confirmed shared outage; no new set currently in progress.
+- Shared Mega Evolution recovery follow-up completed and accepted. Retain V21/v33 and V20 rollback, accepted numeric resolver, per-card write authority, standard transaction protection/recovery, read-only validator and updated onboarding companion. No outstanding user action for this release; no repeat of accepted tests.
+- Next dedicated workstream: Scarlet & Violet, with DRI unchanged until its approved rebuild. Separate DRI source/route audit and backup, multi-workbook registry, independently tracked special printings and F06–F08 remain required.
+- Residual limits: exact independently exported Google deployed source, full property/trigger backup unavailable; reconstructed V21/V20 source archives verified. General client acknowledgement recovery implemented for eight standard sets; ambiguous server-side PENDING and corrupt journal fail closed, multiple-tab storage atomicity, 20,000 record journal limit and anonymous authorization remain limitations. Not every negative/repeat Undo/printing/concurrency scenario exercised live; tested in isolation, targeted live replay/conflict and device/browser acceptance complete. Do not claim exhaustive live evidence. ASC/MEP custom contracts and legacy maintenance/title dependencies retained.
+- Full free Render builds retained; selective rebuild deferred for lack of persistence/peak-resource evidence. No paid services or device key. Existing v2 generation and accepted v3 companion mandatory, first new-set end-to-end v3 demonstration remains a future-set gate.
+- No confirmed shared outage or new set in progress. Global checklist below includes deferred/unverified scope; its unchecked items are not all complete.
 
 ## 7A. Pre-Expansion Foundation Upgrade — tracked checklist
 
@@ -121,22 +119,22 @@ Created 7 December 2026 at user's request. Each item is individually tracked; un
 - [ ] F13 — Onboarding v3: integrate accepted foundations, regression suite, documentation and closure checklist into reusable tooling; retain special printing gates as requirements for the deferred Scarlet & Violet implementation, not as completed capabilities; do not label proposal implemented.
 - [ ] F14 — Controlled release, only with explicit approval: exact allowlisted changes, complete existing-set regression, preserve all quantities/history, live acceptance, rollback readiness, and current master update/read-back.
 
-### Shared-scope disposition — 9 December 2026
+### Shared-scope disposition — 10 December 2026
 
 The historical global checkboxes above include DRI, multi-block and future special-layout requirements. Do not interpret them as a mandate to restart accepted shared work. Current shared disposition:
 
 | Gate | Shared-scope disposition |
 |---|---|
 | F01 | Accepted shared audit and rollback checkpoint; DRI read/write access deferred |
-| F02 | Reproducible reconciled source inputs and retained V19 rollback; exact independently exported deployed bytes and DRI source remain open |
-| F03/F04 | Accepted shared registry and numeric resolution in actual V20; future block/custom maintenance coverage separate |
+| F02 | Verified reconstructed V21/V20 source archives and retained V20 rollback; exact independently exported deployed bytes, full properties/triggers and DRI source remain open |
+| F03/F04 | Accepted shared registry and numeric resolution retained in V21; future block/custom maintenance coverage separate |
 | F05 | Accepted title-only manifest reconciliation and standard alias tests; special maintenance residuals recorded |
-| F09 | Accepted staged protection tests and 10/10 representative physical round-trips; no claim of all live negative/replay/crash cases; no-key risk retained |
+| F09 | Accepted staged protection, 10 prior representative round-trips plus V21/v33 targeted device test, live exact replay/conflict and browser recovery; ambiguous server-side intent and other limitations retained |
 | F10 | Accepted shared live reads, 11 public projections and offline validator; DRI inventory route deferred |
 | F11 | Full-build timings recorded; retain current free full build, selective rebuild explicitly deferred for lack of reliable persistence/peak measurements |
 | F12 | Dependency updates promoted, isolated compatibility and combined regression passed; no claim that every historical workflow was separately executed |
-| F13 | Standard companion implemented and tested; existing v2 generator retained; new-block and special-layout onboarding requires dedicated review |
-| F14 | Approved shared V20/v31 release and representative acceptance, current production verified, quantities and history preserved; exact incident recovery limitation retained |
+| F13 | Updated standard companion accepted, 12/12 tests; real-browser recovery requirement mandatory; v2 generator retained; first new set/new-block/special-layout gates remain |
+| F14 | Approved V21/v33 release accepted, current production verified, quantities and history preserved, rollback ready; documented limitations retained |
 | F06–F08 | Deferred to dedicated Scarlet & Violet workstream |
 
 ### Mega Evolution-first implementation scope — 7 December 2026
@@ -649,3 +647,10 @@ Added real headless Chromium validation in isolated contexts seeded with exact h
 ### V33 actual published browser acceptance — 10 December 2026
 
 Pages run 48467116014 completed SUCCESS on exact 0add3f01a7c0ead23178e5041f23d682c89c6bf8. Independent private browser run 48467246173 job 148882287629 SUCCESS: both actual public asset hashes equal expected blobs; no candidate substitution; fresh headless Chromium contexts, exact historical 30C committed Undo while DLR selected confirmed and pending removed, unrecorded fixture cancelled and pending retained, one read-only status lookup each, zero mutation requests, zero page errors and unrelated sentinel preserved. Browser defect corrected, no backend change. Post-browser live journal readback exactly 16 committed, 30C H13=0. Prior V20 all ten phone tests retained; no intentional new ambiguous transaction. V21/v33 live validated, scanner may reopen. Remaining genuine user-only gate: open published scanner with cache-busting v33 link, select 30th Celebration card 001 holo, Add 1 then Undo once; report success. No need repeat other nine sets or induce network failure. Verify new linked committed pair and restored quantity, then adopt tested F13 companion (staging/foundation-onboarding-v21 commit ba10489a11bbe74bcd02ca517bcf6cc9c2167ab2) and prepared docs at 442ed194d9db6c00cfc0fc0703aafc98587ce17d, update current checkpoint and closure. V21 source backup retained, exact Google deployed-byte provenance still unavailable. Truly ambiguous server PENDING/cross-tab atomicity/capacity remain fail-closed limitations, DRI and new block deferred. No extra services/device key.
+
+
+### V21/v33 shared recovery final acceptance — 10 December 2026
+
+User confirmed final phone test complete. Independent live journal readback found new linked standard-engine Add/Undo for 30th Classic Collection 30cc-001 holo H13, not originally requested 30th Celebration: Add 0→1 at 03:52:42.476 UTC, Undo 1→0 at 03:52:53.621 UTC, exact original ID linkage, duplicate=false and duplicateProtected=true for both. Accept equivalent targeted shared-engine device test because 30th Celebration exact historical receipt/replay and actual published browser recovery already passed; no repeat requested. All 18 standard records COMMITTED, no pending; all 7958 addressed quantity cells across ten sets equal pre-release backup, ASC and MEP journal historical prefixes intact (16→20 and 2→4). Frontend main identical to 0add3f01a7c0ead23178e5041f23d682c89c6bf8, recognizer main identical to 1d24f7d2893f0ac7063a2a3ec5c5936fdbb07852, Render deployment dep-dccg2o142hec73efovo0 live. V21 deployment screenshot and live checks accepted. No additional production mutation by assistant.
+
+F13 adopted exact tested companion and tests from ba10489a11bbe74bcd02ca517bcf6cc9c2167ab2: canonical blobs 6f4de804ae59ea1715ad7daef6aa4594d20094ac and 6acd9d9c262649f84aae5ecc62009e48d95d23f7 readback identical. Updated mandatory tools/NEW_SET_ONBOARDING.md commit 69489b02f559b94adaee75ddac0b1f9f59f580ab, verified exact text; incorporates accepted V21 status, same-ID recovery and actual browser script-order validation, no new-set end-to-end claim. Run 48464080741 12/12 companion tests and 11/1673 offline pass. Runtime main untouched for documentation. V21 private source archive commit eb9239653e29deff23101cb3c9acff3dc4f50962, backup run 48466029562 and artifact 16364075407; reconstructed, not independent deployed Google export. V20 rollback retained. Shared operational follow-up closed, no further manual work required. Exact Google source provenance and documented crash/cross-tab/capacity limits not completed, future DRI/multi-block/special-printing gates unchanged. Do not mark original global checklist fully complete. Next dedicated Scarlet & Violet workstream; no new set started. Preserve all inventories, free infrastructure and no device key.
