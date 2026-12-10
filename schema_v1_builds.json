@@ -4,67 +4,148 @@
       "setId": "destined-rivals",
       "package": "sets/destined_rivals",
       "expectedRecords": 244,
-      "output": "sets/destined_rivals/card_library.pkl"
+      "output": "sets/destined_rivals/card_library.pkl",
+      "routeOrder": 0,
+      "aliases": [
+        "destined-rivals",
+        "destined_rivals",
+        "dri",
+        "sv10"
+      ]
     },
     {
       "setId": "perfect-order",
       "package": "sets/perfect_order",
       "expectedRecords": 124,
-      "output": "sets/perfect_order/card_library.pkl"
+      "output": "sets/perfect_order/card_library.pkl",
+      "routeOrder": 2,
+      "aliases": [
+        "perfect-order",
+        "perfect_order",
+        "por",
+        "me3"
+      ]
     },
     {
       "setId": "chaos-rising",
       "package": "sets/chaos_rising",
       "expectedRecords": 122,
-      "output": "sets/chaos_rising/card_library.pkl"
+      "output": "sets/chaos_rising/card_library.pkl",
+      "routeOrder": 3,
+      "aliases": [
+        "chaos-rising",
+        "chaos_rising",
+        "cri",
+        "me4",
+        "me04"
+      ]
     },
     {
       "setId": "pitch-black",
       "package": "sets/pitch_black",
       "expectedRecords": 120,
-      "output": "sets/pitch_black/card_library.pkl"
+      "output": "sets/pitch_black/card_library.pkl",
+      "routeOrder": 4,
+      "aliases": [
+        "pitch-black",
+        "pitch_black",
+        "pbl",
+        "me5",
+        "me05"
+      ]
     },
     {
       "setId": "ascended-heroes",
       "package": "sets/ascended_heroes",
       "expectedRecords": 295,
-      "output": "sets/ascended_heroes/card_library.pkl"
+      "output": "sets/ascended_heroes/card_library.pkl",
+      "routeOrder": 1,
+      "aliases": [
+        "ascended-heroes",
+        "ascended_heroes",
+        "asc"
+      ]
     },
     {
       "setId": "30th-celebration",
       "package": "sets/set_30th_celebration",
       "expectedRecords": 161,
-      "output": "sets/set_30th_celebration/card_library.pkl"
+      "output": "sets/set_30th_celebration/card_library.pkl",
+      "routeOrder": 5,
+      "aliases": [
+        "30th-celebration",
+        "30c",
+        "30th_celebration",
+        "me55"
+      ]
     },
     {
       "setId": "mega-evolution",
       "package": "sets/mega_evolution",
       "expectedRecords": 188,
-      "output": "sets/mega_evolution/card_library.pkl"
+      "output": "sets/mega_evolution/card_library.pkl",
+      "routeOrder": 6,
+      "aliases": [
+        "mega-evolution",
+        "mega_evolution",
+        "meg",
+        "me1",
+        "me01"
+      ]
     },
     {
       "setId": "phantasmal-flames",
       "package": "sets/phantasmal_flames",
       "expectedRecords": 130,
-      "output": "sets/phantasmal_flames/card_library.pkl"
+      "output": "sets/phantasmal_flames/card_library.pkl",
+      "routeOrder": 7,
+      "aliases": [
+        "phantasmal-flames",
+        "phantasmal_flames",
+        "pfl",
+        "me2",
+        "me02"
+      ]
     },
     {
       "setId": "30th-c",
       "package": "sets/set_30th_c",
       "expectedRecords": 30,
-      "output": "sets/set_30th_c/card_library.pkl"
+      "output": "sets/set_30th_c/card_library.pkl",
+      "routeOrder": 8,
+      "aliases": [
+        "30th-c",
+        "30th_c",
+        "30cc",
+        "me55c",
+        "30th-classic-collection"
+      ]
     },
     {
       "setId": "mega-evolution-promos",
       "package": "sets/mega_evolution_promos",
       "expectedRecords": 118,
-      "output": "sets/mega_evolution_promos/card_library.pkl"
+      "output": "sets/mega_evolution_promos/card_library.pkl",
+      "routeOrder": 9,
+      "aliases": [
+        "mega-evolution-promos",
+        "mega_evolution_promos",
+        "mep"
+      ]
     },
     {
       "setId": "delta-reign",
       "package": "sets/delta_reign",
       "expectedRecords": 141,
-      "output": "sets/delta_reign/card_library.pkl"
+      "output": "sets/delta_reign/card_library.pkl",
+      "routeOrder": 10,
+      "aliases": [
+        "delta-reign",
+        "me06",
+        "me6",
+        "dlr",
+        "delta_reign"
+      ]
     }
   ]
 }

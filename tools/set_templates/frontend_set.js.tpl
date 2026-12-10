@@ -1,5 +1,6 @@
 const {js_constant} = Object.freeze({{
   id: {set_id_json},
+  inventoryProtocol: "f09",
   name: {display_name_json},
   setCode: {display_code_json},
   series: {series_json},

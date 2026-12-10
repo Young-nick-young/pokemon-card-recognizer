@@ -156,31 +156,23 @@ def register_build(root,c,p):
     path=root/"schema_v1_builds.json"; data=json.loads(path.read_text(encoding="utf-8")); entries=data.get("sets")
     if not isinstance(entries,list): raise ScaffoldError("schema_v1_builds.json has no sets array.")
     if any(isinstance(v,dict) and v.get("setId")==c["set_id"] for v in entries): raise ScaffoldError("Build registry already contains "+c["set_id"]+".")
-    entries.append({"setId":c["set_id"],"package":"sets/"+p,"expectedRecords":c["expected_cards"],"output":"sets/"+p+"/card_library.pkl"}); path.write_text(json.dumps(data,indent=2)+"\n",encoding="utf-8")
+    aliases=list(dict.fromkeys([c["set_id"]]+c["aliases"]))
+    used={a for e in entries for a in e["aliases"]}
+    if used.intersection(aliases): raise ScaffoldError("Routing alias collision.")
+    orders=[e["routeOrder"] for e in entries]
+    if set(orders)!=set(range(len(entries))): raise ScaffoldError("Invalid routing order.")
+    entries.append({"setId":c["set_id"],"package":"sets/"+p,"expectedRecords":c["expected_cards"],"output":"sets/"+p+"/card_library.pkl","routeOrder":len(entries),"aliases":aliases}); path.write_text(json.dumps(data,indent=2)+"\n",encoding="utf-8")
 
 def register_frontend(frontend_root,c):
     path=frontend_root/"index.html"; marker='<script src="./js/set-selector.js"></script>'; addition='<script src="./js/sets/'+c["set_id"]+'.js"></script>\n'; replace_once(path,marker,addition+marker)
 
 def register_router(root,c,p):
-    path=root/"main.py"; text=path.read_text(encoding="utf-8"); module=p; symbol="build_"+p+"_public_package"
-    recognizer_import="from sets."+p+" import recognizer as "+module+"\n"; package_import="from sets."+p+".public_package import (\n    build_public_package as "+symbol+"\n)\n"
-    anchor="\n\n# =========================================================\n# SCHEMA V1 SHADOW LOAD"
-    if text.count(anchor)!=1: raise ScaffoldError("main.py import anchor changed; refusing router edit.")
-    text=text.replace(anchor,"\n"+recognizer_import+package_import+anchor,1)
-    anchor="\n}\n\n\nSET_ALIASES = {"
-    if text.count(anchor)!=1: raise ScaffoldError("main.py RECOGNIZERS anchor changed; refusing router edit.")
-    text=text.replace(anchor,',\n    '+json.dumps(c["set_id"])+': '+module+anchor,1)
-    anchor="\n}\n\n\nactive_set_id = None"
-    if text.count(anchor)!=1: raise ScaffoldError("main.py SET_ALIASES anchor changed; refusing router edit.")
-    lines=["    "+json.dumps(a)+": "+json.dumps(c["set_id"]) for a in dict.fromkeys([c["set_id"]]+c["aliases"])]
-    text=text.replace(anchor,",\n"+",\n".join(lines)+anchor,1)
-    root_anchor="\n        }\n    }\n\n\n# =========================================================\n# PUBLIC SET PACKAGE"
-    if text.count(root_anchor)!=1: raise ScaffoldError("main.py root-status anchor changed; refusing router edit.")
-    text=text.replace(root_anchor,",\n\n            "+json.dumps(c["set_id"])+":\n                "+module+".get_status()"+root_anchor,1)
-    route_anchor="\n\n# =========================================================\n# SET STATUS"
-    if text.count(route_anchor)!=1: raise ScaffoldError("main.py package-route anchor changed; refusing router edit.")
-    route="\n\n@app.get("+json.dumps("/api/v1/sets/"+c["set_id"]+"/package")+")\ndef "+p+"_public_package():\n    try:\n        return "+symbol+"()\n    except Exception as error:\n        print("+json.dumps(c["display_name"]+" public package unavailable:")+", error)\n        raise HTTPException(status_code=503, detail={\"error\": \"Public set package unavailable\", \"set\": "+json.dumps(c["set_id"])+"}) from error\n"
-    path.write_text(text.replace(route_anchor,route+route_anchor,1),encoding="utf-8")
+    # Runtime router consumes the build registry; no executable code edits.
+    registry=json.loads((root/"schema_v1_builds.json").read_text(encoding="utf-8"))["sets"]
+    entries=[e for e in registry if e["setId"]==c["set_id"]]
+    if len(entries)!=1 or entries[0]["package"]!="sets/"+p or set(entries[0]["aliases"])!=set([c["set_id"]]+c["aliases"]):
+        raise ScaffoldError("Configuration-driven router registration mismatch.")
+
 
 def generate(definition_path, recognizer_root=ROOT, frontend_root=None, apps_script_root=None, candidate_output_root=None, variant_evidence_path=None):
     definition_path=Path(definition_path).resolve(); recognizer_root=Path(recognizer_root).resolve()

@@ -11,8 +11,9 @@ const pkg = JSON.parse(fs.readFileSync(packageFile, "utf8"));
 const adapterAPI = require(path.resolve(frontend,"js/schema-v1-adapter.js"));
 const requests = require(path.resolve(frontend,"js/inventory-request.js"));
 let config, registrations = 0;
-new Function("SetRegistry","RECOGNIZER_URL",read("js/sets/"+pkg.setId+".js"))(
-  {register: value => {config=value; registrations++;}}, "https://candidate.invalid"
+const sharedUrl = new Function("localStorage","window",read("js/config.js")+"\nreturn typeof MEGA_INVENTORY_SCRIPT_URL === 'undefined' ? undefined : MEGA_INVENTORY_SCRIPT_URL;")({getItem:()=>null},{});
+new Function("SetRegistry","RECOGNIZER_URL","MEGA_INVENTORY_SCRIPT_URL",read("js/sets/"+pkg.setId+".js"))(
+  {register: value => {config=value; registrations++;}}, "https://candidate.invalid", sharedUrl
 );
 assert.equal(registrations,1);
 assert.equal(config.id,pkg.setId);

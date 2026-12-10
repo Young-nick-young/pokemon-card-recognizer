@@ -194,12 +194,18 @@ def check_frontend(frontend_root,set_id,manifest,report):
     report.passed("frontend index includes set config exactly once") if n==1 else report.failed("frontend index must include set config exactly once; found "+str(n))
 
 def check_router(root,set_id,p_name,manifest,report):
-    try: text=(root/"main.py").read_text(encoding="utf-8")
-    except OSError as e: report.failed("recognizer router unreadable: "+str(e)); return
-    checks=["from sets."+p_name+" import recognizer as "+p_name,json.dumps(set_id)+": "+p_name,"from sets."+p_name+".public_package import (",'@app.get("/api/v1/sets/'+set_id+'/package")']
-    report.failed("recognizer/router registration missing") if any(n not in text for n in checks) else report.passed("recognizer and public-package routing registered")
-    aliases=[set_id]+list(manifest.get("aliases") or []); missing=[a for a in aliases if json.dumps(a)+": "+json.dumps(set_id) not in text]
-    report.failed("recognizer/router aliases missing: "+", ".join(missing)) if missing else report.passed("recognizer aliases resolve to canonical set ID")
+    try:
+        module=_import_module(root,"recognizer_registry")
+        entries, aliases=module.load_routing_registry(root)
+        matches=[e for e in entries if e["setId"]==set_id]
+        if len(matches)!=1 or matches[0]["package"]!="sets/"+p_name:
+            raise ValueError("recognizer package registration mismatch")
+        if any(aliases.get(a)!=set_id for a in [set_id]+list(manifest.get("aliases") or [])):
+            raise ValueError("recognizer aliases missing")
+        report.passed("configuration-driven recognizer and aliases registered")
+    except Exception as e:
+        report.failed("recognizer/router registration: "+str(e))
+
 
 def check_public_package(root,set_id,p_name,manifest,report):
     try: package=_import_module(root,"sets."+p_name+".public_package").build_public_package()

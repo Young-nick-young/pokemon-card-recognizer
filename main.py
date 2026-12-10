@@ -6,56 +6,17 @@ import numpy as np
 import gc
 from pathlib import Path
 
-from sets.destined_rivals import recognizer as destined_rivals
-from sets.ascended_heroes import recognizer as ascended_heroes
-from sets.perfect_order import recognizer as perfect_order
-from sets.destined_rivals.public_package import (
-    build_public_package as build_destined_rivals_public_package
-)
-from sets.perfect_order.public_package import (
-    build_public_package as build_perfect_order_public_package
-)
-from sets.ascended_heroes.public_package import (
-    build_public_package as build_ascended_heroes_public_package
-)
+from importlib import import_module
+from recognizer_registry import load_routing_registry
 
-from sets.chaos_rising import recognizer as chaos_rising
-from sets.chaos_rising.public_package import (
-    build_public_package as build_chaos_rising_public_package
-)
-from sets.pitch_black import recognizer as pitch_black
-from sets.pitch_black.public_package import (
-    build_public_package as build_pitch_black_public_package
-)
-
-from sets.set_30th_celebration import recognizer as set_30th_celebration
-from sets.set_30th_celebration.public_package import (
-    build_public_package as build_set_30th_celebration_public_package
-)
-
-from sets.mega_evolution import recognizer as mega_evolution
-from sets.mega_evolution.public_package import (
-    build_public_package as build_mega_evolution_public_package
-)
-
-from sets.phantasmal_flames import recognizer as phantasmal_flames
-from sets.phantasmal_flames.public_package import (
-    build_public_package as build_phantasmal_flames_public_package
-)
-
-from sets.set_30th_c import recognizer as set_30th_c
-from sets.set_30th_c.public_package import (
-    build_public_package as build_set_30th_c_public_package
-)
-from sets.mega_evolution_promos import recognizer as mega_evolution_promos
-from sets.mega_evolution_promos.public_package import (
-    build_public_package as build_mega_evolution_promos_public_package
-)
-
-from sets.delta_reign import recognizer as delta_reign
-from sets.delta_reign.public_package import (
-    build_public_package as build_delta_reign_public_package
-)
+ROUTING_ENTRIES, SET_ALIASES = load_routing_registry(Path(__file__).resolve().parent)
+RECOGNIZERS = {}
+PUBLIC_PACKAGES = {}
+for entry in ROUTING_ENTRIES:
+    module = entry["package"].replace("/", ".")
+    sid = entry["setId"]
+    RECOGNIZERS[sid] = import_module(module + ".recognizer")
+    PUBLIC_PACKAGES[sid] = import_module(module + ".public_package").build_public_package
 
 
 # =========================================================
@@ -111,77 +72,6 @@ app.add_middleware(
 # =========================================================
 # SET ROUTER
 # =========================================================
-
-RECOGNIZERS = {
-    "destined-rivals": destined_rivals,
-    "ascended-heroes": ascended_heroes,
-    "perfect-order": perfect_order,
-    "chaos-rising": chaos_rising,
-    "pitch-black": pitch_black,
-    "30th-celebration": set_30th_celebration,
-    "mega-evolution": mega_evolution,
-    "phantasmal-flames": phantasmal_flames,
-    "30th-c": set_30th_c,
-    "mega-evolution-promos": mega_evolution_promos,
-    "delta-reign": delta_reign
-}
-
-
-SET_ALIASES = {
-    "destined-rivals": "destined-rivals",
-    "destined_rivals": "destined-rivals",
-    "dri": "destined-rivals",
-    "sv10": "destined-rivals",
-
-    "ascended-heroes": "ascended-heroes",
-    "ascended_heroes": "ascended-heroes",
-    "asc": "ascended-heroes",
-
-    "perfect-order": "perfect-order",
-    "perfect_order": "perfect-order",
-    "por": "perfect-order",
-    "me3": "perfect-order",
-    "chaos-rising": "chaos-rising",
-    "chaos_rising": "chaos-rising",
-    "cri": "chaos-rising",
-    "me4": "chaos-rising",
-    "me04": "chaos-rising",
-    "pitch-black": "pitch-black",
-    "pitch_black": "pitch-black",
-    "pbl": "pitch-black",
-    "me5": "pitch-black",
-    "me05": "pitch-black",
-    "30th-celebration": "30th-celebration",
-    "30c": "30th-celebration",
-    "30th_celebration": "30th-celebration",
-    "me55": "30th-celebration",
-
-    "mega-evolution": "mega-evolution",
-    "mega_evolution": "mega-evolution",
-    "meg": "mega-evolution",
-    "me1": "mega-evolution",
-    "me01": "mega-evolution",
-
-    "phantasmal-flames": "phantasmal-flames",
-    "phantasmal_flames": "phantasmal-flames",
-    "pfl": "phantasmal-flames",
-    "me2": "phantasmal-flames",
-    "me02": "phantasmal-flames",
-    "30th-c": "30th-c",
-    "30th_c": "30th-c",
-    "30cc": "30th-c",
-    "me55c": "30th-c",
-    "30th-classic-collection": "30th-c",
-    "mega-evolution-promos": "mega-evolution-promos",
-    "mega_evolution_promos": "mega-evolution-promos",
-    "mep": "mega-evolution-promos",
-    "delta-reign": "delta-reign",
-    "me06": "delta-reign",
-    "me6": "delta-reign",
-    "dlr": "delta-reign",
-    "delta_reign": "delta-reign"
-}
-
 
 active_set_id = None
 
@@ -396,39 +286,7 @@ def root():
         "version": "7.0",
         "architecture": "multi-set isolated",
         "active_set": active_set_id,
-        "sets": {
-            "destined-rivals":
-                destined_rivals.get_status(),
-
-            "ascended-heroes":
-                ascended_heroes.get_status(),
-
-            "perfect-order":
-                perfect_order.get_status(),
-
-            "chaos-rising":
-                chaos_rising.get_status(),
-
-            "pitch-black":
-                pitch_black.get_status(),
-
-            "30th-celebration":
-                set_30th_celebration.get_status(),
-
-            "mega-evolution":
-                mega_evolution.get_status(),
-
-            "phantasmal-flames":
-                phantasmal_flames.get_status(),
-
-            "30th-c":
-                set_30th_c.get_status(),
-            "mega-evolution-promos":
-                mega_evolution_promos.get_status(),
-
-            "delta-reign":
-                delta_reign.get_status()
-        }
+        "sets": {sid: recognizer.get_status() for sid, recognizer in RECOGNIZERS.items()}
     }
 
 
@@ -436,129 +294,26 @@ def root():
 # PUBLIC SET PACKAGE
 # =========================================================
 
-@app.get("/api/v1/sets/destined-rivals/package")
-def destined_rivals_public_package():
+def make_public_package_endpoint(set_id, builder, name):
+    def endpoint():
+        try:
+            return builder()
+        except Exception as error:
+            print(set_id + " public package unavailable:", error)
+            raise HTTPException(status_code=503, detail={
+                "error": "Public set package unavailable", "set": set_id
+            }) from error
+    endpoint.__name__ = name
+    return endpoint
 
-    try:
-
-        return build_destined_rivals_public_package()
-
-    except Exception as error:
-
-        print(
-            "Destined Rivals public package unavailable:",
-            error
-        )
-
-        raise HTTPException(
-            status_code=503,
-            detail={
-                "error": "Public set package unavailable",
-                "set": "destined-rivals"
-            }
-        ) from error
-
-
-@app.get("/api/v1/sets/ascended-heroes/package")
-def ascended_heroes_public_package():
-    try:
-        return build_ascended_heroes_public_package()
-    except Exception as error:
-        print("Ascended Heroes public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error":"Public set package unavailable","set":"ascended-heroes"}) from error
-
-
-@app.get("/api/v1/sets/perfect-order/package")
-def perfect_order_public_package():
-
-    try:
-
-        return build_perfect_order_public_package()
-
-    except Exception as error:
-
-        print(
-            "Perfect Order public package unavailable:",
-            error
-        )
-
-        raise HTTPException(
-            status_code=503,
-            detail={
-                "error": "Public set package unavailable",
-                "set": "perfect-order"
-            }
-        ) from error
-
-
-@app.get("/api/v1/sets/chaos-rising/package")
-def chaos_rising_public_package():
-    try:
-        return build_chaos_rising_public_package()
-    except Exception as error:
-        print("Chaos Rising public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "chaos-rising"}) from error
-
-@app.get("/api/v1/sets/pitch-black/package")
-def pitch_black_public_package():
-    try:
-        return build_pitch_black_public_package()
-    except Exception as error:
-        print("Pitch Black public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "pitch-black"}) from error
-
-
-@app.get("/api/v1/sets/30th-celebration/package")
-def set_30th_celebration_public_package():
-    try:
-        return build_set_30th_celebration_public_package()
-    except Exception as error:
-        print("30th Celebration public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "30th-celebration"}) from error
-
-
-@app.get("/api/v1/sets/mega-evolution/package")
-def mega_evolution_public_package():
-    try:
-        return build_mega_evolution_public_package()
-    except Exception as error:
-        print("Mega Evolution public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "mega-evolution"}) from error
-
-
-@app.get("/api/v1/sets/phantasmal-flames/package")
-def phantasmal_flames_public_package():
-    try:
-        return build_phantasmal_flames_public_package()
-    except Exception as error:
-        print("Phantasmal Flames public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "phantasmal-flames"}) from error
-
-
-@app.get("/api/v1/sets/30th-c/package")
-def set_30th_c_public_package():
-    try:
-        return build_set_30th_c_public_package()
-    except Exception as error:
-        print("30th Classic Collection public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "30th-c"}) from error
-
-@app.get("/api/v1/sets/mega-evolution-promos/package")
-def mega_evolution_promos_public_package():
-    try:
-        return build_mega_evolution_promos_public_package()
-    except Exception as error:
-        print("Mega Evolution Promo Cards public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "mega-evolution-promos"}) from error
-
-
-@app.get("/api/v1/sets/delta-reign/package")
-def delta_reign_public_package():
-    try:
-        return build_delta_reign_public_package()
-    except Exception as error:
-        print("Delta Reign public package unavailable:", error)
-        raise HTTPException(status_code=503, detail={"error": "Public set package unavailable", "set": "delta-reign"}) from error
+for entry in ROUTING_ENTRIES:
+    sid = entry["setId"]
+    name = entry["package"].split("/")[-1] + "_public_package"
+    app.add_api_route(
+        "/api/v1/sets/" + sid + "/package",
+        make_public_package_endpoint(sid, PUBLIC_PACKAGES[sid], name),
+        methods=["GET"],
+    )
 
 
 # =========================================================
