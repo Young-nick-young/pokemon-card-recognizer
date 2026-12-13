@@ -849,3 +849,7 @@ Prepared complete replacement HybridPricing_Consolidated.gs retaining the 112 ac
 
 ### Consolidated pricing native execution — 13 December 2026
 User ran runFinalHybridPricing: OVERRIDE_LOGIC_PASS (8 assertions), PRICE_WRITE_READBACK_PASS (28 writes), FINAL_GAP_FILL_COMPLETE at 13:26 Bahrain. Independent Sheets readback confirmed 145 positive promo prices with HYBRID_AUTO provenance. Total coverage 2296/2440 (94.10%), 1480 new prices plus 816 preexisting. Unresolved 144: 109 aggregated special/Other, 33 unmatched standard finishes, MEP-004 finish conflict and MEP-131 no listing. These are unresolved, not confirmed marketplace-wide unavailable. Registry-based promo estimates retain generic source finish limitation. No scanner deployment. Native logic tests are not a live override roundtrip; dashboard nonzero valuation, legacy ASC refresh protection, consolidated refresh behavior and permanent onboarding integration remain open. Pricing not yet accepted complete.
+
+
+### Dashboard valuation checkpoint — 13 December 2026
+User temporary MEG-001 normal quantity test (ME:1 F13=1) confirmed one copy, one owned card, set value BHD 0.079 and ten connected inventories. Live G6 effective value 0.079 was displayed as 0 due to integer format. Corrected only G6 number format to 0.000 and verified display 0.079 with SUM(F11:F20) unchanged. Restored temporary F13 to zero. Dashboard nonzero valuation test passed for MEG; other routes not individually tested here. Remaining live override, legacy refresh protection and onboarding gates unchanged.
