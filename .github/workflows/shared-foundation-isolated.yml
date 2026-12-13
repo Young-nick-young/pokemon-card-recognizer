@@ -1,0 +1,19 @@
+name: Shared foundation isolated recognition
+on:
+  push:
+    branches:
+      - staging/shared-foundation-20261213
+permissions:
+  contents: read
+jobs:
+  recognition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m pip freeze
+      - run: python tests/shared_foundation_runtime.py
