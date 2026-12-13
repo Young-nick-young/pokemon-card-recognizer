@@ -164,7 +164,35 @@ def register_build(root,c,p):
     entries.append({"setId":c["set_id"],"package":"sets/"+p,"expectedRecords":c["expected_cards"],"output":"sets/"+p+"/card_library.pkl","routeOrder":len(entries),"aliases":aliases}); path.write_text(json.dumps(data,indent=2)+"\n",encoding="utf-8")
 
 def register_frontend(frontend_root,c):
-    path=frontend_root/"index.html"; marker='<script src="./js/set-selector.js"></script>'; addition='<script src="./js/sets/'+c["set_id"]+'.js"></script>\n'; replace_once(path,marker,addition+marker)
+    # Support both legacy and versioned scanner releases.
+    import re
+    path=frontend_root/"index.html"
+    html=path.read_text(encoding="utf-8")
+    pattern=r'<script src="(\./js/set-selector\.js)(\?v=[A-Za-z0-9._-]+)?"></script>'
+    matches=list(re.finditer(pattern,html))
+    if len(matches)!=1:
+        raise ScaffoldError("Expected exactly one scanner set-selector script")
+    match=matches[0]
+    asset="./js/sets/"+c["set_id"]+".js"+(match.group(2) or "")
+    addition='<script src="'+asset+'"></script>\n'
+    if "./js/sets/"+c["set_id"]+".js" in html:
+        raise ScaffoldError("Set already registered in scanner HTML")
+    updated=html[:match.start()]+addition+html[match.start():]
+    if match.group(2):
+        worker=frontend_root/"service-worker.js"
+        source=worker.read_text(encoding="utf-8")
+        cache_pattern=r'(const VERSIONED_ASSETS\s*=\s*)(\[[\s\S]*?\])(\s*;)'
+        cache_matches=list(re.finditer(cache_pattern,source))
+        if len(cache_matches)!=1:
+            raise ScaffoldError("Versioned scanner cache manifest not found")
+        cm=cache_matches[0]
+        cached=json.loads(cm.group(2))
+        assets=lambda h: re.findall(r'<script src="(\./js/[^"]+\?v=[A-Za-z0-9._-]+)"></script>',h)
+        if len(cached)!=len(set(cached)) or set(cached)!=set(assets(html)):
+            raise ScaffoldError("Versioned scanner cache and HTML disagree")
+        new_cache=json.dumps(assets(updated),indent=2)
+        worker.write_text(source[:cm.start(2)]+new_cache+source[cm.end(2):],encoding="utf-8")
+    path.write_text(updated,encoding="utf-8")
 
 def register_router(root,c,p):
     # Runtime router consumes the build registry; no executable code edits.
