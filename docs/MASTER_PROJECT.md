@@ -259,6 +259,10 @@ User specifically requests the displayed preview arrangement. ME:1 A1:Q11 redesi
 
 User requested lines between cards. Applied thin muted grey-green horizontal borders to ME:1 A13:Q200 only, including bottom edge; retained hidden gridlines and all existing quantity colours. Native readback confirms border formatting and unchanged non-border cell fields. Other tabs untouched. Visual review remains with user before wider rollout.
 
+### ME:1 visual pilot — column dividers, 13 December 2026
+
+User requested vertical lines as well. Added matching thin muted grey-green vertical borders and outer left/right edges to ME:1 A13:Q200 only. Native readback confirms vertical borders, exact preservation of existing horizontal borders and all non-border cell fields. All other sheets unchanged; user visual acceptance pending before rollout.
+
 ## 7A. Pre-Expansion Foundation Upgrade — tracked checklist
 
 Created 7 December 2026 at user's request. Each item is individually tracked; unchecked means not accepted as completed, not necessarily that no prior work exists. Plan/audit/staging only until explicit production approval. This checklist is maintained in this same canonical document; each check requires evidence, date, accepted commit/deployment where applicable, and remaining exceptions. Keep all 11 operational sets, 1,673 catalogue identities, quantities, existing transaction history and free infrastructure. Do not use a device key. No set onboarding is started by this checklist.
