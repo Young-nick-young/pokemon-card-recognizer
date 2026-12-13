@@ -48,6 +48,7 @@ class FoundationOnboardingTests(unittest.TestCase):
               "rowHeights":{"top":{"start":1,"end":11,"pixelSize":21},"header":{"row":12,"pixelSize":42},"body":{"start":13,"end":14,"pixelSize":96}}}
         spec=visual_spec(plan,"Test Set","TEST")
         req=format_requests(spec,42,new_tab_verified=True,summary_empty=True,existing_rule_count=0)
+        print("VISUAL_FIXTURE_JSON="+json.dumps(req,separators=(",",":")))
         self.assertEqual(len(spec["summaries"]),8)
         self.assertEqual(spec["summaries"][0][3],"=COUNTA(Q13:Q14)")
         writes=[r["updateCells"] for r in req if "updateCells" in r]
