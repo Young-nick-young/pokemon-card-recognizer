@@ -220,6 +220,10 @@ Private workflow 48532637917 job 149103711809 SUCCESS on 10 Dec: actual publishe
 
 User confirms 30th Classic Collection Charizard works. Live standard journal independently confirms two new COMMITTED entries for 30th-c row 13 column 8 (Charizard #001, Holo): Add 0→1 at 06:03:23.959 UTC and linked Undo 1→0 at 06:03:33.992 UTC. Standard journal now 29 records. Entire 30 CC inventory block A12:Z42 exactly matches the verified pre-release backup. Additional holo-only standard-route physical check accepted; do not repeat. No production changes made. Remaining gates unchanged: ASC and MEP physical Add/Undo, DRI read-only, confirmation of phone response time, earlier DLR reset explanation and final reconciliation. Phase 2 paused.
 
+### Additional 30th Celebration physical validation — 13 December 2026, 09:05 Bahrain
+
+User reports Exeggcute #001 works. Independent live journal confirms 30th-celebration / 30c-001 / holo Add 0→1 at 06:05:12.013 UTC and linked Undo 1→0 at 06:05:19.187 UTC, both COMMITTED. Standard journal now 31 entries. Complete 30 C inventory block A12:Z173 exactly matches pre-release backup. This is 30th Celebration, not Ascended Heroes. ASC journal remains 20 entries and MEP remains four; their new physical acceptance tests remain pending, along with DRI read-only, phone latency clarification and earlier DLR reset explanation. No production changes made or repeat of previously accepted tests required. Phase 2 paused.
+
 ## 7A. Pre-Expansion Foundation Upgrade — tracked checklist
 
 Created 7 December 2026 at user's request. Each item is individually tracked; unchecked means not accepted as completed, not necessarily that no prior work exists. Plan/audit/staging only until explicit production approval. This checklist is maintained in this same canonical document; each check requires evidence, date, accepted commit/deployment where applicable, and remaining exceptions. Keep all 11 operational sets, 1,673 catalogue identities, quantities, existing transaction history and free infrastructure. Do not use a device key. No set onboarding is started by this checklist.
