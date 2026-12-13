@@ -131,6 +131,17 @@ def check_inventory_sheet_plan(root,package_dir,report):
         report.failed("inventory sheet plan invalid: "+" | ".join(errors[:20]))
     else:
         report.passed("Inventory Sheet Plan v2 is deterministic and valid")
+    visual_path=package_dir/"inventory_visual_plan.json"
+    if visual_path.exists():
+        try:
+            from foundation_visual import visual_spec
+            manifest=json.loads((package_dir/"manifest.json").read_text(encoding="utf-8"))
+            expected=visual_spec(stored,manifest["displayName"],manifest["externalIds"]["displayCode"])
+            if json.loads(visual_path.read_text(encoding="utf-8"))!=expected:
+                raise ValueError("Stored visual plan differs from generated plan")
+            report.passed("ME1 visual plan is deterministic")
+        except Exception as e:
+            report.failed("Visual plan validation failed: "+str(e))
 
 def check_build_registry(root,set_id,manifest,p_name,report,require_library):
     registry=read_json(root/"schema_v1_builds.json",report,"build registry")
@@ -190,7 +201,8 @@ def check_frontend(frontend_root,set_id,manifest,report):
     report.failed("frontend/schema metadata drift: "+", ".join(dict.fromkeys(drift))) if drift else report.passed("frontend config matches Schema v1 metadata")
     try: index=(frontend_root/"index.html").read_text(encoding="utf-8")
     except OSError as e: report.failed("frontend index unreadable: "+str(e)); return
-    include='<script src="./js/sets/'+set_id+'.js"></script>'; n=index.count(include)
+    pattern=r'<script src="\./js/sets/'+re.escape(set_id)+r'\.js(?:\?v=[A-Za-z0-9._-]+)?"></script>'
+    n=len(re.findall(pattern,index))
     report.passed("frontend index includes set config exactly once") if n==1 else report.failed("frontend index must include set config exactly once; found "+str(n))
 
 def check_router(root,set_id,p_name,manifest,report):
