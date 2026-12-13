@@ -17,3 +17,4 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pip freeze
       - run: python tests/shared_foundation_runtime.py
+      - run: python tests/shared_foundation_onboarding.py
