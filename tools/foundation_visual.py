@@ -92,3 +92,60 @@ def format_requests(spec,sheet_id,*,new_tab_verified,summary_empty,existing_rule
     for i,(formula,color) in enumerate(spec["quantityRules"]):
         req.append({"addConditionalFormatRule":{"index":i,"rule":{"ranges":[gr(12,n,5,9)],"booleanRule":{"condition":{"type":"CUSTOM_FORMULA","values":[{"userEnteredValue":formula}]},"format":{"backgroundColor":rgb(color)}}}}})
     return req
+
+
+def validate_native_visual(spec, snapshot):
+    """Validate raw native metadata and cell read-back, never generated values.
+
+    snapshot.visualReadback = {"metadata": <Sheets metadata result>,
+                               "cells": <Sheets CellData result for A1:Qend>}
+    Both responses must identify the same verified new workbook and tab.
+    """
+    errors=[]
+    def require(ok,message):
+        if not ok: errors.append(message)
+    try:
+        actual=snapshot["visualReadback"]
+        md,cd=actual["metadata"],actual["cells"]
+        gid=snapshot["sheetId"]
+        book=snapshot["spreadsheetId"]
+        if md["spreadsheetId"]!=book or cd["spreadsheetId"]!=book:
+            return ["Visual readback workbook mismatch"]
+        sheet=next(s for s in md["sheets"] if s["properties"]["sheetId"]==gid)
+        cells=next(s for s in cd["sheets"] if s["properties"]["sheetId"]==gid)
+        require(sheet["properties"]["title"]==spec["sheetName"]==cells["properties"]["title"],"Visual readback tab title mismatch")
+        grid=sheet["properties"]["gridProperties"]
+        require(grid.get("frozenRowCount")==12 and grid.get("hideGridlines") is True,"Freeze/gridline mismatch")
+        rules=sheet.get("conditionalFormats",[])
+        require(len(rules)==3,"Expected three quantity rules")
+        def hexcolor(c):
+            return "".join(f'{round(c.get(k,0)*255):02X}' for k in ("red","green","blue"))
+        for rule,(formula,color) in zip(rules,spec["quantityRules"]):
+            require(rule["ranges"]==[{"sheetId":gid,"startRowIndex":12,"endRowIndex":spec["endRow"],"startColumnIndex":5,"endColumnIndex":9}],"Quantity rule range mismatch")
+            b=rule["booleanRule"]
+            require(b["condition"]["type"]=="CUSTOM_FORMULA" and b["condition"]["values"]==[{"userEnteredValue":formula}],"Quantity rule formula mismatch")
+            require(hexcolor(b["format"]["backgroundColor"])==color,"Quantity rule colour mismatch")
+        data=cells["data"][0]
+        require(len(cells["data"])==1 and data.get("startRow",0)==0 and data.get("startColumn",0)==0 and len(data["rowData"])==spec["endRow"],"Visual readback must cover A1:Qend")
+        rows=data["rowData"]
+        def cell(row,col): return rows[row-1]["values"][col]
+        def val(row,col,kind): return cell(row,col).get("userEnteredValue",{}).get(kind)
+        def fmt(row,col): return cell(row,col).get("userEnteredFormat",{})
+        require(val(1,0,"stringValue")==spec["title"] and val(2,0,"stringValue")==spec["subtitle"],"Title/subtitle mismatch")
+        for label,row,col,formula,pattern in spec["summaries"]:
+            require(val(row,col,"stringValue")==label and val(row+1,col,"formulaValue")==formula,"Summary mismatch: "+label)
+            require(fmt(row+1,col).get("numberFormat",{}).get("pattern")==pattern,"Summary format mismatch: "+label)
+        for col in range(17):
+            f=fmt(12,col)
+            require(hexcolor(f.get("backgroundColor",{}))==DARK and f.get("textFormat",{}).get("fontFamily")=="Roboto","Header style mismatch at "+str(col+1))
+        for row in range(13,spec["endRow"]+1):
+            for col in range(5,9):
+                c=cell(row,col)
+                number=c.get("userEnteredValue",{}).get("numberValue")
+                wanted=BLANK if number is None else ZERO if number==0 else OWNED
+                require(hexcolor(c.get("effectiveFormat",{}).get("backgroundColor",{}))==wanted,"Quantity colour mismatch at "+str(row)+":"+str(col+1))
+            for col in range(10,15):
+                require(fmt(row,col).get("numberFormat",{}).get("pattern")=="0.000","Price format mismatch at "+str(row)+":"+str(col+1))
+    except (KeyError,IndexError,StopIteration,TypeError,ValueError) as e:
+        errors.append("Missing or malformed native visual evidence: "+str(e))
+    return errors
