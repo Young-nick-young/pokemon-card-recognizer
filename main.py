@@ -1,6 +1,12 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 
+import os
+from threading import Lock
+from starlette.concurrency import run_in_threadpool
+
+# Bound decoded image allocation as well as compressed upload size.
+os.environ['OPENCV_IO_MAX_IMAGE_PIXELS'] = '4000000'
 import cv2
 import numpy as np
 import gc
@@ -74,6 +80,9 @@ app.add_middleware(
 # =========================================================
 
 active_set_id = None
+RECOGNITION_LOCK = Lock()
+MAX_UPLOAD_BYTES = 2 * 1024 * 1024
+MAX_IMAGE_PIXELS = 4_000_000
 
 
 # =========================================================
@@ -242,35 +251,49 @@ def activate_recognizer(
 # IMAGE DECODING
 # =========================================================
 
-async def decode_upload(file):
+async def read_upload(file):
+    try:
+        data = await file.read(MAX_UPLOAD_BYTES + 1)
+    finally:
+        await file.close()
+    if not data:
+        raise HTTPException(status_code=400, detail="Uploaded image is empty.")
+    if len(data) > MAX_UPLOAD_BYTES:
+        raise HTTPException(status_code=413, detail="Uploaded image is too large.")
+    return data
 
-    image_bytes = await file.read()
 
-    if not image_bytes:
-
-        raise HTTPException(
-            status_code=400,
-            detail="Uploaded image is empty."
-        )
-
-    image_array = np.frombuffer(
-        image_bytes,
-        dtype=np.uint8
-    )
-
-    image = cv2.imdecode(
-        image_array,
-        cv2.IMREAD_COLOR
-    )
-
-    if image is None:
-
-        raise HTTPException(
-            status_code=400,
-            detail="Could not decode uploaded image."
-        )
-
+def decode_image(data):
+    try:
+        image = cv2.imdecode(np.frombuffer(data, dtype=np.uint8), cv2.IMREAD_COLOR)
+    except cv2.error as error:
+        raise HTTPException(status_code=400, detail="Invalid or oversized image.") from error
+    if image is None or image.shape[0] * image.shape[1] > MAX_IMAGE_PIXELS:
+        raise HTTPException(status_code=400, detail="Invalid or oversized image.")
     return image
+
+
+def recognize_serialized(normalized, recognizer, data):
+    # All activation, unload and matching must share the same lock.
+    # A cancelled HTTP request cannot release this lock while its worker runs.
+    with RECOGNITION_LOCK:
+        image = decode_image(data)
+        activate_recognizer(normalized, recognizer)
+        try:
+            result = recognizer.recognize_image(image)
+        except Exception as error:
+            print("Recognition error:", normalized, error)
+            raise HTTPException(status_code=500, detail={
+                "error": "Recognition failed", "set": normalized
+            }) from error
+        result["requested_set"] = normalized
+        return result
+
+
+async def recognize_upload(set_id, file):
+    normalized, recognizer = get_recognizer(set_id)
+    data = await read_upload(file)
+    return await run_in_threadpool(recognize_serialized, normalized, recognizer, data)
 
 
 # =========================================================
@@ -349,117 +372,11 @@ def set_status(set_id: str):
 @app.post("/recognize")
 async def recognize(
     file: UploadFile = File(...),
-    set_id: str = Query(
-        default="destined-rivals",
-        alias="set"
-    )
+    set_id: str = Query(default="destined-rivals", alias="set")
 ):
+    return await recognize_upload(set_id, file)
 
-    normalized, recognizer = (
-        get_recognizer(
-            set_id
-        )
-    )
-
-    activate_recognizer(
-        normalized,
-        recognizer
-    )
-
-    image = await decode_upload(
-        file
-    )
-
-    try:
-
-        result = recognizer.recognize_image(
-            image
-        )
-
-    except Exception as error:
-
-        print(
-            "Recognition error:",
-            normalized,
-            error
-        )
-
-        raise HTTPException(
-            status_code=500,
-            detail={
-                "error":
-                    "Recognition failed",
-
-                "set":
-                    normalized,
-
-                "message":
-                    str(error)
-            }
-        )
-
-    result["requested_set"] = (
-        normalized
-    )
-
-    return result
-
-
-# =========================================================
-# SET-SPECIFIC RECOGNIZE ROUTE
-# =========================================================
 
 @app.post("/recognize/{set_id}")
-async def recognize_set(
-    set_id: str,
-    file: UploadFile = File(...)
-):
-
-    normalized, recognizer = (
-        get_recognizer(
-            set_id
-        )
-    )
-
-    activate_recognizer(
-        normalized,
-        recognizer
-    )
-
-    image = await decode_upload(
-        file
-    )
-
-    try:
-
-        result = recognizer.recognize_image(
-            image
-        )
-
-    except Exception as error:
-
-        print(
-            "Recognition error:",
-            normalized,
-            error
-        )
-
-        raise HTTPException(
-            status_code=500,
-            detail={
-                "error":
-                    "Recognition failed",
-
-                "set":
-                    normalized,
-
-                "message":
-                    str(error)
-            }
-        )
-
-    result["requested_set"] = (
-        normalized
-    )
-
-    return result
+async def recognize_set(set_id: str, file: UploadFile = File(...)):
+    return await recognize_upload(set_id, file)
