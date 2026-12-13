@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
 from create_set import register_frontend, ScaffoldError
-from foundation_visual import visual_spec, format_requests
+from foundation_visual import visual_spec, format_requests, validate_native_visual
 
 class FoundationOnboardingTests(unittest.TestCase):
     def test_legacy_registration(self):
@@ -49,6 +49,13 @@ class FoundationOnboardingTests(unittest.TestCase):
         spec=visual_spec(plan,"Test Set","TEST")
         req=format_requests(spec,42,new_tab_verified=True,summary_empty=True,existing_rule_count=0)
         print("VISUAL_FIXTURE_JSON="+json.dumps(req,separators=(",",":")))
+        native=json.loads((Path(__file__).parent/"fixtures"/"shared_foundation_visual_readback.json").read_text())
+        self.assertEqual(validate_native_visual(spec,native),[])
+        import copy
+        bad=copy.deepcopy(native)
+        bad["visualReadback"]["metadata"]["sheets"][0]["conditionalFormats"][0]["booleanRule"]["condition"]["values"][0]["userEnteredValue"]="=TRUE"
+        self.assertIn("Quantity rule formula mismatch",validate_native_visual(spec,bad))
+        self.assertTrue(validate_native_visual(spec,{"spreadsheetId":"synthetic-fixture","sheetId":42}))
         self.assertEqual(len(spec["summaries"]),8)
         self.assertEqual(spec["summaries"][0][3],"=COUNTA(Q13:Q14)")
         writes=[r["updateCells"] for r in req if "updateCells" in r]
