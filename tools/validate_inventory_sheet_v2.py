@@ -91,14 +91,17 @@ def validate_plan(plan):
             errors.append("summary formula mismatch for "+str(box.get("label")))
     return errors
 
-def validate_snapshot(plan,snapshot):
+def validate_snapshot(plan,snapshot,visual=None):
     errors=[]
     if snapshot.get("freezeRows")!=plan.get("freezeRows"): errors.append("frozen row count mismatch")
-    if snapshot.get("logoRange")!=plan.get("logoRange"): errors.append("logo reserve mismatch")
+    if visual is None and snapshot.get("logoRange")!=plan.get("logoRange"): errors.append("logo reserve mismatch")
     if snapshot.get("headers")!=[c["header"] for c in plan["columns"]]: errors.append("header values mismatch")
     if snapshot.get("columnWidths")!=[c["widthPx"] for c in plan["columns"]]: errors.append("column widths mismatch")
     if snapshot.get("rowHeights")!=plan.get("rowHeights"): errors.append("row heights mismatch")
-    if snapshot.get("summaryBoxes")!=plan.get("summaryBoxes"): errors.append("summary box values/formulas mismatch")
+    if visual is None and snapshot.get("summaryBoxes")!=plan.get("summaryBoxes"): errors.append("summary box values/formulas mismatch")
+    if visual is not None:
+        from foundation_visual import validate_native_visual
+        errors.extend(validate_native_visual(visual,snapshot))
     actual_rows=snapshot.get("rows")
     if not isinstance(actual_rows,list) or len(actual_rows)!=len(plan["rows"]):
         errors.append("read-back row count mismatch")
