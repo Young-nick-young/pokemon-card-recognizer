@@ -229,6 +229,9 @@ def generate(definition_path, recognizer_root=ROOT, frontend_root=None, apps_scr
     finally:
         if sys.path and sys.path[0]==str(recognizer_root): sys.path.pop(0)
     write_new(package/"inventory_sheet_plan.json",json.dumps(plan,indent=2)+"\n")
+    from foundation_visual import visual_spec
+    visual=visual_spec(plan,c["display_name"],c["display_code"])
+    write_new(package/"inventory_visual_plan.json",json.dumps(visual,indent=2)+"\n")
     register_build(recognizer_root,c,p); register_router(recognizer_root,c,p)
     print("Generated Schema v1 candidate:",c["display_name"]); print("Set ID:",c["set_id"]); print("Cards:",c["expected_cards"]); print("Series:",c["series"])
     print("Inventory Sheet Plan v2:",package/"inventory_sheet_plan.json")
