@@ -175,7 +175,9 @@ def validate_sheet_snapshot(recognizer_root: Path, set_id: str, snapshot: Path, 
         match = re.search(r'spreadsheetId[ \t]*:[ \t]*"([^"]+)"', config)
         validate_snapshot_destination(actual, plan, match.group(1) if match else None)
         errors = validate_plan(plan)
-        errors.extend(validate_snapshot(plan, actual))
+        visual_path=plan_path.with_name("inventory_visual_plan.json")
+        visual=read_json(visual_path) if visual_path.exists() else None
+        errors.extend(validate_snapshot(plan, actual, visual))
         from variant_evidence import validate_snapshot_cells
         validate_snapshot_cells(actual, plan)
     finally:
